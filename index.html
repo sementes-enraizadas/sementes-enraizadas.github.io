@@ -1,0 +1,215 @@
+<!-- v7-claude-limpa — 2026-12-09 — Página do Claude, limpa e pronta para a Kiwify.
+BASE: arquivo enviado em 2026-12-09 (export do Claude). Removido o empacotador do Claude,
+os @font-face embutidos e a imagem de tablet gerada. Mantidos texto, preços e estrutura do Claude.
+CAPA: trocada pela capa real (capa-enquanto-voce-dorme.png). Nas caixas, capas reais dos 3 produtos.
+LINKS INSERIDOS EM 2026-12-10 — checkout ativos, conferidos ao vivo:
+  Essencial: https://pay.kiwify.com.br/CsOMJhU (R$ 37,90)
+  Completo: https://pay.kiwify.com.br/Cal8GXD (R$ 57,90)
+  Família Completa: https://pay.kiwify.com.br/41kbFR1 (R$ 77,90)
+  Order bump Colorir Vol 1 R$ 9,90 ativo no Essencial e no Completo. Upsell Espera R$ 27,90 configurado no gerador, pendente de página de obrigado.
+ARQUIVOS NA MESMA PASTA (não renomear): capa-enquanto-voce-dorme.png, capa-enquanto-voce-espera.png,
+previa-colorir-vol1-capa.jpg. Suba a pasta inteira para o GitHub Pages.
+PIXEL: cole o código do Pixel da Meta no <head> onde está o comentário PIXEL META, e configure o
+mesmo Pixel na Kiwify (API de Conversões). Sem isso, o anúncio não mede a venda.
+PREÇOS CONFERIDOS: Essencial R$ 37,90 (de R$ 67) · Completo R$ 57,90 (de R$ 97) ·
+Família Completa R$ 77,90 (de R$ 221). Garantia 7 dias. Pix ou cartão. Acesso imediato.
+-->
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enquanto Você Dorme — 365 orações para mães cristãs</title>
+<meta name="description" content="365 orações curtas, uma por noite, em 1 a 2 minutos, para mães de bebês de 0 a 3 anos. Sem culpa se pular um dia. Acesso imediato, Pix ou cartão, 7 dias de garantia.">
+</head>
+<body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- PIXEL META: cole aqui o código do Pixel da Meta (ID do Pixel) antes de anunciar. Na Kiwify, configure também o Pixel / API de Conversões com o mesmo ID. -->
+<style>
+:root{--serif:'Playfair Display',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Inter',system-ui,sans-serif;font-size:17px;color:#4A2F35;background:#FBF5EE;line-height:1.7;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.14;letter-spacing:-.012em;margin:0;font-variant-numeric:lining-nums}
+p,ul{margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(80px,11vw,136px) 0}
+.rose{background:#EFD5CD}
+.alt{background:#F6EADF}
+.eyebrow{font-family:'Inter',system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#8C5A3C}
+.rose .eyebrow{color:#7A3F36}
+.h1{font-size:clamp(40px,5.8vw,64px);margin-top:20px}
+.h2{font-size:clamp(30px,4.2vw,44px);margin-top:16px}
+.h3{font-size:22px}
+.lead{font-size:19px;line-height:1.6}
+.small{font-size:15px}
+.micro{font-size:13px;color:#6B4A50;margin-top:14px}
+.muted{color:#6B4A50}
+.quote{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(24px,3.2vw,32px);line-height:1.35}
+.btn{display:inline-block;max-width:100%;box-sizing:border-box;text-align:center;background:#A4524D;color:#fff;font-weight:500;font-size:16px;line-height:1.3;padding:18px 34px;border-radius:999px;text-decoration:none;transition:background .2s,transform .2s}
+.btn:hover{background:#8E433F;transform:translateY(-1px)}
+.btn:focus-visible,.qa summary:focus-visible{outline:2px solid #4A2F35;outline-offset:3px}
+.btn.gold{background:#D8AE6A;color:#4A2F35}
+.btn.gold:hover{background:#D8AE6A;filter:brightness(1.06)}
+.cta{margin-top:40px}
+.cta.c{text-align:center}
+.brand{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;padding:28px 0 0}
+.stage{background:#EFD5CD;border-radius:32px;padding:clamp(40px,6vw,72px) 0}
+.tab-wrap{perspective:1600px;display:flex;flex-direction:column;align-items:center}
+.tablet{position:relative;width:min(300px,70vw);box-sizing:border-box;background:#4A2F35;border-radius:26px;padding:14px;box-shadow:0 36px 48px -24px rgba(74,47,53,.5),inset 0 0 0 1px rgba(251,245,238,.14);transform:rotateY(-12deg) rotateX(3deg);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.stage:hover .tablet{transform:rotateY(-5deg) rotateX(1deg)}
+.tablet::before{content:"";position:absolute;top:5px;left:50%;width:5px;height:5px;margin-left:-2px;border-radius:50%;background:rgba(251,245,238,.3)}
+.screen{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:641/910;background:#FDF9F0}
+.screen img{display:block;width:100%;height:100%;object-fit:cover}
+.screen::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.24),rgba(255,255,255,0) 40%);pointer-events:none}
+.scene{display:grid;grid-template-columns:minmax(96px,150px) 1fr;gap:12px 32px;padding:32px 0;border-top:1px solid rgba(74,47,53,.18)}
+.when{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:40px;line-height:1.05;font-variant-numeric:lining-nums}
+.scene .h3{margin-bottom:8px}
+.step{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:44px;color:#A8782E;line-height:1;font-variant-numeric:lining-nums}
+.scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:8px}
+.sc{border-top:1px solid rgba(74,47,53,.22);padding-top:28px}
+.sc .h3{margin-bottom:12px}
+.head{max-width:640px}
+.head.c{margin:0 auto;text-align:center}
+.toc{background:#fff;border-radius:24px;padding:12px 48px;margin:56px auto 0;max-width:880px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(6,auto);grid-auto-flow:column;column-gap:80px}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:22px 0;border-bottom:1px solid #EBD9CF}
+.row:nth-child(6),.row:nth-child(12){border-bottom:0}
+.row .t{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;line-height:1.2}
+.row .m{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#A8782E;white-space:nowrap}
+.verse{text-align:center;max-width:640px;margin:72px auto 0;padding-top:56px;border-top:1px solid rgba(74,47,53,.15)}
+@media(max-width:880px){.scenes{grid-template-columns:1fr;gap:36px}.toc{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row;padding:8px 28px}.row:nth-child(6){border-bottom:1px solid #EBD9CF}}
+.blocks{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;border-top:1px solid #E4D2C0}
+.blk{padding:24px 8px 24px 0;border-bottom:1px solid #E4D2C0;display:flex;flex-direction:column;gap:4px}
+.bn{font-size:12px;letter-spacing:.16em;font-weight:600;color:#A8782E}
+.bt{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:26px;line-height:1.1}
+.offers{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:64px;align-items:stretch}
+.offer{background:#fff;border-radius:20px;padding:36px 30px;display:flex;flex-direction:column}
+.offer.hot{background:#4A2F35;color:#FBF5EE;padding:44px 32px;margin:-16px 0}
+.badge{font-size:11px;font-weight:600;letter-spacing:.16em;color:#8C5A3C;margin-bottom:10px}
+.hot .badge{color:#D8AE6A}
+.was{font-size:14px;opacity:.7;text-decoration:line-through;margin-top:22px}
+.price{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:46px;line-height:1.1;font-variant-numeric:lining-nums}
+.save{font-size:13px;color:#7A3F36;margin:4px 0 22px}
+.hot .save{color:#D8AE6A}
+.list{padding:0;list-style:none;display:grid;gap:12px;margin-bottom:32px;flex:1;font-size:15px;line-height:1.55}
+.qa{border-top:1px solid #EBD9CF;padding:24px 0}
+.qa:last-child{border-bottom:1px solid #EBD9CF}
+.qa summary{cursor:pointer;font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;line-height:1.35;list-style:none;padding-right:32px;position:relative}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";position:absolute;right:0;top:0;color:#A4524D}
+.qa[open] summary::after{content:"–"}
+.qa p{margin-top:12px;max-width:640px}
+@media(max-width:880px){
+.blocks{grid-template-columns:repeat(3,1fr)}
+.offers{grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto;gap:28px}
+.offer.hot{margin:0}
+}
+@media(max-width:560px){
+body{font-size:16px}
+.wrap{padding:0 20px}
+.btn{display:block;width:100%;padding:18px 20px}
+.scene{grid-template-columns:1fr;gap:8px}
+.blocks{grid-template-columns:repeat(2,1fr)}
+}
+
+.covers{display:flex;gap:10px;justify-content:center;margin:18px 0 4px}
+.covers img{width:74px;height:auto;border-radius:6px;box-shadow:0 8px 20px rgba(74,47,53,.25);border:1px solid rgba(74,47,53,.12)}
+.offer.hot .covers img{border-color:rgba(251,245,238,.25)}
+</style>
+
+<div data-canvas-width="1280" data-canvas-height="5800" data-document-role="page" data-label="Página de vendas">
+
+<div class="wrap"><p class="brand">Enquanto Você Dorme</p></div>
+
+<div class="wrap" style="padding-top:clamp(32px,5vw,56px);padding-bottom:clamp(48px,7vw,88px)">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(32px,6vw,72px);align-items:center">
+<div>
+<p class="eyebrow">Orações para mães cristãs</p>
+<h1 class="h1">Dois minutos por noite para orar pelo seu bebê.</h1>
+<p class="muted lead" style="margin-top:24px;max-width:460px">365 orações curtas para mães de bebês de 0 a 3 anos. Sem culpa se você pular um dia.</p>
+<div class="cta "><a class="btn" data-checkout="essencial" href="https://pay.kiwify.com.br/CsOMJhU">Quero orar pelo meu bebê hoje à noite — R$ 37,90</a><p class="micro">Acesso imediato · Pix ou cartão · 7 dias de garantia</p></div>
+</div>
+<div class="stage"><div class="tab-wrap"><div class="tablet"><div class="screen"><img src="capa-enquanto-voce-dorme.png" alt="Capa real — Enquanto Você Dorme, de Mônica Ossemer"></div></div></div></div>
+</div>
+<p class="muted small" style="margin-top:48px;text-align:center">365 orações · 365 versículos · 12 blocos · 565 páginas em PDF</p>
+</div>
+
+<div class="rose sec"><div class="wrap">
+<p class="eyebrow">A noite de quem é mãe</p>
+<h2 class="h2" style="margin-bottom:40px">Você quer orar. A noite chega, e você já não tem forças.</h2>
+<div class="scenes">
+<div class="sc"><h3 class="h3">O bebê finalmente dormiu</h3><p>Você senta na beira da cama, pega o celular só para ver a hora e, quando percebe, está rolando o feed. A oração fica para amanhã.</p></div>
+<div class="sc"><h3 class="h3">A culpa chega antes do sono</h3><p>Ninguém te cobrou, mas ela vem baixinho, no escuro: hoje também não orei.</p></div>
+<div class="sc"><h3 class="h3">Quando você tenta, não saem as palavras</h3><p>Fralda, pediatra, contas, louça. A oração vira lista de preocupações e você desiste no meio.</p></div>
+</div>
+<p class="quote" style="margin-top:72px;max-width:680px">Isso não é falta de fé. É cansaço, e falta de um caminho que caiba na sua noite.</p>
+</div></div>
+
+<div class="sec"><div class="wrap">
+<div style="max-width:620px"><p class="eyebrow">Como funciona</p>
+<h2 class="h2">Um versículo. Uma oração. Um Amém.</h2>
+<p class="muted lead" style="margin-top:20px">Cada oração leva de 1 a 2 minutos. Os dias são numerados, não datados: pulou um, abra onde parou.</p></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px;margin-top:56px">
+<div><p class="step">1</p><p style="margin-top:12px"><b style="font-weight:600">Abra no dia em que está.</b> O dia já vem pronto, sem você precisar pensar no que orar.</p></div>
+<div><p class="step">2</p><p style="margin-top:12px"><b style="font-weight:600">Leia em voz baixa.</b> Um versículo e uma oração em linguagem simples.</p></div>
+<div><p class="step">3</p><p style="margin-top:12px"><b style="font-weight:600">Diga Amém.</b> Você orou pelo seu bebê, e a noite termina em paz.</p></div>
+</div>
+</div></div>
+
+<div class="alt sec"><div class="wrap">
+<div class="head c"><p class="eyebrow">Dentro do livro</p>
+<h2 class="h2">12 blocos, um para cada mês.</h2>
+<p class="muted lead" style="margin-top:20px">Em cada noite, um versículo, uma oração e um Amém. PDF para ler no celular ou imprimir.</p></div>
+<div class="toc"><div class="row"><span class="t">Sementes</span><span class="m">Mês 01</span></div><div class="row"><span class="t">Raízes</span><span class="m">Mês 02</span></div><div class="row"><span class="t">Ternura</span><span class="m">Mês 03</span></div><div class="row"><span class="t">Coragem</span><span class="m">Mês 04</span></div><div class="row"><span class="t">Paz</span><span class="m">Mês 05</span></div><div class="row"><span class="t">Perdão</span><span class="m">Mês 06</span></div><div class="row"><span class="t">Ser antes de ter</span><span class="m">Mês 07</span></div><div class="row"><span class="t">Amizade</span><span class="m">Mês 08</span></div><div class="row"><span class="t">Verdade</span><span class="m">Mês 09</span></div><div class="row"><span class="t">Esperança</span><span class="m">Mês 10</span></div><div class="row"><span class="t">Gratidão</span><span class="m">Mês 11</span></div><div class="row"><span class="t">Missão</span><span class="m">Mês 12</span></div></div>
+<div class="verse"><p class="quote">“Antes de eu te formar no ventre, eu já te conhecia.”</p>
+<p class="muted small" style="margin-top:12px">Jeremias 1:5 · primeira noite, bloco Sementes</p>
+<p class="muted small" style="margin-top:32px">Oração não é fórmula: o livro não promete resultado, só um jeito simples de orar.</p></div>
+<div class="cta c"><a class="btn" data-checkout="essencial" href="https://pay.kiwify.com.br/CsOMJhU">Quero orar pelo meu bebê hoje à noite — R$ 37,90</a><p class="micro">Acesso imediato · Pix ou cartão · 7 dias de garantia</p></div>
+</div></div>
+
+<div id="oferta" class="sec"><div class="wrap">
+<div style="text-align:center"><p class="eyebrow">Escolha como começar</p>
+<h2 class="h2">Três jeitos de orar pelo seu bebê</h2></div>
+<div class="offers">
+<div class="offer"><p class="badge">ESSENCIAL</p><h3 class="h3">Enquanto Você Dorme</h3>
+<p class="was">De R$ 67,00</p><p class="price">R$ 37,90</p><p class="save">Economize R$ 29,10</p>
+<div class="covers"><img src="capa-enquanto-voce-dorme.png" alt="Capa — Enquanto Você Dorme"></div>
+<ul class="list"><li>365 orações e 365 versículos</li><li>12 blocos · 565 páginas em PDF</li><li>Menos de R$ 0,11 por oração</li></ul>
+<!-- LINK DO CHECKOUT 1 (Essencial): troque o href abaixo -->
+<a class="btn" data-checkout="essencial" href="https://pay.kiwify.com.br/CsOMJhU">Quero o Essencial — R$ 37,90</a></div>
+<div class="offer hot"><p class="badge">MAIS ESCOLHIDO · COMPLETO</p><h3 class="h3">Dorme + Espera</h3>
+<p class="was">De R$ 97,00</p><p class="price">R$ 57,90</p><p class="save">Economize R$ 39,10</p>
+<div class="covers"><img src="capa-enquanto-voce-dorme.png" alt="Capa — Enquanto Você Dorme"><img src="capa-enquanto-voce-espera.png" alt="Capa — Enquanto Você Espera"></div>
+<ul class="list"><li>Enquanto Você Dorme · 365 orações</li><li>Enquanto Você Espera · 280 orações para gestantes, 40 semanas, 594 páginas</li></ul>
+<!-- LINK DO CHECKOUT 2 (Completo): troque o href abaixo -->
+<a class="btn gold" data-checkout="completo" href="https://pay.kiwify.com.br/Cal8GXD">Quero o Completo — R$ 57,90</a></div>
+<div class="offer"><p class="badge">MAIS VANTAJOSO · FAMÍLIA COMPLETA</p><h3 class="h3">Dorme + Espera + Colorir a Bíblia</h3>
+<p class="was">De R$ 221,00</p><p class="price">R$ 77,90</p><p class="save">Economize R$ 143,10</p>
+<div class="covers"><img src="capa-enquanto-voce-dorme.png" alt="Capa — Enquanto Você Dorme"><img src="capa-enquanto-voce-espera.png" alt="Capa — Enquanto Você Espera"><img src="previa-colorir-vol1-capa.jpg" alt="Capa — Colorindo a Bíblia, Volume 1"></div>
+<ul class="list"><li>Enquanto Você Dorme · 365 orações</li><li>Enquanto Você Espera · 280 orações para gestantes, 40 semanas, 594 páginas</li><li>Colorir a Bíblia · 3 volumes + 3 bônus</li></ul>
+<!-- LINK DO CHECKOUT 3 (Família Completa): troque o href abaixo -->
+<a class="btn" data-checkout="familia" href="https://pay.kiwify.com.br/41kbFR1">Quero a Família Completa — R$ 77,90</a></div>
+</div>
+<p class="muted small" style="text-align:center;margin-top:56px">Acesso imediato · Pix ou cartão · 7 dias de garantia: leia com calma e, se não for para você, peça o reembolso pela plataforma.</p>
+<p class="muted" style="text-align:center;margin:12px auto 0;font-size:13px;max-width:700px">Só o Colorir a Bíblia: 1 volume R$ 19,90 · 3 volumes + 3 bônus R$ 47,90. No checkout, opcionalmente: Colorir Vol. 1 por R$ 9,90 e, para quem leva o Essencial, Enquanto Você Espera por R$ 27,90.</p>
+</div></div>
+
+<div class="alt sec"><div class="wrap" style="max-width:760px">
+<h2 class="h2" style="margin-bottom:40px">Perguntas frequentes</h2>
+<details class="qa" open=""><summary>É só mais um PDF?</summary><p>Só se ficar na pasta de downloads. Cada dia é uma oração: abrir, ler, Amém. Sem lição, sem tarefa, sem campo para preencher.</p></details>
+<details class="qa"><summary>E se eu pular um dia?</summary><p>Nada acontece. Os dias são numerados, não datados: não existe atraso nem dívida. Abra onde parou.</p></details>
+<details class="qa"><summary>Serve para mim se eu não sou evangélica nem católica?</summary><p>Se você é cristã, sim. As orações nascem dos Evangelhos e dos Salmos, em linguagem simples, sem doutrina de uma igreja específica. Evangélicas e católicas são o público principal, mas o livro é para toda mãe cristã.</p></details>
+<details class="qa"><summary>E se eu não gostar?</summary><p>Você tem 7 dias para ler com calma. Se não for para você, peça o reembolso pela plataforma, sem constrangimento.</p></details>
+<details class="qa"><summary>Preciso de 20 minutos por dia?</summary><p>Não. Cada oração leva de 1 a 2 minutos.</p></details>
+</div></div>
+
+<div class="rose sec"><div class="wrap" style="text-align:center;max-width:760px">
+<h2 class="h2">Hoje à noite, quando a casa silenciar, você pode ter um caminho simples esperando.</h2>
+<div class="cta c"><a class="btn" data-checkout="essencial" href="https://pay.kiwify.com.br/CsOMJhU">Quero orar pelo meu bebê hoje à noite — R$ 37,90</a><p class="micro">Acesso imediato · Pix ou cartão · 7 dias de garantia</p></div>
+<p class="serif" style="margin-top:64px;font-size:22px">Mônica Ossemer</p>
+<p class="muted small">@monicaossemer</p>
+<p class="muted" style="margin-top:20px;font-size:13px">Produto digital em PDF · Garantia de 7 dias</p>
+</div></div>
+
+</div>
+</body></html>
