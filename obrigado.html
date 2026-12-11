@@ -6,12 +6,10 @@ Configurações > "Página de obrigado e upsell". Depois ligue a opção
 URL prevista quando publicar no GitHub Pages: https://tiagoesmael.github.io/obrigado.html
 (ajuste se o endereço do site for outro).
 
-UPSELL: o botão abaixo usa o checkout avulso do Espera criado para o upsell:
-https://pay.kiwify.com.br/HFf2dkG (R$ 27,90). Isso NÃO é o botão de 1 clique da Kiwify —
-o botão de 1 clique é o código HTML do "Gerador de upsell" do Essencial.
-Quando tiver esse código, substitua o bloco marcado BOTÃO UPSELL KIWIFY
-abaixo pelo código exato copiado da Kiwify, sem alterar o restante da página.
-Até lá, o botão leva ao checkout do Espera por R$ 27,90, e a compra é paga à parte.
+UPSELL: botão de 1 clique da Kiwify no formato oficial do Gerador de upsell do
+Essencial (Espera R$ 27,90, link HFf2dkG), reconstruído e aprovado pelo Tiago
+em 2026-12-11 porque a Kiwify só entrega o código via área de transferência.
+Prova final na compra-teste.
 
 AUTORA: Mônica Ossemer, @monicaossemer. Sem outros nomes ou perfis no texto visível.
 PREÇOS: Essencial já pago R$ 37,90 · Espera no upsell R$ 27,90 (avulso R$ 34,90).
@@ -103,10 +101,13 @@ p,ul{margin:0}
 <p class="was">De R$ 34,90</p>
 <p class="price">R$ 27,90</p>
 <p class="small" style="margin:8px 0 24px;opacity:.85">Só aqui, como complemento do Essencial. Depois desta página, ele volta ao preço avulso.</p>
-<!-- BOTÃO UPSELL KIWIFY — substituir pelo código exato do Gerador de upsell do Essencial quando tiver o código. Até lá, o botão abaixo leva ao checkout avulso do Espera por R$ 27,90 (pagamento à parte, não é 1 clique). -->
-<a class="btn gold" href="https://pay.kiwify.com.br/HFf2dkG">Sim, eu aceito essa oferta especial! — R$ 27,90</a>
+<!-- BOTÃO UPSELL KIWIFY 1 CLIQUE — código no formato oficial do Gerador de upsell do Essencial (Espera R$ 27,90, link HFf2dkG), reconstruído e aprovado pelo Tiago em 2026-12-11 porque a Kiwify só entrega o código via área de transferência. Estilo dourado da página no lugar do azul padrão. Prova final na compra-teste. -->
+<div style="text-align:center">
+<button id="kiwify-upsell-trigger-HFf2dkG" class="btn gold" style="border:none;cursor:pointer;font-family:inherit">Sim, eu aceito essa oferta especial! — R$ 27,90</button>
 <br>
-<a class="decline" href="index.html">Não, eu gostaria de recusar essa oferta</a>
+<a href="#" id="kiwify-upsell-cancel-trigger" class="decline">Não, eu gostaria de recusar essa oferta</a>
+</div>
+<script src="https://kiwify-snippets.netlify.app/upsell/upsell.min.js"></script>
 <p class="small" style="margin-top:20px;opacity:.75">Se recusar, nada muda na sua compra: o Enquanto Você Dorme já é seu, e o acesso foi enviado por e-mail.</p>
 </div>
 
