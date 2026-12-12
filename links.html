@@ -64,20 +64,6 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
   .marca { font-family: var(--serif); font-size: 1.05rem; color: var(--suave); }
   .marca strong { font-weight: 600; color: var(--tinta); }
 
-  .copiar {
-    margin-top: 14px;
-    display: inline-flex; align-items: center; gap: 7px;
-    font-family: inherit; font-size: .85rem; font-weight: 600;
-    color: var(--rosa-escuro);
-    background: transparent;
-    border: 1px solid #E7D3B0;
-    border-radius: 999px;
-    padding: 7px 15px;
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-  }
-  .copiar:hover { border-color: var(--dourado); background: #FFFDF9; }
-  .copiar.copiado { color: #FFF9F3; background: #7D8C6F; border-color: #7D8C6F; }
 
   .hero { text-align: center; padding-top: 30px; }
   .hero h1 {
@@ -111,6 +97,12 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
     font-size: .92rem; color: var(--suave);
   }
 
+  .lancamento {
+    margin: 26px auto 0; max-width: 440px;
+    background: var(--papel); border: 1px solid #E7D3B0;
+    border-radius: 14px; padding: 12px 18px;
+    font-size: .95rem; color: var(--rosa-escuro); font-weight: 600;
+  }
   section { padding: 44px 0 4px; }
   .titulo-secao { font-family: var(--serif); font-weight: 500; font-size: 1.7rem; text-align: center; margin-bottom: 8px; }
   .intro-secao { text-align: center; color: var(--suave); font-size: .97rem; margin-bottom: 26px; }
@@ -157,6 +149,8 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
     text-align: left;
   }
   .preco { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; line-height: 1.1; }
+  .preco .de { font-family: var(--sans); font-size: .85rem; color: var(--suave); font-weight: 400; display: block; line-height: 1.3; }
+  .preco .de s { text-decoration: line-through; }
   .preco small { font-family: var(--sans); font-size: .8rem; color: var(--suave); font-weight: 400; display: block; line-height: 1.2; }
 
   .botao {
@@ -169,9 +163,7 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
     transition: background .2s ease;
   }
   .produto:hover .botao, .volume:hover .botao { background: var(--rosa-escuro); }
-  .destaque .botao { background: var(--tinta); }
-  .destaque:hover .botao { background: #241C1A; }
-  .produto:focus-visible, .volume:focus-visible, footer a:focus-visible, .copiar:focus-visible {
+  .produto:focus-visible, .volume:focus-visible, footer a:focus-visible {
     outline: 2px solid var(--dourado); outline-offset: 3px;
   }
 
@@ -196,6 +188,7 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
   .volume .assunto { font-size: .8rem; color: var(--suave); line-height: 1.4; }
   .volume .bonus { font-size: .78rem; color: #7B5B1E; }
   .volume .preco { font-size: 1.25rem; }
+  .volume .preco .de { font-size: .78rem; }
   .volume .botao { font-size: .85rem; padding: 9px 18px; }
 
   .garantia {
@@ -236,22 +229,20 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
 
   <header>
     <div class="logo"><img src="sementes-enraizadas-logo.svg" alt="Sementes Enraizadas, mãe com bebê dentro de uma semente"></div>
-    <p class="marca"><strong>Sementes Enraizadas</strong> · @sementesenraizadas</p>
-    <button class="copiar" id="copiar-link" type="button" aria-live="polite">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-      <span id="copiar-texto">Copiar link da página</span>
-    </button>
+    <p class="marca"><strong>Sementes Enraizadas</strong></p>
   </header>
 
   <div class="hero">
-    <h1>Semeando fé nos filhos, desde o ventre</h1>
-    <p>Orações para gestantes e bebês, e a Bíblia para colorir em família.</p>
+    <h1>Semeando fé nos filhos,<br>desde o ventre</h1>
+    <p>Orações para gestantes e bebês, e Histórias da Bíblia para Colorir em família.</p>
 
     <div class="destaque-topo">
       <div class="tela">
         <img src="capa-enquanto-voce-dorme.png" alt="Capa do livro Enquanto Você Dorme">
       </div>
     </div>
+
+    <p class="lancamento">Preços de lançamento, por tempo limitado.</p>
 
     <div class="beneficios">
       <span>Acesso imediato</span>
@@ -262,21 +253,21 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
 
   <section>
     <h2 class="titulo-secao">Escolha o seu livro</h2>
-    <p class="intro-secao">Pagamento único, sem mensalidade. O acesso chega por e-mail logo após a compra.</p>
+    <p class="intro-secao">Garanta o seu pelo preço de lançamento. Pagamento único, sem mensalidade, acesso por e-mail logo após a compra.</p>
 
     <a class="produto destaque" href="https://pay.kiwify.com.br/41kbFR1">
       <div class="capas tres">
         <img src="capa-enquanto-voce-dorme.png" alt="Capa do livro Enquanto Você Dorme">
         <img src="capa-enquanto-voce-espera.png" alt="Capa do livro Enquanto Você Espera">
-        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Colorindo a Bíblia, volume 1">
+        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Histórias da Bíblia para Colorir, volume 1">
       </div>
       <div>
         <span class="selo">O mais completo</span>
         <h3 class="nome">Coleção Família Completa</h3>
-        <p class="descricao">Dorme, com 365 orações, Espera, com 40 semanas, e Colorir nos 3 volumes, com 24 páginas para colorir em cada um, de 3 a 10 anos, mais os bônus.</p>
+        <p class="descricao">Enquanto Você Dorme, Enquanto Você Espera e Histórias da Bíblia para Colorir nos 3 volumes, com 24 páginas para colorir em cada um, de 3 a 10 anos, mais os bônus.</p>
       </div>
       <div class="rodape">
-        <span class="preco"><small>pagamento único</small>R$ 77,90</span>
+        <span class="preco"><span class="de">de <s>R$ 221,00</s></span><small>por, pagamento único</small>R$ 77,90</span>
         <span class="botao">Quero a coleção</span>
       </div>
     </a>
@@ -288,26 +279,26 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
       </div>
       <div>
         <h3 class="nome">Os dois livros de oração</h3>
-        <p class="descricao">Dorme, com 365 orações, e Espera, com 40 semanas na gestação. Da gravidez às noites com o bebê.</p>
+        <p class="descricao">Enquanto Você Dorme, com 365 orações, e Enquanto Você Espera, com 40 semanas na gestação.</p>
       </div>
       <div class="rodape">
-        <span class="preco"><small>pagamento único</small>R$ 57,90</span>
+        <span class="preco"><span class="de">de <s>R$ 97,00</s></span><small>por, pagamento único</small>R$ 57,90</span>
         <span class="botao">Quero os dois livros</span>
       </div>
     </a>
 
     <a class="produto" href="https://pay.kiwify.com.br/rz7kz4Y">
       <div class="capas tres">
-        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Colorindo a Bíblia, volume 1">
-        <img src="previa-colorir-vol2-capa.svg" alt="Capa do Colorindo a Bíblia, volume 2">
-        <img src="previa-colorir-vol3-capa.svg" alt="Capa do Colorindo a Bíblia, volume 3">
+        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Histórias da Bíblia para Colorir, volume 1">
+        <img src="previa-colorir-vol2-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, volume 2">
+        <img src="previa-colorir-vol3-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, volume 3">
       </div>
       <div>
-        <h3 class="nome">Colorindo a Bíblia, 3 volumes</h3>
+        <h3 class="nome">Histórias da Bíblia para Colorir, 3 volumes</h3>
         <p class="descricao">24 páginas para colorir em cada volume, de 3 a 10 anos, com 3 bônus. Vocês leem a história, a criança pinta e conversam sobre o princípio.</p>
       </div>
       <div class="rodape">
-        <span class="preco"><small>pagamento único</small>R$ 47,90</span>
+        <span class="preco"><span class="de">de <s>R$ 97,00</s></span><small>por, pagamento único</small>R$ 47,90</span>
         <span class="botao">Quero os 3 volumes</span>
       </div>
     </a>
@@ -321,7 +312,7 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
         <p class="descricao">365 orações, uma para cada noite, para orar enquanto dorme.</p>
       </div>
       <div class="rodape">
-        <span class="preco"><small>pagamento único</small>R$ 37,90</span>
+        <span class="preco"><span class="de">de <s>R$ 67,00</s></span><small>por, pagamento único</small>R$ 37,90</span>
         <span class="botao">Quero este livro</span>
       </div>
     </a>
@@ -335,7 +326,7 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
         <p class="descricao">40 semanas de oração na gestação, desde o ventre.</p>
       </div>
       <div class="rodape">
-        <span class="preco"><small>pagamento único</small>R$ 27,90</span>
+        <span class="preco"><span class="de">de <s>R$ 57,00</s></span><small>por, pagamento único</small>R$ 27,90</span>
         <span class="botao">Quero este livro</span>
       </div>
     </a>
@@ -343,42 +334,42 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
 
   <section>
     <h2 class="grupo-titulo">Prefere começar aos poucos?</h2>
-    <p class="intro-secao">Cada volume do Colorindo a Bíblia vem com o bônus dele incluído.</p>
+    <p class="intro-secao">Cada volume de Histórias da Bíblia para Colorir vem com o bônus dele incluído, pelo preço de lançamento.</p>
 
     <div class="volumes">
       <a class="volume" href="https://pay.kiwify.com.br/Yelhujj">
-        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Colorindo a Bíblia, volume 1">
+        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Histórias da Bíblia para Colorir, volume 1">
         <span class="textos">
-          <span class="numero">Volume 1</span><br>
+          <span class="numero">Histórias da Bíblia para Colorir, Volume 1</span><br>
           <span class="assunto">Noé, Jardim do Éden, Sansão, Davi e Golias</span><br>
           <span class="bonus">Bônus do volume incluído</span>
         </span>
         <span>
-          <span class="preco">R$ 19,90</span><br>
+          <span class="preco"><span class="de">de <s>R$ 37,00</s></span>R$ 19,90</span><br>
           <span class="botao">Quero</span>
         </span>
       </a>
       <a class="volume" href="https://pay.kiwify.com.br/pY2X4OF">
-        <img src="previa-colorir-vol2-capa.svg" alt="Capa do Colorindo a Bíblia, volume 2">
+        <img src="previa-colorir-vol2-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, volume 2">
         <span class="textos">
-          <span class="numero">Volume 2</span><br>
+          <span class="numero">Histórias da Bíblia para Colorir, Volume 2</span><br>
           <span class="assunto">Jonas, Daniel, Nascimento de Jesus, Páscoa</span><br>
           <span class="bonus">Bônus do volume incluído</span>
         </span>
         <span>
-          <span class="preco">R$ 19,90</span><br>
+          <span class="preco"><span class="de">de <s>R$ 37,00</s></span>R$ 19,90</span><br>
           <span class="botao">Quero</span>
         </span>
       </a>
       <a class="volume" href="https://pay.kiwify.com.br/mgpyayp">
-        <img src="previa-colorir-vol3-capa.svg" alt="Capa do Colorindo a Bíblia, volume 3">
+        <img src="previa-colorir-vol3-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, volume 3">
         <span class="textos">
-          <span class="numero">Volume 3</span><br>
+          <span class="numero">Histórias da Bíblia para Colorir, Volume 3</span><br>
           <span class="assunto">José no Egito, Moisés, Rute, Ester</span><br>
           <span class="bonus">Bônus do volume incluído</span>
         </span>
         <span>
-          <span class="preco">R$ 19,90</span><br>
+          <span class="preco"><span class="de">de <s>R$ 37,00</s></span>R$ 19,90</span><br>
           <span class="botao">Quero</span>
         </span>
       </a>
@@ -392,47 +383,14 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
   <footer>
     <div class="links">
       <a href="https://tiagoesmael.github.io/enquanto-voce-dorme/">Conhecer os livros por dentro</a>
-      <a href="https://www.instagram.com/sementesenraizadas/">Seguir no Instagram, @sementesenraizadas</a>
+      <a href="https://www.instagram.com/sementesenraizadas/">Seguir no Instagram</a>
       <a href="mailto:contato.sementesenraizadas@gmail.com">Falar com a gente, contato.sementesenraizadas@gmail.com</a>
     </div>
-    <p class="assinatura">
-      Livros de oração de Mônica Esmael,
-      <a href="https://www.instagram.com/monicaossemer/">@monicaossemer</a>.<br>
-      Sementes Enraizadas, fé em família.
-    </p>
+    <p class="assinatura">Sementes Enraizadas, fé em família.</p>
   </footer>
 
 </div>
 
-<script>
-(function(){
-  var botao=document.getElementById('copiar-link');
-  var texto=document.getElementById('copiar-texto');
-  var link='https://tiagoesmael.github.io/enquanto-voce-dorme/links.html';
-  function confirmar(){
-    texto.textContent='Link copiado';
-    botao.classList.add('copiado');
-    setTimeout(function(){texto.textContent='Copiar link da página';botao.classList.remove('copiado');},2500);
-  }
-  function reserva(){
-    var campo=document.createElement('textarea');
-    campo.value=link;
-    campo.setAttribute('readonly','');
-    campo.style.position='fixed';
-    campo.style.opacity='0';
-    document.body.appendChild(campo);
-    campo.select();
-    campo.setSelectionRange(0,link.length);
-    try{document.execCommand('copy');confirmar();}catch(e){texto.textContent=link;}
-    document.body.removeChild(campo);
-  }
-  botao.addEventListener('click',function(){
-    if(navigator.clipboard&&navigator.clipboard.writeText){
-      navigator.clipboard.writeText(link).then(confirmar).catch(reserva);
-    }else{reserva();}
-  });
-})();
-</script>
 
 </body>
 </html>
