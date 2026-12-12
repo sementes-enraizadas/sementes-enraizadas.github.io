@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sementes Enraizadas | Livros para a sua família</title>
 <meta name="description" content="Oração para gestantes e bebês, e a Bíblia para colorir em família. Livros em PDF, acesso imediato, Pix ou cartão, garantia de 7 dias.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -26,246 +26,384 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 <style>
-:root{
-  --creme:#FBF5EE; --creme2:#F6EADF; --tinta:#4A2F35; --suave:#7A5A5E;
-  --terracota:#A85D3F; --terracota2:#8C4A30; --salvia:#7D8C6F; --dourado:#C19A3D;
-  --linha:#E7D8C8; --branco:#FFFDF9;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.55;-webkit-font-smoothing:antialiased}
-.wrap{max-width:560px;margin:0 auto;padding:36px 20px 44px}
-.topo{text-align:center}
-.selo{width:112px;height:112px;margin:0 auto 16px;border:1.5px solid var(--dourado);border-radius:50%;overflow:hidden;background:var(--branco);box-shadow:0 8px 24px rgba(168,93,63,.14)}
-.selo img{width:100%;height:100%;object-fit:cover;display:block}
-.copiar{margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-family:inherit;font-size:13.5px;font-weight:600;color:var(--terracota2);background:transparent;border:1.5px solid var(--linha);border-radius:999px;padding:9px 16px;cursor:pointer;transition:border-color .15s,background .15s,color .15s;-webkit-tap-highlight-color:transparent}
-.copiar:hover{border-color:var(--dourado);background:var(--branco)}
-.copiar:active{transform:scale(.98)}
-.copiar.copiado{color:#fff;background:var(--salvia);border-color:var(--salvia)}
-.copiar svg{flex:0 0 auto}
-.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--terracota);margin:0}
-h1{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;line-height:1.12;margin:8px 0 10px}
-.bio{font-size:16px;color:var(--suave);margin:0 auto;max-width:430px}
-.bio strong{color:var(--tinta)}
-.garantias{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px 0 6px}
-.garantias span{font-size:12.5px;font-weight:600;color:var(--terracota2);background:var(--creme2);border:1px solid var(--linha);border-radius:999px;padding:6px 12px}
-h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;margin:30px 0 4px}
-.sub{color:var(--suave);font-size:14.5px;margin:0 0 16px}
-.card{display:block;text-decoration:none;color:inherit;background:var(--branco);border:1.5px solid var(--linha);border-radius:20px;padding:18px;margin:0 0 14px;transition:border-color .15s,transform .15s}
-.card:active{transform:scale(.99)}
-.card:hover{border-color:var(--dourado)}
-.card.destaque{border-color:var(--terracota);background:linear-gradient(180deg,#FFFDF9,#FBF0E4);box-shadow:0 10px 28px rgba(168,93,63,.14)}
-.tag{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#fff;background:var(--terracota);border-radius:999px;padding:4px 10px;margin-bottom:10px}
-.tag.salvia{background:var(--salvia)}
-.tag.dourado{background:var(--dourado)}
-.linha{display:flex;gap:14px;align-items:flex-start}
-.capas{display:flex;flex:0 0 auto}
-.capas img{width:54px;height:72px;object-fit:cover;border-radius:6px;border:1px solid var(--linha);background:var(--creme2)}
-.capas img+img{margin-left:-16px;transform:rotate(3deg)}
-.capas img:first-child{transform:rotate(-3deg)}
-.card h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:21px;line-height:1.2;margin:0 0 6px}
-.card p{margin:0;font-size:14.5px;color:var(--suave)}
-.rodape-card{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
-.preco{font-size:13px;color:var(--suave)}
-.preco b{display:block;font-size:24px;color:var(--tinta);line-height:1.1}
-.botao{flex:0 0 auto;background:var(--terracota);color:#fff;font-weight:700;font-size:15px;border-radius:999px;padding:12px 20px}
-.card:hover .botao{background:var(--terracota2)}
-.nota{font-size:13px;color:var(--suave);text-align:center;margin:6px 0 0}
-.secundarios{margin-top:26px;display:grid;gap:10px}
-.sec{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;color:var(--tinta);background:transparent;border:1.5px solid var(--linha);border-radius:16px;padding:15px 18px;font-weight:600;font-size:15px}
-.sec small{display:block;font-weight:400;color:var(--suave);font-size:13px;margin-top:2px}
-.sec .seta{color:var(--terracota);font-size:18px}
-footer{text-align:center;color:var(--suave);font-size:13px;margin-top:34px}
-footer a{color:var(--terracota2);font-weight:600;text-decoration:none}
-.raiz{display:block;margin:0 auto 14px}
+  :root {
+    --creme: #FAF4EC;
+    --papel: #F5EADC;
+    --rosa: #B5737A;
+    --rosa-escuro: #97585F;
+    --dourado: #C6A461;
+    --tinta: #3B2F2C;
+    --suave: #7A6A64;
+    --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+    --sans: "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--creme);
+    color: var(--tinta);
+    font-family: var(--sans);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 22px; }
+
+  header { text-align: center; padding: 44px 0 8px; }
+  .logo {
+    width: 96px; height: 96px;
+    margin: 0 auto 14px;
+    border: 1px solid var(--dourado);
+    border-radius: 50%;
+    overflow: hidden;
+    background: #FFFDF9;
+    box-shadow: 0 10px 26px -16px rgba(59, 47, 44, .45);
+  }
+  .logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .marca { font-family: var(--serif); font-size: 1.05rem; color: var(--suave); }
+  .marca strong { font-weight: 600; color: var(--tinta); }
+
+  .copiar {
+    margin-top: 14px;
+    display: inline-flex; align-items: center; gap: 7px;
+    font-family: inherit; font-size: .85rem; font-weight: 600;
+    color: var(--rosa-escuro);
+    background: transparent;
+    border: 1px solid #E7D3B0;
+    border-radius: 999px;
+    padding: 7px 15px;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .copiar:hover { border-color: var(--dourado); background: #FFFDF9; }
+  .copiar.copiado { color: #FFF9F3; background: #7D8C6F; border-color: #7D8C6F; }
+
+  .hero { text-align: center; padding-top: 30px; }
+  .hero h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(2rem, 7vw, 2.6rem);
+    line-height: 1.15;
+    margin-bottom: 14px;
+  }
+  .hero p { color: var(--suave); font-size: 1.02rem; max-width: 440px; margin: 0 auto; }
+
+  .destaque-topo {
+    margin: 32px auto 8px;
+    width: min(240px, 72vw);
+    background: #4A3C38;
+    border-radius: 20px;
+    padding: 12px;
+    box-shadow: 0 24px 48px -24px rgba(59, 47, 44, .45);
+  }
+  .destaque-topo .tela {
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--papel);
+  }
+  .destaque-topo img { width: 100%; display: block; }
+
+  .beneficios {
+    display: flex; justify-content: center; flex-wrap: wrap;
+    gap: 8px 18px;
+    margin-top: 24px;
+    font-size: .92rem; color: var(--suave);
+  }
+
+  section { padding: 44px 0 4px; }
+  .titulo-secao { font-family: var(--serif); font-weight: 500; font-size: 1.7rem; text-align: center; margin-bottom: 8px; }
+  .intro-secao { text-align: center; color: var(--suave); font-size: .97rem; margin-bottom: 26px; }
+
+  .produto {
+    display: grid; gap: 16px;
+    background: #FFFDF9;
+    border: 1px solid #EADBC8;
+    border-radius: 18px;
+    padding: 26px 22px;
+    margin-bottom: 16px;
+    text-decoration: none; color: inherit;
+    text-align: center;
+  }
+  .produto.destaque {
+    background: var(--papel);
+    border-color: var(--dourado);
+    box-shadow: 0 14px 30px -22px rgba(198, 164, 97, .9);
+  }
+  .capas { display: flex; justify-content: center; gap: 10px; }
+  .capas img {
+    width: 104px; aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #EADBC8;
+    display: block;
+  }
+  .capas.tres img { width: 88px; }
+  .produto .selo {
+    display: inline-block;
+    font-size: .82rem; color: #7B5B1E;
+    background: #F3E6C7;
+    border-radius: 999px;
+    padding: 2px 12px;
+    margin-bottom: 8px;
+  }
+  .produto .nome { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; line-height: 1.2; margin-bottom: 6px; }
+  .produto .descricao { color: var(--suave); font-size: .96rem; max-width: 420px; margin: 0 auto; }
+  .produto .rodape {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; flex-wrap: wrap;
+    border-top: 1px solid #EFE0CB;
+    padding-top: 16px;
+    text-align: left;
+  }
+  .preco { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; line-height: 1.1; }
+  .preco small { font-family: var(--sans); font-size: .8rem; color: var(--suave); font-weight: 400; display: block; line-height: 1.2; }
+
+  .botao {
+    display: inline-block;
+    background: var(--rosa); color: #FFF9F3;
+    font-weight: 700; font-size: .98rem;
+    padding: 13px 24px;
+    border-radius: 999px;
+    text-align: center;
+    transition: background .2s ease;
+  }
+  .produto:hover .botao, .volume:hover .botao { background: var(--rosa-escuro); }
+  .destaque .botao { background: var(--tinta); }
+  .destaque:hover .botao { background: #241C1A; }
+  .produto:focus-visible, .volume:focus-visible, footer a:focus-visible, .copiar:focus-visible {
+    outline: 2px solid var(--dourado); outline-offset: 3px;
+  }
+
+  .grupo-titulo { font-family: var(--serif); font-size: 1.35rem; font-weight: 500; text-align: center; margin: 8px 0 8px; }
+
+  .volumes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .volume {
+    background: #FFFDF9;
+    border: 1px solid #EADBC8;
+    border-radius: 14px;
+    padding: 16px 10px;
+    text-align: center;
+    text-decoration: none; color: inherit;
+    display: flex; flex-direction: column; gap: 6px; align-items: center;
+  }
+  .volume img {
+    width: 100%; max-width: 104px; aspect-ratio: 3 / 4;
+    object-fit: cover; border-radius: 8px;
+    border: 1px solid #EADBC8; display: block;
+  }
+  .volume .numero { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; }
+  .volume .assunto { font-size: .8rem; color: var(--suave); line-height: 1.4; }
+  .volume .bonus { font-size: .78rem; color: #7B5B1E; }
+  .volume .preco { font-size: 1.25rem; }
+  .volume .botao { font-size: .85rem; padding: 9px 18px; }
+
+  .garantia {
+    margin-top: 40px;
+    text-align: center;
+    padding: 24px 20px;
+    border-top: 1px solid #E7D3B0;
+    border-bottom: 1px solid #E7D3B0;
+    color: var(--suave); font-size: .95rem;
+  }
+  .garantia strong { color: var(--tinta); }
+
+  footer { text-align: center; padding: 34px 0 52px; color: var(--suave); font-size: .92rem; }
+  footer .links { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
+  footer a { color: var(--rosa-escuro); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  footer .assinatura { font-family: var(--serif); font-size: 1rem; line-height: 1.55; }
+
+  @media (max-width: 480px) {
+    .volumes { grid-template-columns: 1fr; }
+    .volume { flex-direction: row; justify-content: space-between; text-align: left; padding: 14px 16px; }
+    .volume img { width: 54px; }
+    .volume .textos { flex: 1; }
+    .capas img { width: 92px; }
+    .capas.tres img { width: 78px; }
+    .produto .botao { font-size: .9rem; padding: 12px 18px; }
+    .preco { font-size: 1.45rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
 </style>
 </head>
 <body>
-<main class="wrap">
 
-  <header class="topo">
-    <div class="selo"><img src="sementes-enraizadas-logo.svg" alt="Sementes Enraizadas, mãe com bebê dentro de uma semente"></div>
-    <p class="eyebrow">@sementesenraizadas</p>
-    <h1>Sementes Enraizadas</h1>
-    <p class="bio">Semeando fé nos filhos, <strong>desde o ventre</strong>, para crescerem enraizados. Oração para gestantes e bebês, e a Bíblia para colorir em família.</p>
-    <div class="garantias">
-      <span>Livros em PDF</span>
-      <span>Acesso imediato</span>
-      <span>Pix ou cartão</span>
-      <span>Garantia de 7 dias</span>
-    </div>
+<div class="wrap">
+
+  <header>
+    <div class="logo"><img src="sementes-enraizadas-logo.svg" alt="Sementes Enraizadas, mãe com bebê dentro de uma semente"></div>
+    <p class="marca"><strong>Sementes Enraizadas</strong> · @sementesenraizadas</p>
     <button class="copiar" id="copiar-link" type="button" aria-live="polite">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
       <span id="copiar-texto">Copiar link da página</span>
     </button>
   </header>
 
-  <h2>Escolha o seu livro</h2>
-  <p class="sub">Pagamento único, sem mensalidade. Você recebe o acesso logo depois da compra e lê no celular, tablet ou computador.</p>
+  <div class="hero">
+    <h1>Semeando fé nos filhos, desde o ventre</h1>
+    <p>Orações para gestantes e bebês, e a Bíblia para colorir em família.</p>
 
-  <a class="card destaque" href="https://pay.kiwify.com.br/41kbFR1">
-    <span class="tag">O mais completo</span>
-    <div class="linha">
-      <div class="capas">
+    <div class="destaque-topo">
+      <div class="tela">
+        <img src="capa-enquanto-voce-dorme.png" alt="Capa do livro Enquanto Você Dorme">
+      </div>
+    </div>
+
+    <div class="beneficios">
+      <span>Acesso imediato</span>
+      <span>Pix ou cartão</span>
+      <span>Garantia de 7 dias</span>
+    </div>
+  </div>
+
+  <section>
+    <h2 class="titulo-secao">Escolha o seu livro</h2>
+    <p class="intro-secao">Pagamento único, sem mensalidade. O acesso chega por e-mail logo após a compra.</p>
+
+    <a class="produto destaque" href="https://pay.kiwify.com.br/41kbFR1">
+      <div class="capas tres">
         <img src="capa-enquanto-voce-dorme.png" alt="Capa do livro Enquanto Você Dorme">
         <img src="capa-enquanto-voce-espera.png" alt="Capa do livro Enquanto Você Espera">
-        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Colorindo a Bíblia volume 1">
+        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Colorindo a Bíblia, volume 1">
       </div>
       <div>
-        <h3>Família Completa</h3>
-        <p>Enquanto Você Dorme, com 365 orações, Enquanto Você Espera, com 40 semanas para gestantes, e Colorindo a Bíblia nos 3 volumes, com 24 páginas para colorir em cada um, para crianças de 3 a 10 anos, mais os bônus do Colorir.</p>
+        <span class="selo">O mais completo</span>
+        <h3 class="nome">Coleção Família Completa</h3>
+        <p class="descricao">Dorme, com 365 orações, Espera, com 40 semanas, e Colorir nos 3 volumes, com 24 páginas para colorir em cada um, de 3 a 10 anos, mais os bônus.</p>
       </div>
-    </div>
-    <div class="rodape-card">
-      <span class="preco">Pagamento único<b>R$ 77,90</b></span>
-      <span class="botao">Comprar agora</span>
-    </div>
-  </a>
-
-
-  <a class="card" href="https://pay.kiwify.com.br/rz7kz4Y">
-    <span class="tag dourado">Para colorir em família</span>
-    <div class="linha">
-      <div class="capas">
-        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Colorindo a Bíblia">
+      <div class="rodape">
+        <span class="preco"><small>pagamento único</small>R$ 77,90</span>
+        <span class="botao">Quero a coleção</span>
       </div>
-      <div>
-        <h3>Colorindo a Bíblia, 3 volumes completos</h3>
-        <p>Os 3 volumes em PDF para imprimir, com 24 páginas para colorir em cada um, para crianças de 3 a 10 anos, mais os 3 bônus com guia do adulto, cartaz de progresso, marcadores e certificado. Vocês leem a história, a criança pinta o desenho e depois conversam sobre o princípio.</p>
-      </div>
-    </div>
-    <div class="rodape-card">
-      <span class="preco">Pagamento único<b>R$ 47,90</b></span>
-      <span class="botao">Comprar agora</span>
-    </div>
-  </a>
+    </a>
 
-  <a class="card" href="https://pay.kiwify.com.br/Cal8GXD">
-    <span class="tag salvia">Os dois livros de oração</span>
-    <div class="linha">
+    <a class="produto" href="https://pay.kiwify.com.br/Cal8GXD">
       <div class="capas">
         <img src="capa-enquanto-voce-dorme.png" alt="Capa do livro Enquanto Você Dorme">
         <img src="capa-enquanto-voce-espera.png" alt="Capa do livro Enquanto Você Espera">
       </div>
       <div>
-        <h3>Completo</h3>
-        <p>Enquanto Você Dorme, com 365 orações, e Enquanto Você Espera, com 40 semanas de oração na gestação. Da gravidez às noites com o bebê.</p>
+        <h3 class="nome">Os dois livros de oração</h3>
+        <p class="descricao">Dorme, com 365 orações, e Espera, com 40 semanas na gestação. Da gravidez às noites com o bebê.</p>
       </div>
-    </div>
-    <div class="rodape-card">
-      <span class="preco">Pagamento único<b>R$ 57,90</b></span>
-      <span class="botao">Comprar agora</span>
-    </div>
-  </a>
+      <div class="rodape">
+        <span class="preco"><small>pagamento único</small>R$ 57,90</span>
+        <span class="botao">Quero os dois livros</span>
+      </div>
+    </a>
 
-  <a class="card" href="https://pay.kiwify.com.br/CsOMJhU">
-    <div class="linha">
+    <a class="produto" href="https://pay.kiwify.com.br/rz7kz4Y">
+      <div class="capas tres">
+        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Colorindo a Bíblia, volume 1">
+        <img src="previa-colorir-vol2-capa.svg" alt="Capa do Colorindo a Bíblia, volume 2">
+        <img src="previa-colorir-vol3-capa.svg" alt="Capa do Colorindo a Bíblia, volume 3">
+      </div>
+      <div>
+        <h3 class="nome">Colorindo a Bíblia, 3 volumes</h3>
+        <p class="descricao">24 páginas para colorir em cada volume, de 3 a 10 anos, com 3 bônus. Vocês leem a história, a criança pinta e conversam sobre o princípio.</p>
+      </div>
+      <div class="rodape">
+        <span class="preco"><small>pagamento único</small>R$ 47,90</span>
+        <span class="botao">Quero os 3 volumes</span>
+      </div>
+    </a>
+
+    <a class="produto" href="https://pay.kiwify.com.br/CsOMJhU">
       <div class="capas">
         <img src="capa-enquanto-voce-dorme.png" alt="Capa do livro Enquanto Você Dorme">
       </div>
       <div>
-        <h3>Enquanto Você Dorme</h3>
-        <p>365 orações, uma para cada noite, para você orar pelo seu filho enquanto ele dorme.</p>
+        <h3 class="nome">Enquanto Você Dorme</h3>
+        <p class="descricao">365 orações, uma para cada noite, para orar enquanto dorme.</p>
       </div>
-    </div>
-    <div class="rodape-card">
-      <span class="preco">Pagamento único<b>R$ 37,90</b></span>
-      <span class="botao">Comprar agora</span>
-    </div>
-  </a>
+      <div class="rodape">
+        <span class="preco"><small>pagamento único</small>R$ 37,90</span>
+        <span class="botao">Quero este livro</span>
+      </div>
+    </a>
 
-  <a class="card" href="https://pay.kiwify.com.br/HFf2dkG">
-    <div class="linha">
+    <a class="produto" href="https://pay.kiwify.com.br/HFf2dkG">
       <div class="capas">
         <img src="capa-enquanto-voce-espera.png" alt="Capa do livro Enquanto Você Espera">
       </div>
       <div>
-        <h3>Enquanto Você Espera</h3>
-        <p>40 semanas de oração na gestação, uma para cada semana, para você orar pelo seu bebê desde o ventre.</p>
+        <h3 class="nome">Enquanto Você Espera</h3>
+        <p class="descricao">40 semanas de oração na gestação, desde o ventre.</p>
       </div>
-    </div>
-    <div class="rodape-card">
-      <span class="preco">Pagamento único<b>R$ 27,90</b></span>
-      <span class="botao">Comprar agora</span>
-    </div>
-  </a>
-
-
-  <h2>Comece com um volume</h2>
-  <p class="sub">Prefere começar aos poucos? Escolha um volume do Colorindo a Bíblia, com o bônus dele incluído.</p>
-
-  <a class="card" href="https://pay.kiwify.com.br/Yelhujj">
-    <div class="linha">
-      <div class="capas">
-        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Colorindo a Bíblia volume 1">
+      <div class="rodape">
+        <span class="preco"><small>pagamento único</small>R$ 27,90</span>
+        <span class="botao">Quero este livro</span>
       </div>
-      <div>
-        <h3>Colorindo a Bíblia, Volume 1</h3>
-        <p>Noé, Jardim do Éden, Sansão, Davi e Golias. PDF para imprimir, com 24 páginas para colorir, para crianças de 3 a 10 anos, mais o bônus do volume 1.</p>
-      </div>
-    </div>
-    <div class="rodape-card">
-      <span class="preco">Pagamento único<b>R$ 19,90</b></span>
-      <span class="botao">Comprar agora</span>
-    </div>
-  </a>
-
-  <a class="card" href="https://pay.kiwify.com.br/pY2X4OF">
-    <div class="linha">
-      <div class="capas">
-        <img src="previa-colorir-vol2-capa.svg" alt="Capa do Colorindo a Bíblia volume 2">
-      </div>
-      <div>
-        <h3>Colorindo a Bíblia, Volume 2</h3>
-        <p>Jonas, Daniel, Nascimento de Jesus, Páscoa. PDF para imprimir, com 24 páginas para colorir, para crianças de 3 a 10 anos, mais o bônus do volume 2.</p>
-      </div>
-    </div>
-    <div class="rodape-card">
-      <span class="preco">Pagamento único<b>R$ 19,90</b></span>
-      <span class="botao">Comprar agora</span>
-    </div>
-  </a>
-
-  <a class="card" href="https://pay.kiwify.com.br/mgpyayp">
-    <div class="linha">
-      <div class="capas">
-        <img src="previa-colorir-vol3-capa.svg" alt="Capa do Colorindo a Bíblia volume 3">
-      </div>
-      <div>
-        <h3>Colorindo a Bíblia, Volume 3</h3>
-        <p>José no Egito, Moisés, Rute, Ester. PDF para imprimir, com 24 páginas para colorir, para crianças de 3 a 10 anos, mais o bônus do volume 3.</p>
-      </div>
-    </div>
-    <div class="rodape-card">
-      <span class="preco">Pagamento único<b>R$ 19,90</b></span>
-      <span class="botao">Comprar agora</span>
-    </div>
-  </a>
-
-  <nav class="secundarios">
-    <a class="sec" href="https://tiagoesmael.github.io/enquanto-voce-dorme/">
-      <span>Conhecer os livros por dentro<small>Página completa, com detalhes de cada livro</small></span>
-      <span class="seta">→</span>
     </a>
-    <a class="sec" href="https://www.instagram.com/sementesenraizadas/">
-      <span>Seguir no Instagram<small>@sementesenraizadas</small></span>
-      <span class="seta">→</span>
-    </a>
-    <a class="sec" href="mailto:contato.sementesenraizadas@gmail.com">
-      <span>Falar com a gente<small>contato.sementesenraizadas@gmail.com</small></span>
-      <span class="seta">→</span>
-    </a>
-  </nav>
+  </section>
+
+  <section>
+    <h2 class="grupo-titulo">Prefere começar aos poucos?</h2>
+    <p class="intro-secao">Cada volume do Colorindo a Bíblia vem com o bônus dele incluído.</p>
+
+    <div class="volumes">
+      <a class="volume" href="https://pay.kiwify.com.br/Yelhujj">
+        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Colorindo a Bíblia, volume 1">
+        <span class="textos">
+          <span class="numero">Volume 1</span><br>
+          <span class="assunto">Noé, Jardim do Éden, Sansão, Davi e Golias</span><br>
+          <span class="bonus">Bônus do volume incluído</span>
+        </span>
+        <span>
+          <span class="preco">R$ 19,90</span><br>
+          <span class="botao">Quero</span>
+        </span>
+      </a>
+      <a class="volume" href="https://pay.kiwify.com.br/pY2X4OF">
+        <img src="previa-colorir-vol2-capa.svg" alt="Capa do Colorindo a Bíblia, volume 2">
+        <span class="textos">
+          <span class="numero">Volume 2</span><br>
+          <span class="assunto">Jonas, Daniel, Nascimento de Jesus, Páscoa</span><br>
+          <span class="bonus">Bônus do volume incluído</span>
+        </span>
+        <span>
+          <span class="preco">R$ 19,90</span><br>
+          <span class="botao">Quero</span>
+        </span>
+      </a>
+      <a class="volume" href="https://pay.kiwify.com.br/mgpyayp">
+        <img src="previa-colorir-vol3-capa.svg" alt="Capa do Colorindo a Bíblia, volume 3">
+        <span class="textos">
+          <span class="numero">Volume 3</span><br>
+          <span class="assunto">José no Egito, Moisés, Rute, Ester</span><br>
+          <span class="bonus">Bônus do volume incluído</span>
+        </span>
+        <span>
+          <span class="preco">R$ 19,90</span><br>
+          <span class="botao">Quero</span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <div class="garantia">
+    <p><strong>Garantia de 7 dias.</strong> Leia no seu ritmo, no celular, no tablet ou no computador.</p>
+  </div>
 
   <footer>
-    <svg class="raiz" width="40" height="26" viewBox="0 0 40 26" fill="none" stroke="#C19A3D" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
-      <path d="M20 2 C20 8 16 12 10 16 M20 2 C20 9 20 14 20 22 M20 2 C20 8 24 12 30 16"/>
-    </svg>
-    Livros de oração de Mônica Esmael, <a href="https://www.instagram.com/monicaossemer/">@monicaossemer</a>.<br>
-    Sementes Enraizadas, fé em família.
+    <div class="links">
+      <a href="https://tiagoesmael.github.io/enquanto-voce-dorme/">Conhecer os livros por dentro</a>
+      <a href="https://www.instagram.com/sementesenraizadas/">Seguir no Instagram, @sementesenraizadas</a>
+      <a href="mailto:contato.sementesenraizadas@gmail.com">Falar com a gente, contato.sementesenraizadas@gmail.com</a>
+    </div>
+    <p class="assinatura">
+      Livros de oração de Mônica Esmael,
+      <a href="https://www.instagram.com/monicaossemer/">@monicaossemer</a>.<br>
+      Sementes Enraizadas, fé em família.
+    </p>
   </footer>
 
-</main>
+</div>
+
 <script>
 (function(){
   var botao=document.getElementById('copiar-link');
@@ -295,5 +433,6 @@ footer a{color:var(--terracota2);font-weight:600;text-decoration:none}
   });
 })();
 </script>
+
 </body>
 </html>
