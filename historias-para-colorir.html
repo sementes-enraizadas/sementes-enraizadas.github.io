@@ -106,6 +106,18 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
   .checklist .nao { color: var(--suave); }
   .checklist .nao .marca-nao { color: #C9B8AC; font-weight: 700; flex: 0 0 auto; }
   .checklist .so { margin-left: auto; flex: 0 0 auto; font-size: .78rem; font-weight: 700; color: var(--rosa-escuro); background: #F7E8E4; border-radius: 999px; padding: 1px 10px; white-space: nowrap; }
+  a.botao { text-decoration: none; }
+  a.botao:hover { background: var(--rosa-escuro); }
+  .bonus-frase { font-size: .95rem; font-weight: 700; color: var(--rosa-escuro); margin: 14px auto 2px; max-width: 440px; }
+  .economia { font-size: .95rem; font-weight: 700; color: #7B5B1E; background: #F3E6C7; border-radius: 12px; padding: 10px 14px; margin: 14px auto 2px; max-width: 440px; }
+  .escolhas { display: grid; gap: 10px; max-width: 440px; margin: 16px auto 0; text-align: left; }
+  .escolha-volume { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #FFFDF9; border: 1px solid #E7D3B0; border-radius: 14px; padding: 12px 14px; text-decoration: none; color: inherit; }
+  .escolha-volume strong { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; display: block; line-height: 1.25; }
+  .escolha-volume .historias-curto { color: var(--suave); font-size: .85rem; line-height: 1.4; display: block; }
+  .escolha-volume .botao-pequeno { flex: 0 0 auto; background: var(--rosa); color: #FFF9F3; font-weight: 700; font-size: .85rem; padding: 9px 16px; border-radius: 999px; white-space: nowrap; }
+  .escolha-volume:hover .botao-pequeno { background: var(--rosa-escuro); }
+  .comparacao { text-align: center; color: var(--suave); font-size: .97rem; max-width: 500px; margin: 6px auto 0; }
+  .comparacao strong { color: var(--tinta); }
   .garantia { margin-top: 44px; text-align: center; padding: 26px 20px; border-top: 1px solid #E7D3B0; border-bottom: 1px solid #E7D3B0; color: var(--suave); font-size: .96rem; }
   .garantia strong { color: var(--tinta); }
   .faq { display: grid; gap: 12px; }
@@ -245,85 +257,63 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
     </div>
   </section>
 
-  <section>
+  <section id="ofertas">
     <h2 class="titulo-secao">Escolha como começar</h2>
-    <p class="intro-secao">Pagamento único, sem mensalidade. Acesso imediato por e-mail, Pix ou cartão, garantia de 7 dias.</p>
+    <p class="intro-secao">Só 3 caminhos, sem confusão. Pagamento único, sem mensalidade. Acesso imediato por e-mail, Pix ou cartão, garantia de 7 dias.</p>
 
-    <a class="oferta destaque" href="https://pay.kiwify.com.br/rz7kz4Y">
-      <span class="selo">Melhor para colorir em família</span>
+    <div class="oferta oferta-box">
+      <span class="selo">Para começar aos poucos</span>
+      <h3>Um volume para começar</h3>
+      <p class="descricao">Histórias da Bíblia para Colorir em 1 volume, com 24 páginas para colorir, de 3 a 10 anos. Escolha o volume aqui embaixo.</p>
+      <ul class="checklist">
+        <li><span class="ok">✓</span><span>1 volume de Histórias da Bíblia para Colorir</span></li>
+        <li><span class="ok">✓</span><span>Bônus daquele volume: guia do adulto, cartaz de progresso, marcadores e certificado</span></li>
+        <li><span class="ok">✓</span><span>Cartões de Versículo para Memorizar Brincando</span></li>
+        <li><span class="ok">✓</span><span>30 Atividades Bíblicas sem Tela para Fazer em Família</span></li>
+        <li class="nao"><span class="marca-nao">-</span><span>Os outros 2 volumes</span><span class="so">só no kit</span></li>
+        <li class="nao"><span class="marca-nao">-</span><span>Enquanto Você Dorme e Enquanto Você Espera</span><span class="so">só na Coleção</span></li>
+      </ul>
+      <p class="bonus-frase">Você recebe ainda R$ 39,80 em bônus, sem pagar nada a mais por eles.</p>
+      <span class="preco"><span class="de">de <s>R$ 37,00</s></span><small>por, pagamento único</small>R$ 19,90</span>
+      <div class="escolhas">
+        <a class="escolha-volume" href="https://pay.kiwify.com.br/Yelhujj">
+          <span><strong>Volume 1</strong><span class="historias-curto">Noé, Jardim do Éden, Sansão, Davi e Golias.</span></span>
+          <span class="botao-pequeno">Quero o Volume 1</span>
+        </a>
+        <a class="escolha-volume" href="https://pay.kiwify.com.br/pY2X4OF">
+          <span><strong>Volume 2</strong><span class="historias-curto">Jonas, Daniel, Nascimento de Jesus, Páscoa.</span></span>
+          <span class="botao-pequeno">Quero o Volume 2</span>
+        </a>
+        <a class="escolha-volume" href="https://pay.kiwify.com.br/mgpyayp">
+          <span><strong>Volume 3</strong><span class="historias-curto">José no Egito, Moisés, Rute, Ester.</span></span>
+          <span class="botao-pequeno">Quero o Volume 3</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="oferta oferta-box destaque">
+      <span class="selo">Melhor valor para colorir</span>
       <div class="capas">
         <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Histórias da Bíblia para Colorir, Volume 1">
         <img src="previa-colorir-vol2-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, Volume 2">
         <img src="previa-colorir-vol3-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, Volume 3">
       </div>
-      <h3>Histórias da Bíblia para Colorir, kit com os 3 volumes</h3>
-      <p class="descricao">Os 3 volumes completos, 24 páginas para colorir em cada um, de 3 a 10 anos, com todos os bônus incluídos.</p>
+      <h3>Kit com os 3 volumes</h3>
+      <p class="descricao">Histórias da Bíblia para Colorir completo, 24 páginas para colorir em cada volume, de 3 a 10 anos.</p>
       <ul class="checklist">
         <li><span class="ok">✓</span><span>Histórias da Bíblia para Colorir, Volume 1, Volume 2 e Volume 3</span></li>
         <li><span class="ok">✓</span><span>Bônus dos 3 volumes: guia do adulto, cartaz de progresso, marcadores e certificado de cada volume</span></li>
         <li><span class="ok">✓</span><span>Cartões de Versículo para Memorizar Brincando</span></li>
         <li><span class="ok">✓</span><span>30 Atividades Bíblicas sem Tela para Fazer em Família</span></li>
-        <li class="nao"><span class="marca-nao">-</span><span>Enquanto Você Dorme e Enquanto Você Espera</span><span class="so">só na Coleção</span></li>
-        <li class="nao"><span class="marca-nao">-</span><span>Os 6 bônus dos livros de oração</span><span class="so">só na Coleção</span></li>
-      </ul>
-      <span class="preco"><span class="de">de <s>R$ 97,00</s></span><small>por, pagamento único</small>R$ 47,90</span><br>
-      <span class="botao">Quero os 3 volumes</span>
-    </a>
-
-    <p class="intro-secao">Prefere começar aos poucos? Um volume só já vem com os dois bônus e com o bônus daquele volume. O kit junta os 3 volumes e o bônus dos 3.</p>
-    <div class="volumes">
-      <a class="volume" href="https://pay.kiwify.com.br/Yelhujj">
-        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Histórias da Bíblia para Colorir, Volume 1">
-        <span class="textos">
-          <span class="numero">Histórias da Bíblia para Colorir, Volume 1</span><br>
-          <span class="assunto">Noé, Jardim do Éden, Sansão, Davi e Golias. 24 páginas para colorir.</span>
-        </span>
-        <span>
-          <span class="preco"><span class="de">de <s>R$ 37,00</s></span>R$ 19,90</span><br>
-          <span class="botao">Quero este volume</span>
-        </span>
-      </a>
-      <a class="volume" href="https://pay.kiwify.com.br/pY2X4OF">
-        <img src="previa-colorir-vol2-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, Volume 2">
-        <span class="textos">
-          <span class="numero">Histórias da Bíblia para Colorir, Volume 2</span><br>
-          <span class="assunto">Jonas, Daniel, Nascimento de Jesus, Páscoa. 24 páginas para colorir.</span>
-        </span>
-        <span>
-          <span class="preco"><span class="de">de <s>R$ 37,00</s></span>R$ 19,90</span><br>
-          <span class="botao">Quero este volume</span>
-        </span>
-      </a>
-      <a class="volume" href="https://pay.kiwify.com.br/mgpyayp">
-        <img src="previa-colorir-vol3-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, Volume 3">
-        <span class="textos">
-          <span class="numero">Histórias da Bíblia para Colorir, Volume 3</span><br>
-          <span class="assunto">José no Egito, Moisés, Rute, Ester. 24 páginas para colorir.</span>
-        </span>
-        <span>
-          <span class="preco"><span class="de">de <s>R$ 37,00</s></span>R$ 19,90</span><br>
-          <span class="botao">Quero este volume</span>
-        </span>
-      </a>
-    </div>
-
-    <div class="bonus-bloco" style="margin-top:14px">
-      <p class="bonus-titulo">O que vem em um volume só</p>
-      <ul class="checklist" style="margin-top:0">
-        <li><span class="ok">✓</span><span>1 volume de Histórias da Bíblia para Colorir, com 24 páginas para colorir</span></li>
-        <li><span class="ok">✓</span><span>Bônus daquele volume: guia do adulto, cartaz de progresso, marcadores e certificado</span></li>
-        <li><span class="ok">✓</span><span>Cartões de Versículo para Memorizar Brincando</span></li>
-        <li><span class="ok">✓</span><span>30 Atividades Bíblicas sem Tela para Fazer em Família</span></li>
-        <li class="nao"><span class="marca-nao">-</span><span>Os outros 2 volumes e o bônus deles</span><span class="so">só no kit</span></li>
         <li class="nao"><span class="marca-nao">-</span><span>Enquanto Você Dorme, Enquanto Você Espera e os 6 bônus de oração</span><span class="so">só na Coleção</span></li>
       </ul>
+      <p class="economia">Separados, os 3 volumes saem por R$ 59,70. No kit, você economiza R$ 11,80.</p>
+      <p class="bonus-frase">Você recebe ainda R$ 39,80 em bônus, sem pagar nada a mais por eles.</p>
+      <span class="preco"><span class="de">de <s>R$ 97,00</s></span><small>por, pagamento único</small>R$ 47,90</span><br>
+      <a class="botao" href="https://pay.kiwify.com.br/rz7kz4Y">Quero os 3 volumes</a>
     </div>
-  </section>
 
-  <section>
-    <h2 class="titulo-secao">Quer a coleção inteira da família?</h2>
-    <p class="intro-secao">Histórias da Bíblia para Colorir junto com os dois livros de oração, para cada fase da sua casa.</p>
-    <a class="oferta" href="https://pay.kiwify.com.br/41kbFR1">
+    <div class="oferta oferta-box">
       <span class="selo">O mais completo</span>
       <div class="capas">
         <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Histórias da Bíblia para Colorir, Volume 1">
@@ -331,17 +321,21 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
         <img src="capa-enquanto-voce-espera.png" alt="Capa do livro Enquanto Você Espera">
       </div>
       <h3>Coleção Família Completa</h3>
-      <p class="descricao">Tudo junto: Histórias da Bíblia para Colorir nos 3 volumes, mais Enquanto Você Dorme e Enquanto Você Espera, com todos os bônus incluídos.</p>
+      <p class="descricao">Tudo junto, para cada fase da sua casa: colorir com as crianças e orar por elas todos os dias.</p>
       <ul class="checklist">
-        <li><span class="ok">✓</span><span>Histórias da Bíblia para Colorir, Volume 1, Volume 2 e Volume 3, com o bônus dos 3 volumes</span></li>
+        <li><span class="ok">✓</span><span>Kit completo de Histórias da Bíblia para Colorir, Volume 1, Volume 2 e Volume 3, com o bônus dos 3 volumes</span></li>
         <li><span class="ok">✓</span><span>Cartões de Versículo para Memorizar Brincando e 30 Atividades Bíblicas sem Tela para Fazer em Família</span></li>
         <li><span class="ok">✓</span><span>Enquanto Você Dorme, com 365 orações</span></li>
         <li><span class="ok">✓</span><span>Enquanto Você Espera, com 40 semanas de oração na gestação</span></li>
         <li><span class="ok">✓</span><span>Os 6 bônus dos livros de oração: cartões para a mala da maternidade, caixinha de promessas do bebê, carta guiada, cartões para as noites difíceis, bênçãos para declarar e caixinha de promessas da criança</span></li>
       </ul>
+      <p class="economia">Por mais R$ 30,00 que o kit, você leva também os dois livros de oração e os 6 bônus deles.</p>
+      <p class="bonus-frase">Você recebe ainda R$ 175,20 em bônus, sem pagar nada a mais por eles.</p>
       <span class="preco"><span class="de">de <s>R$ 221,00</s></span><small>por, pagamento único</small>R$ 77,90</span><br>
-      <span class="botao">Quero a coleção completa</span>
-    </a>
+      <a class="botao" href="https://pay.kiwify.com.br/41kbFR1">Quero a coleção completa</a>
+    </div>
+
+    <p class="comparacao"><strong>Resumo simples:</strong> 1 volume para começar, kit para colorir completo, Coleção para ter tudo da família.</p>
   </section>
 
   <div class="garantia">
@@ -378,12 +372,8 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
   <div class="final">
     <h2>Hoje pode ser o dia de trocar a tela por uma história</h2>
     <p>Garanta Histórias da Bíblia para Colorir pelo preço de lançamento e comece a semear a fé no coração do seu filho, brincando junto.</p>
-    <a class="oferta destaque" style="margin-top:26px" href="https://pay.kiwify.com.br/rz7kz4Y">
-      <h3>Histórias da Bíblia para Colorir, kit com os 3 volumes</h3>
-      <p class="descricao">24 páginas para colorir em cada volume, de 3 a 10 anos, com os bônus incluídos.</p>
-      <span class="preco"><span class="de">de <s>R$ 97,00</s></span><small>por, pagamento único</small>R$ 47,90</span><br>
-      <span class="botao">Quero os 3 volumes</span>
-    </a>
+    <p style="margin-top:22px"><span class="preco"><span class="de">Kit com os 3 volumes, de <s>R$ 97,00</s></span><small>por, pagamento único</small>R$ 47,90</span></p>
+    <a class="botao" href="https://pay.kiwify.com.br/rz7kz4Y">Quero os 3 volumes</a>
   </div>
 
   <footer>
