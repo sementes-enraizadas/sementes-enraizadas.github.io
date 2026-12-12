@@ -131,6 +131,19 @@ body{font-size:16px}
 .covers{display:flex;gap:10px;justify-content:center;margin:18px 0 4px}
 .covers img{width:74px;height:auto;border-radius:6px;box-shadow:0 8px 20px rgba(74,47,53,.25);border:1px solid rgba(74,47,53,.12)}
 .offer.hot .covers img{border-color:rgba(251,245,238,.25)}
+
+.bonus-sec{background:#fff;border-radius:24px;padding:clamp(32px,5vw,52px);margin-top:56px}
+.bonus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:36px;text-align:left}
+.bonus-col h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:21px;margin-bottom:16px;color:#7A3F36}
+.bonus-col ul{list-style:none;padding:0;display:grid;gap:16px}
+.bonus-col li{font-size:14.5px;line-height:1.55;color:#6B4A50;display:flex;justify-content:space-between;gap:14px}
+.bonus-col li strong{color:#4A2F35}
+.bonus-col .valor{flex:0 0 auto;font-weight:600;color:#A8782E;white-space:nowrap}
+.bonus-oferta{font-size:14px;line-height:1.55;border-top:1px dashed #E0C99A;padding-top:14px;margin:-14px 0 26px}
+.bonus-oferta strong{color:#9A7B2D}
+.offer.hot .bonus-oferta{border-top-color:rgba(216,174,106,.5)}
+.offer.hot .bonus-oferta strong{color:#D8AE6A}
+@media(max-width:880px){.bonus-grid{grid-template-columns:1fr;gap:30px}}
 </style>
 
 <div data-canvas-width="1280" data-canvas-height="5800" data-document-role="page" data-label="Página de vendas">
@@ -186,23 +199,34 @@ body{font-size:16px}
 <div id="oferta" class="sec"><div class="wrap">
 <div style="text-align:center"><p class="eyebrow">Escolha como começar</p>
 <h2 class="h2">Três jeitos de orar pelo seu bebê</h2></div>
+<div class="bonus-sec"><div style="text-align:center"><p class="eyebrow">Bônus incluídos</p>
+<h2 class="h2">Bônus para acompanhar cada fase</h2>
+<p class="muted small" style="margin:14px auto 0;max-width:620px">Cada bônus é um PDF para imprimir e usar em casa, incluído sem custo extra no lançamento, conforme a oferta escolhida.</p></div>
+<div class="bonus-grid">
+<div class="bonus-col"><h3>Com o Enquanto Você Espera</h3><ul><li><span><strong>Cartões de Versículo para a Mala da Maternidade.</strong> Imprimir, recortar e abrir um em cada momento do parto.</span><span class="valor">R$ 19,90</span></li><li><span><strong>Caixinha de Promessas para o Bebê no Ventre.</strong> 40 tirinhas para recortar, dobrar e tirar do pote, com rótulo editável com o nome do bebê.</span><span class="valor">R$ 27,90</span></li><li><span><strong>Carta Guiada para o Seu Bebê.</strong> Perguntas guiadas para escrever na gestação e guardar para entregar no futuro.</span><span class="valor">R$ 19,90</span></li></ul></div>
+<div class="bonus-col"><h3>Com o Enquanto Você Dorme</h3><ul><li><span><strong>Cartões de Oração para as Noites Difíceis.</strong> 12 cartões para deixar ao lado da cama e ler na hora difícil.</span><span class="valor">R$ 19,90</span></li><li><span><strong>Bênçãos para Declarar sobre os Filhos.</strong> 30 bênçãos curtas para falar em voz alta antes de dormir.</span><span class="valor">R$ 19,90</span></li><li><span><strong>Caixinha de Promessas para a Criança.</strong> 52 tirinhas para tirar do pote, uma por noite depois da oração, com rótulo editável com o nome.</span><span class="valor">R$ 27,90</span></li></ul></div>
+<div class="bonus-col"><h3>Com o Colorir a Bíblia</h3><ul><li><span><strong>Cartões de Versículo para Memorizar Brincando.</strong> 12 cartões, um por história, com jogo simples por idade.</span><span class="valor">R$ 19,90</span></li><li><span><strong>30 Atividades Bíblicas sem Tela para Fazer em Família.</strong> Uma por dia ou no fim de semana, com materiais e tempo indicados.</span><span class="valor">R$ 19,90</span></li><li><span>E ainda os bônus do Colorir: guia para os pais, pôster, marcadores de página e certificado.</span></li></ul></div>
+</div></div>
 <div class="offers">
 <div class="offer"><p class="badge">ESSENCIAL</p><h3 class="h3">Enquanto Você Dorme</h3>
 <p class="was">De R$ 67,00</p><p class="price">R$ 37,90</p><p class="save">Economize R$ 29,10</p>
 <div class="covers"><img src="capa-enquanto-voce-dorme.png" alt="Capa — Enquanto Você Dorme"></div>
 <ul class="list"><li>365 orações e 365 versículos</li><li>12 blocos · 565 páginas em PDF</li><li>Menos de R$ 0,11 por oração</li></ul>
+<p class="bonus-oferta"><strong>Bônus incluídos:</strong> os 3 bônus do Enquanto Você Dorme. R$ 67,70 em bônus, incluídos sem custo extra no lançamento.</p>
 <!-- LINK DO CHECKOUT 1 (Essencial): troque o href abaixo -->
 <a class="btn" data-checkout="essencial" href="https://pay.kiwify.com.br/CsOMJhU">Quero o Essencial — R$ 37,90</a></div>
 <div class="offer hot"><p class="badge">MAIS ESCOLHIDO · COMPLETO</p><h3 class="h3">Dorme + Espera</h3>
 <p class="was">De R$ 97,00</p><p class="price">R$ 57,90</p><p class="save">Economize R$ 39,10</p>
 <div class="covers"><img src="capa-enquanto-voce-dorme.png" alt="Capa — Enquanto Você Dorme"><img src="capa-enquanto-voce-espera.png" alt="Capa — Enquanto Você Espera"></div>
 <ul class="list"><li>Enquanto Você Dorme · 365 orações</li><li>Enquanto Você Espera · 280 orações para gestantes, 40 semanas, 594 páginas</li></ul>
+<p class="bonus-oferta"><strong>Bônus incluídos:</strong> os 3 bônus do Enquanto Você Dorme e os 3 do Enquanto Você Espera. R$ 135,40 em bônus, incluídos sem custo extra no lançamento.</p>
 <!-- LINK DO CHECKOUT 2 (Completo): troque o href abaixo -->
 <a class="btn gold" data-checkout="completo" href="https://pay.kiwify.com.br/Cal8GXD">Quero o Completo — R$ 57,90</a></div>
 <div class="offer"><p class="badge">MAIS VANTAJOSO · FAMÍLIA COMPLETA</p><h3 class="h3">Dorme + Espera + Colorir a Bíblia</h3>
 <p class="was">De R$ 221,00</p><p class="price">R$ 77,90</p><p class="save">Economize R$ 143,10</p>
 <div class="covers"><img src="capa-enquanto-voce-dorme.png" alt="Capa — Enquanto Você Dorme"><img src="capa-enquanto-voce-espera.png" alt="Capa — Enquanto Você Espera"><img src="previa-colorir-vol1-capa.jpg" alt="Capa — Colorindo a Bíblia, Volume 1"></div>
 <ul class="list"><li>Enquanto Você Dorme · 365 orações</li><li>Enquanto Você Espera · 280 orações para gestantes, 40 semanas, 594 páginas</li><li>Colorir a Bíblia · 3 volumes + 3 bônus</li></ul>
+<p class="bonus-oferta"><strong>Bônus incluídos:</strong> os 8 bônus novos, dos dois livros de oração e do Colorir, mais o guia para os pais, o pôster, os marcadores de página e o certificado. R$ 175,20 em bônus novos, incluídos sem custo extra no lançamento.</p>
 <!-- LINK DO CHECKOUT 3 (Família Completa): troque o href abaixo -->
 <a class="btn" data-checkout="familia" href="https://pay.kiwify.com.br/41kbFR1">Quero a Família Completa — R$ 77,90</a></div>
 </div>
