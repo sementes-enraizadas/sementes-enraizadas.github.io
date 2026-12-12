@@ -1,362 +1,315 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f4ec">
+<meta name="description" content="Histórias da Bíblia para Colorir: três volumes em PDF para ler, pintar e conversar em família.">
 <title>Histórias da Bíblia para Colorir | Sementes Enraizadas</title>
-<meta name="description" content="Histórias da Bíblia para Colorir, kit com os 3 volumes: vocês leem a história, a criança pinta e conversam sobre o princípio. 36 páginas para colorir em cada volume, 108 páginas para colorir no kit, de 3 a 10 anos. PDF para imprimir em casa, acesso imediato, Pix ou cartão, garantia de 7 dias.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '3256609114414918');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --creme: #FAF4EC;
-    --papel: #F5EADC;
-    --rosa: #B5737A;
-    --rosa-escuro: #97585F;
-    --dourado: #C6A461;
-    --tinta: #3B2F2C;
-    --suave: #7A6A64;
-    --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-    --sans: "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: var(--creme); color: var(--tinta); font-family: var(--sans); line-height: 1.65; -webkit-font-smoothing: antialiased; }
-  .wrap { max-width: 640px; margin: 0 auto; padding: 0 22px; }
-  header { text-align: center; padding: 40px 0 6px; }
-  .logo { width: 88px; height: 88px; margin: 0 auto 12px; border: 1px solid var(--dourado); border-radius: 50%; overflow: hidden; background: #FFFDF9; box-shadow: 0 10px 26px -16px rgba(59,47,44,.45); }
-  .logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .marca { font-family: var(--serif); font-size: 1.05rem; color: var(--suave); }
-  .marca strong { font-weight: 600; color: var(--tinta); }
-  .hero { text-align: center; padding-top: 26px; }
-  .hero .olho { font-size: .8rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #9A7B2D; margin-bottom: 12px; }
-  .hero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.1rem, 8vw, 3rem); line-height: 1.14; margin-bottom: 14px; }
-  .hero p { color: var(--suave); font-size: 1.03rem; max-width: 480px; margin: 0 auto; }
-  .capas-hero { display: flex; justify-content: center; gap: 12px; margin: 30px auto 6px; }
-  .capas-hero img { width: 31%; max-width: 170px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 10px; border: 1px solid #EADBC8; box-shadow: 0 18px 34px -22px rgba(59,47,44,.5); display: block; background: #FFFDF9; }
-  .lancamento { margin: 24px auto 0; max-width: 460px; background: var(--papel); border: 1px solid #E7D3B0; border-radius: 14px; padding: 12px 18px; font-size: .95rem; color: var(--rosa-escuro); font-weight: 600; }
-  .beneficios { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 18px; margin-top: 20px; font-size: .92rem; color: var(--suave); }
-  section { padding: 48px 0 4px; }
-  .titulo-secao { font-family: var(--serif); font-weight: 500; font-size: 1.85rem; line-height: 1.2; text-align: center; margin-bottom: 8px; }
-  .intro-secao { text-align: center; color: var(--suave); font-size: .97rem; max-width: 500px; margin: 0 auto 26px; }
-  .dor { display: grid; gap: 12px; }
-  .dor div { background: #FFFDF9; border: 1px solid #EADBC8; border-radius: 16px; padding: 20px 22px; }
-  .dor h3 { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; margin-bottom: 4px; }
-  .dor p { color: var(--suave); font-size: .96rem; }
-  .passos { display: grid; gap: 12px; }
-  .passo { display: flex; gap: 16px; align-items: flex-start; background: #FFFDF9; border: 1px solid #EADBC8; border-radius: 16px; padding: 20px 22px; }
-  .passo .num { flex: 0 0 auto; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--dourado); color: #9A7B2D; font-family: var(--serif); font-size: 1.2rem; font-weight: 600; display: flex; align-items: center; justify-content: center; }
-  .passo h3 { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; margin-bottom: 2px; }
-  .passo p { color: var(--suave); font-size: .96rem; }
-  .volume-card { background: #FFFDF9; border: 1px solid #EADBC8; border-radius: 18px; padding: 26px 22px; margin-bottom: 16px; text-align: center; }
-  .volume-card img { width: 190px; max-width: 62vw; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 10px; border: 1px solid #EADBC8; display: block; margin: 0 auto 16px; background: var(--papel); }
-  .volume-card h3 { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; line-height: 1.2; margin-bottom: 6px; }
-  .volume-card .historias { color: var(--suave); font-size: .97rem; }
-  .volume-card .detalhe { color: #9A7B2D; font-size: .9rem; font-weight: 700; margin-top: 8px; }
-  .bonus-bloco { text-align: left; background: #FFF9EF; border: 1px solid #EFE0CB; border-radius: 16px; padding: 20px 20px 16px; }
-  .bonus-titulo { font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #9A7B2D; margin-bottom: 12px; text-align: center; }
-  .bonus-bloco ul { list-style: none; display: grid; gap: 11px; }
-  .bonus-bloco li { display: flex; justify-content: space-between; gap: 14px; font-size: .92rem; line-height: 1.5; color: var(--suave); }
-  .bonus-bloco li strong { color: var(--tinta); font-weight: 700; }
-  .bonus-bloco .valor { flex: 0 0 auto; font-weight: 700; color: #9A7B2D; white-space: nowrap; }
-  .bonus-total { font-size: .95rem; font-weight: 700; color: var(--rosa-escuro); border-top: 1px dashed #E0C99A; padding-top: 12px; margin-top: 14px; text-align: center; }
-  .oferta { display: block; background: #FFFDF9; border: 1px solid #EADBC8; border-radius: 18px; padding: 28px 22px; margin-bottom: 16px; text-decoration: none; color: inherit; text-align: center; }
-  .oferta.destaque { background: var(--papel); border-color: var(--dourado); box-shadow: 0 14px 30px -22px rgba(198,164,97,.9); }
-  .oferta .selo { display: inline-block; font-size: .82rem; color: #7B5B1E; background: #F3E6C7; border-radius: 999px; padding: 2px 12px; margin-bottom: 10px; }
-  .oferta h3 { font-family: var(--serif); font-size: 1.55rem; font-weight: 600; line-height: 1.2; margin-bottom: 6px; }
-  .oferta .descricao { color: var(--suave); font-size: .96rem; max-width: 460px; margin: 0 auto 16px; }
-  .oferta .capas { display: flex; justify-content: center; gap: 10px; margin-bottom: 16px; }
-  .oferta .capas img { width: 96px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #EADBC8; display: block; background: #FFFDF9; }
-  .preco { font-family: var(--serif); font-size: 1.9rem; font-weight: 600; line-height: 1.1; }
-  .preco .de { font-family: var(--sans); font-size: .88rem; color: var(--suave); font-weight: 400; display: block; line-height: 1.35; }
-  .preco small { font-family: var(--sans); font-size: .8rem; color: var(--suave); font-weight: 400; display: block; line-height: 1.3; }
-  .botao { display: inline-block; background: var(--rosa); color: #FFF9F3; font-weight: 700; font-size: 1rem; padding: 14px 28px; border-radius: 999px; text-align: center; margin-top: 16px; transition: background .2s ease; }
-  .oferta:hover .botao { background: var(--rosa-escuro); }
-  .oferta:focus-visible { outline: 2px solid var(--dourado); outline-offset: 3px; }
-  .volumes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-  .volume { background: #FFFDF9; border: 1px solid #EADBC8; border-radius: 14px; padding: 16px 10px; text-align: center; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 6px; align-items: center; }
-  .volume img { width: 100%; max-width: 110px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #EADBC8; display: block; background: var(--papel); }
-  .volume .numero { font-family: var(--serif); font-size: 1.12rem; font-weight: 600; line-height: 1.25; }
-  .volume .assunto { font-size: .8rem; color: var(--suave); line-height: 1.4; }
-  .volume .preco { font-size: 1.3rem; }
-  .volume .preco .de { font-size: .78rem; }
-  .volume .botao { font-size: .86rem; padding: 9px 18px; margin-top: 6px; }
-  .volume:hover .botao { background: var(--rosa-escuro); }
-
-  .checklist { text-align: left; max-width: 440px; margin: 16px auto 4px; list-style: none; display: grid; gap: 8px; font-size: .93rem; }
-  .checklist li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.45; }
-  .checklist .ok { color: #9A7B2D; font-weight: 700; flex: 0 0 auto; }
-  .checklist .nao { color: var(--suave); }
-  .checklist .nao .marca-nao { color: #C9B8AC; font-weight: 700; flex: 0 0 auto; }
-  .checklist .so { margin-left: auto; flex: 0 0 auto; font-size: .78rem; font-weight: 700; color: var(--rosa-escuro); background: #F7E8E4; border-radius: 999px; padding: 1px 10px; white-space: nowrap; }
-  a.botao { text-decoration: none; }
-  a.botao:hover { background: var(--rosa-escuro); }
-  .bonus-frase { font-size: .95rem; font-weight: 700; color: var(--rosa-escuro); margin: 14px auto 2px; max-width: 440px; }
-  .economia { font-size: .95rem; font-weight: 700; color: #7B5B1E; background: #F3E6C7; border-radius: 12px; padding: 10px 14px; margin: 14px auto 2px; max-width: 440px; }
-  .escolhas { display: grid; gap: 10px; max-width: 440px; margin: 16px auto 0; text-align: left; }
-  .escolha-volume { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #FFFDF9; border: 1px solid #E7D3B0; border-radius: 14px; padding: 12px 14px; text-decoration: none; color: inherit; }
-  .escolha-volume strong { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; display: block; line-height: 1.25; }
-  .escolha-volume .historias-curto { color: var(--suave); font-size: .85rem; line-height: 1.4; display: block; }
-  .escolha-volume .botao-pequeno { flex: 0 0 auto; background: var(--rosa); color: #FFF9F3; font-weight: 700; font-size: .85rem; padding: 9px 16px; border-radius: 999px; white-space: nowrap; }
-  .escolha-volume:hover .botao-pequeno { background: var(--rosa-escuro); }
-  .comparacao { text-align: center; color: var(--suave); font-size: .97rem; max-width: 500px; margin: 6px auto 0; }
-  .comparacao strong { color: var(--tinta); }
-  .garantia { margin-top: 44px; text-align: center; padding: 26px 20px; border-top: 1px solid #E7D3B0; border-bottom: 1px solid #E7D3B0; color: var(--suave); font-size: .96rem; }
-  .garantia strong { color: var(--tinta); }
-  .faq { display: grid; gap: 12px; }
-  .faq div { background: #FFFDF9; border: 1px solid #EADBC8; border-radius: 16px; padding: 18px 22px; }
-  .faq h3 { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; margin-bottom: 3px; }
-  .faq p { color: var(--suave); font-size: .95rem; }
-  .final { text-align: center; padding: 52px 0 10px; }
-  .final h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.8rem, 6vw, 2.3rem); line-height: 1.2; margin-bottom: 12px; }
-  .final p { color: var(--suave); max-width: 460px; margin: 0 auto; }
-  footer { text-align: center; padding: 36px 0 52px; color: var(--suave); font-size: .92rem; }
-  footer .assinatura { font-family: var(--serif); font-size: 1rem; }
-  @media (max-width: 520px) {
-    .volumes { grid-template-columns: 1fr; }
-    .volume { flex-direction: row; justify-content: space-between; text-align: left; padding: 14px 16px; }
-    .volume img { width: 56px; }
-    .volume .textos { flex: 1; }
-    .oferta .capas img { width: 80px; }
-  }
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+:root{
+  --paper:#f8f5ee;--cream:#fffdf8;--ink:#28352f;--muted:#68736b;
+  --green:#526b58;--green-dark:#344b3b;--sage:#e7ede4;--sage2:#d7e1d3;
+  --peach:#e9b8a4;--peach-soft:#f7e8df;--gold:#c5a36a;--line:#e8e1d5;
+  --shadow:0 22px 60px rgba(54,65,52,.10);--radius:24px;--max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.container{width:min(var(--max),calc(100% - 44px));margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--green);font-size:.75rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase}
+.eyebrow:before{content:"";width:26px;height:1px;background:var(--gold)}
+h1,h2,h3{font-family:"Playfair Display",serif;font-weight:600;line-height:1.12;letter-spacing:-.025em}
+h1{font-size:clamp(2.8rem,6.3vw,5.25rem);margin:22px 0 20px;max-width:700px}
+h2{font-size:clamp(2.1rem,4.5vw,3.5rem);margin:15px 0}
+h3{font-size:1.5rem;margin:0 0 10px}
+p{margin:0 0 16px;color:var(--muted)}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;min-height:54px;padding:0 25px;border-radius:999px;background:var(--green);color:white;text-decoration:none;font-weight:700;box-shadow:0 9px 22px rgba(52,75,59,.18);transition:.2s transform,.2s background}
+.btn:hover{transform:translateY(-2px);background:var(--green-dark)}
+.btn.secondary{background:var(--cream);color:var(--green-dark);border:1px solid var(--line);box-shadow:none}
+.btn.small{min-height:46px;padding:0 20px;font-size:.92rem}
+header{position:sticky;top:0;z-index:20;background:rgba(248,245,238,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(220,213,201,.7)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;letter-spacing:-.02em}
+.brand-mark{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--sage);color:var(--green);font-size:1.2rem}
+.navlinks{display:flex;align-items:center;gap:25px;font-size:.9rem;color:var(--muted)}
+.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--green)}
+.hero{padding:72px 0 80px;overflow:hidden;position:relative}
+.hero:before{content:"";position:absolute;width:500px;height:500px;border-radius:50%;background:var(--sage);right:-180px;top:-140px;opacity:.72}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:48px;position:relative}
+.hero-copy{padding:18px 0}
+.hero-copy .lead{font-size:1.13rem;max-width:590px;line-height:1.8}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 22px}
+.trustline{display:flex;flex-wrap:wrap;gap:9px 18px;font-size:.82rem;color:var(--muted)}
+.trustline span{display:inline-flex;align-items:center;gap:7px}
+.trustline span:before{content:"✓";color:var(--green);font-weight:700}
+.book-stage{min-height:490px;display:flex;align-items:center;justify-content:center;position:relative}
+.book-stack{position:relative;width:min(100%,470px);height:430px}
+.book{position:absolute;width:48%;height:auto;filter:drop-shadow(0 22px 20px rgba(43,54,45,.18));border-radius:5px}
+.book.one{left:5%;top:45px;transform:rotate(-8deg);z-index:1}
+.book.two{left:28%;top:8px;transform:rotate(1deg);z-index:3}
+.book.three{right:2%;top:55px;transform:rotate(8deg);z-index:2}
+.note{position:absolute;z-index:4;bottom:12px;left:50%;transform:translateX(-50%) rotate(-3deg);background:var(--cream);padding:13px 20px;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:12px;font-family:"Playfair Display",serif;font-size:1.12rem;color:var(--green-dark);white-space:nowrap}
+.section{padding:88px 0}
+.section-head{text-align:center;max-width:720px;margin:0 auto 42px}
+.section-head p{font-size:1.05rem}
+.problem{background:var(--cream)}
+.problem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.soft-card{padding:28px;border:1px solid var(--line);border-radius:var(--radius);background:white}
+.icon{width:46px;height:46px;border-radius:15px;background:var(--peach-soft);display:grid;place-items:center;font-size:1.2rem;margin-bottom:19px;color:var(--green-dark)}
+.soft-card p{font-size:.95rem;margin:0}
+.promise{background:var(--sage);position:relative;overflow:hidden}
+.promise-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}
+.promise-art{background:var(--cream);border-radius:30px;padding:28px;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.8)}
+.promise-art img{width:100%;max-height:420px;object-fit:contain;border-radius:12px}
+.steps{display:grid;gap:22px;margin-top:28px}
+.step{display:grid;grid-template-columns:46px 1fr;gap:15px;align-items:start}
+.step-no{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;font-weight:700}
+.step h3{font-family:"DM Sans";font-size:1.05rem;letter-spacing:0;margin:2px 0 5px}
+.step p{margin:0;font-size:.94rem}
+.volumes{background:var(--paper)}
+.volume-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.volume-card{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 8px 28px rgba(54,65,52,.045);transition:.2s transform}
+.volume-card:hover{transform:translateY(-5px)}
+.cover-wrap{height:300px;display:flex;align-items:center;justify-content:center;background:var(--sage);border-radius:17px;padding:18px;margin-bottom:22px}
+.cover-wrap img{height:100%;width:100%;object-fit:contain;filter:drop-shadow(0 12px 13px rgba(40,53,47,.13))}
+.volume-card p{font-size:.93rem}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.pill{background:var(--sage);color:var(--green-dark);padding:6px 10px;border-radius:30px;font-size:.76rem;font-weight:700}
+.preview{background:var(--cream)}
+.preview-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.preview-board{display:grid;grid-template-columns:1fr 1fr;gap:14px;transform:rotate(-2deg)}
+.preview-sheet{background:white;border:1px solid var(--line);border-radius:8px;padding:14px;box-shadow:var(--shadow);aspect-ratio: .76;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.preview-sheet svg{width:100%;height:75%;stroke:#6e776e;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.preview-sheet img{width:100%;height:82%;object-fit:contain;border-radius:4px}
+.preview-sheet small{font-size:.68rem;color:#8a9188;margin-top:8px}
+.preview-sheet:nth-child(2){transform:translateY(24px) rotate(4deg)}
+.preview-sheet:nth-child(3){transform:translateY(-12px) rotate(3deg)}
+.preview-sheet:nth-child(4){transform:translateY(14px) rotate(-3deg)}
+.preview-copy p{max-width:520px}
+.preview-copy .btn{margin-top:12px}
+.bonus{background:var(--peach-soft)}
+.bonus-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.bonus-item{background:rgba(255,253,248,.8);border:1px solid rgba(197,163,106,.25);border-radius:18px;padding:21px}
+.bonus-item .icon{background:#fff7f0}
+.bonus-item h3{font-family:"DM Sans";font-size:1rem;letter-spacing:0}
+.bonus-item p{font-size:.85rem;margin:0}
+.offer{background:var(--cream)}
+.offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch;max-width:930px;margin:auto}
+.offer-card{border:1px solid var(--line);border-radius:28px;padding:30px;background:white;display:flex;flex-direction:column}
+.offer-card.featured{border:2px solid var(--green);box-shadow:var(--shadow);position:relative}
+.ribbon{align-self:flex-start;border-radius:30px;background:var(--sage);color:var(--green-dark);font-size:.74rem;font-weight:700;padding:7px 12px;margin-bottom:16px}
+.offer-card.featured .ribbon{background:var(--green);color:white}
+.price-label{font-size:.8rem;color:var(--muted);margin-top:20px}
+.price{font-family:"Playfair Display";font-size:3.4rem;line-height:1.1;color:var(--green-dark);margin:3px 0}
+.price small{font-family:"DM Sans";font-size:.9rem;color:var(--muted)}
+.old-price{font-size:.9rem;color:#8d918a}
+.offer-card ul{padding:0;list-style:none;margin:22px 0 26px;display:grid;gap:12px}
+.offer-card li{font-size:.9rem;color:var(--muted);display:flex;gap:9px}
+.offer-card li:before{content:"✓";color:var(--green);font-weight:700}
+.offer-card .btn{margin-top:auto}
+.offer-note{text-align:center;font-size:.85rem;margin-top:22px}
+.guarantee{background:var(--sage)}
+.guarantee-inner{max-width:820px;margin:auto;display:flex;align-items:center;gap:28px;background:var(--cream);padding:32px;border:1px solid rgba(82,107,88,.12);border-radius:26px}
+.seal{width:92px;height:92px;flex:0 0 92px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--green);font-family:"Playfair Display";text-align:center;line-height:1.1}
+.seal b{font-size:1.6rem}.seal span{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase}
+.faq{background:var(--paper)}
+.faq-list{max-width:800px;margin:auto;display:grid;gap:10px}
+details{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:19px 22px}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:15px}
+summary:after{content:"+";font-size:1.3rem;color:var(--green)}
+details[open] summary:after{content:"−"}
+details p{margin:14px 0 0;font-size:.94rem}
+.final-cta{background:var(--green-dark);color:white;text-align:center;padding:78px 0}
+.final-cta h2{max-width:750px;margin:14px auto;color:white}
+.final-cta p{color:rgba(255,255,255,.78);max-width:600px;margin:0 auto 25px}
+.final-cta .btn{background:var(--peach);color:#3f463d;box-shadow:none}
+footer{padding:30px 0;color:var(--muted);font-size:.82rem}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.mobile-bar{display:none}
+@media(max-width:900px){
+ .hero-grid,.promise-grid,.preview-grid{grid-template-columns:1fr}
+ .hero{padding:52px 0 62px}.hero-copy{text-align:center}.hero-copy h1,.hero-copy .lead{margin-left:auto;margin-right:auto}
+ .hero-actions,.trustline{justify-content:center}.book-stage{min-height:410px}
+ .promise-art{max-width:520px;margin:auto}.promise-copy{max-width:680px;margin:auto}
+ .bonus-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:650px){
+ .container{width:min(100% - 32px,var(--max))}
+ .nav{height:66px}.navlinks{display:none}.nav .btn{min-height:42px;padding:0 15px;font-size:.82rem}
+ .hero{padding:42px 0 48px}.hero-grid{gap:12px}h1{font-size:clamp(2.55rem,12vw,3.8rem)}
+ .hero-copy .lead{font-size:1rem}.book-stage{min-height:330px}.book-stack{height:320px;max-width:370px}
+ .book{width:49%}.book.one{top:45px}.book.two{top:12px}.book.three{top:52px}.note{font-size:.95rem;bottom:0}
+ .section{padding:64px 0}.section-head{margin-bottom:30px}
+ .problem-grid,.volume-grid,.offer-grid{grid-template-columns:1fr}
+ .soft-card{padding:23px}.cover-wrap{height:280px}
+ .preview-grid{gap:34px}.preview-board{max-width:420px;margin:auto}
+ .bonus-grid{grid-template-columns:1fr 1fr;gap:10px}.bonus-item{padding:16px}.bonus-item h3{font-size:.9rem}
+ .offer-card{padding:25px}.price{font-size:3rem}
+ .guarantee-inner{padding:23px;align-items:flex-start;gap:17px}.seal{width:70px;height:70px;flex-basis:70px}
+ .seal b{font-size:1.3rem}.seal span{font-size:.55rem}
+ .final-cta{padding:62px 0}
+ .mobile-bar{display:flex;position:fixed;z-index:30;bottom:0;left:0;right:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,248,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);align-items:center;justify-content:space-between;gap:12px}
+ .mobile-bar div{font-size:.75rem;color:var(--muted);line-height:1.25}.mobile-bar strong{display:block;color:var(--green-dark);font-size:1.05rem}
+ .mobile-bar .btn{min-height:44px;padding:0 17px;font-size:.82rem;white-space:nowrap}
+ footer{padding-bottom:95px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','3256609114414918');fbq('track','PageView');</script>
 </head>
 <body>
-<div class="wrap">
-
-  <header>
-    <div class="logo"><img src="sementes-enraizadas-logo.svg" alt="Sementes Enraizadas, mãe com bebê dentro de uma semente"></div>
-    <p class="marca"><strong>Sementes Enraizadas</strong></p>
-  </header>
-
-  <div class="hero">
-    <p class="olho">Histórias da Bíblia para Colorir</p>
-    <h1>Ensine a Bíblia ao seu filho brincando, longe da tela</h1>
-    <p>Histórias da Bíblia para Colorir é um material para pais cristãos, evangélicos ou católicos, brincarem com os filhos enquanto ensinam a Bíblia e os seus princípios. Vocês leem a história, a criança pinta e conversam sobre o princípio.</p>
-    <div class="capas-hero">
-      <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Histórias da Bíblia para Colorir, Volume 1">
-      <img src="previa-colorir-vol2-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, Volume 2">
-      <img src="previa-colorir-vol3-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, Volume 3">
-    </div>
-    <p class="lancamento">Kit com os 3 volumes pelo preço de lançamento, por tempo limitado. Garanta o seu agora.</p>
-    <p style="margin-top:18px"><a class="botao" href="https://pay.kiwify.com.br/rz7kz4Y">Quero o kit com os 3 volumes, R$ 47,90</a></p>
-    <div class="beneficios">
-      <span>De 3 a 10 anos</span>
-      <span>PDF para imprimir em casa</span>
-      <span>Acesso imediato</span>
-      <span>Pix ou cartão</span>
-      <span>Garantia de 7 dias</span>
-    </div>
+<header>
+ <div class="container nav">
+  <a class="brand" href="#top"><span class="brand-mark">✿</span><span>Sementes Enraizadas</span></a>
+  <nav class="navlinks" aria-label="Navegação principal">
+   <a href="#volumes">Os volumes</a><a href="#como-funciona">Como funciona</a><a href="#bonus">Bônus</a><a href="#ofertas">Ofertas</a>
+  </nav>
+  <a class="btn small" href="#ofertas">Ver opções <span aria-hidden="true">→</span></a>
+ </div>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="container hero-grid">
+  <div class="hero-copy">
+   <span class="eyebrow">Fé que floresce em família</span>
+   <h1>Uma história, algumas cores e um momento só de vocês.</h1>
+   <p class="lead">Transforme o tempo com seu filho em uma oportunidade de ler histórias da Bíblia, colorir juntos e conversar sobre valores que acompanham a vida.</p>
+   <div class="hero-actions">
+    <a class="btn" href="#ofertas">Quero conhecer os volumes <span aria-hidden="true">→</span></a>
+    <a class="btn secondary" href="https://tiagoesmael.github.io/enquanto-voce-dorme/amostra-historias.html" target="_blank" rel="noopener">Ver amostra gratuita</a>
+   </div>
+   <div class="trustline"><span>Para crianças de 3 a 10 anos</span><span>PDF para imprimir em casa</span><span>Acesso imediato</span></div>
   </div>
-
-  <section>
-    <h2 class="titulo-secao">Você reconhece essa cena?</h2>
-    <p class="intro-secao">Se a fé em casa anda difícil, o problema pode ser só a falta de um caminho simples.</p>
-    <div class="dor">
-      <div>
-        <h3>Só tela o dia inteiro</h3>
-        <p>Desenho, joguinho, vídeo atrás de vídeo. A criança fica quieta, mas a cabeça não para.</p>
-      </div>
-      <div>
-        <h3>Pouco tempo junto de verdade</h3>
-        <p>O dia corre, cada um no seu canto, e o momento de estar junto vai ficando para depois.</p>
-      </div>
-      <div>
-        <h3>Dificuldade de ensinar a Bíblia em casa</h3>
-        <p>Você quer passar a fé para o seu filho, mas não sabe por onde começar nem como prender a atenção dele.</p>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <h2 class="titulo-secao">Não é só um caderno para pintar</h2>
-    <p class="intro-secao">Histórias da Bíblia para Colorir foi feito para virar tempo junto: história lida, desenho pintado e conversa sobre o princípio.</p>
-    <div class="passos">
-      <div class="passo">
-        <span class="num">1</span>
-        <div>
-          <h3>Vocês leem a história</h3>
-          <p>Cada história vem contada em linguagem simples, para a criança acompanhar com você.</p>
-        </div>
-      </div>
-      <div class="passo">
-        <span class="num">2</span>
-        <div>
-          <h3>A criança pinta</h3>
-          <p>São 36 páginas para colorir em cada volume, 108 páginas para colorir no kit, com desenhos grandes e fáceis de pintar.</p>
-        </div>
-      </div>
-      <div class="passo">
-        <span class="num">3</span>
-        <div>
-          <h3>Vocês conversam sobre o princípio</h3>
-          <p>Enquanto pinta, a criança fala do que entendeu e o princípio fica guardado no coração.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <h2 class="titulo-secao">Os 3 volumes</h2>
-    <p class="intro-secao">Cada volume de Histórias da Bíblia para Colorir tem 42 páginas, com 36 páginas para colorir, para crianças de 3 a 10 anos.</p>
-
-    <div class="volume-card">
-      <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Histórias da Bíblia para Colorir, Volume 1">
-      <h3>Histórias da Bíblia para Colorir, Volume 1</h3>
-      <p class="historias">Noé, Jardim do Éden, Sansão, Davi e Golias.</p>
-      <p class="detalhe">42 páginas, 36 páginas para colorir</p>
-    </div>
-
-    <div class="volume-card">
-      <img src="previa-colorir-vol2-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, Volume 2">
-      <h3>Histórias da Bíblia para Colorir, Volume 2</h3>
-      <p class="historias">Jonas, Daniel, Nascimento de Jesus, Páscoa.</p>
-      <p class="detalhe">42 páginas, 36 páginas para colorir</p>
-    </div>
-
-    <div class="volume-card">
-      <img src="previa-colorir-vol3-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, Volume 3">
-      <h3>Histórias da Bíblia para Colorir, Volume 3</h3>
-      <p class="historias">José no Egito, Moisés, Rute, Ester.</p>
-      <p class="detalhe">42 páginas, 36 páginas para colorir</p>
-    </div>
-  </section>
-
-  <section>
-    <h2 class="titulo-secao">Quer ver uma história antes de decidir?</h2>
-    <p class="intro-secao">Leia a <a href="amostra-historias.html" style="color:var(--rosa-escuro);font-weight:700">amostra gratuita de Histórias da Bíblia para Colorir</a>, imprima uma história e faça o momento junto com o seu filho. A amostra é só para conhecer, sem compra: para garantir o kit completo, use os botões de compra desta página.</p>
-  </section>
-
-  <section>
-    <h2 class="titulo-secao">Bônus incluídos</h2>
-    <p class="intro-secao">Quem leva o kit com os 3 volumes recebe os bônus dos 3 volumes. Tudo em PDF, para imprimir em casa.</p>
-    <div class="bonus-bloco">
-      <p class="bonus-titulo">Bônus incluídos</p>
-      <ul>
-        <li><span><strong>Cartões de Versículo para Memorizar Brincando.</strong> Um cartão por história, para a criança memorizar o versículo em jogo.</span><span class="valor">R$ 19,90</span></li>
-        <li><span><strong>30 Atividades Bíblicas sem Tela para Fazer em Família.</strong> Uma atividade por dia ou no fim de semana, para fazer juntos sem tela.</span><span class="valor">R$ 19,90</span></li>
-        <li><span><strong>Guia do adulto com plano de 4 semanas.</strong> Um roteiro simples para você conduzir uma história por semana, sem precisar preparar nada.</span></li>
-        <li><span><strong>Cartaz de progresso.</strong> A criança marca cada história terminada e vê o caminho andando na parede.</span></li>
-        <li><span><strong>Marcadores de página.</strong> Para marcar onde vocês pararam e voltar no dia seguinte.</span></li>
-        <li><span><strong>Certificado.</strong> Para entregar à criança quando ela terminar cada volume.</span></li>
-        <li><span><strong>Guia de cores de cada volume.</strong> Miniaturas coloridas de cada desenho, numeradas pela página, para ver no celular e se inspirar nas cores enquanto a criança pinta a folha impressa.</span></li><li><span><strong>Bônus de cada volume.</strong> Cada volume de Histórias da Bíblia para Colorir acompanha o bônus dele, para usar junto com as histórias.</span></li>
-      </ul>
-      <p class="bonus-total">Você recebe ainda R$ 39,80 em bônus, sem pagar nada a mais por eles.</p>
-    </div>
-  </section>
-
-  <section id="ofertas">
-    <h2 class="titulo-secao">Escolha como começar</h2>
-    <p class="intro-secao">Só 2 caminhos, sem confusão: o kit completo para colorir, ou a Coleção com tudo da família. Pagamento único, sem mensalidade. Acesso imediato por e-mail, Pix ou cartão, garantia de 7 dias.</p>
-
-    <div class="oferta oferta-box destaque">
-      <span class="selo">Kit completo, melhor valor para colorir</span>
-      <div class="capas">
-        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Histórias da Bíblia para Colorir, Volume 1">
-        <img src="previa-colorir-vol2-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, Volume 2">
-        <img src="previa-colorir-vol3-capa.svg" alt="Capa do Histórias da Bíblia para Colorir, Volume 3">
-      </div>
-      <h3>Histórias da Bíblia para Colorir, kit com os 3 volumes</h3>
-      <p class="descricao">Histórias da Bíblia para Colorir completo, 36 páginas para colorir em cada volume, 108 páginas para colorir no kit, de 3 a 10 anos.</p>
-      <ul class="checklist">
-        <li><span class="ok">✓</span><span>Histórias da Bíblia para Colorir, Volume 1, Volume 2 e Volume 3</span></li>
-        <li><span class="ok">✓</span><span>Bônus dos 3 volumes: guia do adulto, cartaz de progresso, marcadores e certificado de cada volume</span></li>
-        <li><span class="ok">✓</span><span>Cartões de Versículo para Memorizar Brincando</span></li>
-        <li><span class="ok">✓</span><span>30 Atividades Bíblicas sem Tela para Fazer em Família</span></li>
-        <li class="nao"><span class="marca-nao">-</span><span>Enquanto Você Dorme, Enquanto Você Espera e os 6 bônus de oração</span><span class="so">só na Coleção</span></li>
-      </ul>
-      <p class="economia">Separados, os 3 volumes saem por R$ 59,70. No kit, você economiza R$ 11,80.</p>
-      <p class="bonus-frase">Você recebe ainda R$ 39,80 em bônus, sem pagar nada a mais por eles.</p>
-      <span class="preco"><span class="de">de <s>R$ 97,00</s></span><small>por, pagamento único</small>R$ 47,90</span><br>
-      <a class="botao" href="https://pay.kiwify.com.br/rz7kz4Y">Quero os 3 volumes</a>
-    </div>
-
-    <div class="oferta oferta-box">
-      <span class="selo">O mais completo</span>
-      <div class="capas">
-        <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Histórias da Bíblia para Colorir, Volume 1">
-        <img src="capa-enquanto-voce-dorme.png" alt="Capa do livro Enquanto Você Dorme">
-        <img src="capa-enquanto-voce-espera.png" alt="Capa do livro Enquanto Você Espera">
-      </div>
-      <h3>Coleção Família Completa</h3>
-      <p class="descricao">Tudo junto, para cada fase da sua casa: colorir com as crianças e orar por elas todos os dias.</p>
-      <ul class="checklist">
-        <li><span class="ok">✓</span><span>Kit completo de Histórias da Bíblia para Colorir, Volume 1, Volume 2 e Volume 3, com o bônus dos 3 volumes e o guia de cores de cada volume</span></li>
-        <li><span class="ok">✓</span><span>Cartões de Versículo para Memorizar Brincando e 30 Atividades Bíblicas sem Tela para Fazer em Família</span></li>
-        <li><span class="ok">✓</span><span>Enquanto Você Dorme, com 365 orações, uma para cada noite, em 1 a 2 minutos</span></li>
-        <li><span class="ok">✓</span><span>Enquanto Você Espera, com 280 orações, uma para cada dia das 40 semanas de gestação</span></li>
-        <li><span class="ok">✓</span><span>Os 6 bônus dos livros de oração: cartões para a mala da maternidade, caixinha de promessas do bebê, carta guiada, cartões para as noites difíceis, bênçãos para declarar e caixinha de promessas da criança</span></li>
-      </ul>
-      <p class="economia">Por mais R$ 30,00 que o kit, você leva também os dois livros de oração e os 6 bônus deles.</p>
-      <p class="bonus-frase">Você recebe ainda R$ 175,20 em bônus, sem pagar nada a mais por eles.</p>
-      <span class="preco"><span class="de">de <s>R$ 221,00</s></span><small>por, pagamento único</small>R$ 77,90</span><br>
-      <a class="botao" href="https://pay.kiwify.com.br/41kbFR1">Quero a coleção completa</a>
-    </div>
-
-    <p class="comparacao"><strong>Resumo simples:</strong> kit para colorir completo, ou Coleção para ter tudo da família.</p>
-  </section>
-
-  <div class="garantia">
-    <p><strong>Garantia de 7 dias.</strong> Imprima, leia e pinte com o seu filho. Se não for para a sua família, peça o reembolso pela plataforma, sem constrangimento.</p>
-    <p style="margin-top:8px">Acesso imediato, Pix ou cartão, PDF para imprimir em casa.</p>
+  <div class="book-stage" aria-label="Capas dos três volumes">
+   <div class="book-stack">
+    <img class="book one" src="https://tiagoesmael.github.io/enquanto-voce-dorme/previa-colorir-vol1-capa.jpg" alt="Capa do volume 1, Histórias da Bíblia para Colorir">
+    <img class="book two" src="https://tiagoesmael.github.io/enquanto-voce-dorme/previa-colorir-vol2-capa.svg" alt="Capa do volume 2, Histórias da Bíblia para Colorir">
+    <img class="book three" src="https://tiagoesmael.github.io/enquanto-voce-dorme/previa-colorir-vol3-capa.svg" alt="Capa do volume 3, Histórias da Bíblia para Colorir">
+    <div class="note">Pequenos momentos. Grandes sementes.</div>
+   </div>
   </div>
+ </div>
+</section>
 
-  <section>
-    <h2 class="titulo-secao">Perguntas frequentes</h2>
-    <div class="faq">
-      <div>
-        <h3>Como recebo?</h3>
-        <p>Logo após a compra, você recebe o acesso por e-mail. É só baixar o PDF e imprimir em casa, quantas vezes quiser.</p>
-      </div>
-      <div>
-        <h3>Preciso imprimir onde?</h3>
-        <p>Em casa, numa impressora comum, ou numa papelaria perto de você. O arquivo já vem pronto para imprimir em folha A4.</p>
-      </div>
-      <div>
-        <h3>Para qual idade?</h3>
-        <p>Histórias da Bíblia para Colorir foi feito para crianças de 3 a 10 anos, sempre com um adulto junto na leitura e na conversa.</p>
-      </div>
-      <div>
-        <h3>Quantas páginas tem cada volume?</h3>
-        <p>Cada volume tem 42 páginas, com 36 páginas para colorir, além da história contada e das páginas de apoio.</p>
-      </div>
-      <div>
-        <h3>E se eu não gostar?</h3>
-        <p>Você tem garantia de 7 dias. Se não for para a sua família, peça o reembolso pela plataforma dentro desse prazo.</p>
-      </div>
-    </div>
-  </section>
-
-  <div class="final">
-    <h2>Hoje pode ser o dia de trocar a tela por uma história</h2>
-    <p>Garanta Histórias da Bíblia para Colorir pelo preço de lançamento e comece a semear a fé no coração do seu filho, brincando junto.</p>
-    <p style="margin-top:22px"><span class="preco"><span class="de">Kit com os 3 volumes, de <s>R$ 97,00</s></span><small>por, pagamento único</small>R$ 47,90</span></p>
-    <a class="botao" href="https://pay.kiwify.com.br/rz7kz4Y">Quero os 3 volumes</a>
+<section class="section problem">
+ <div class="container">
+  <div class="section-head"><span class="eyebrow">Mais presença no dia a dia</span><h2>Às vezes, tudo o que falta é um jeito simples de começar.</h2><p>Você quer ensinar princípios importantes, mas nem sempre é fácil encontrar tempo, palavras ou uma atividade que envolva a criança.</p></div>
+  <div class="problem-grid">
+   <article class="soft-card"><div class="icon">⌁</div><h3>Menos tempo diante das telas</h3><p>Uma atividade tranquila para incluir na rotina e oferecer uma alternativa longe do celular e da televisão.</p></article>
+   <article class="soft-card"><div class="icon">♡</div><h3>Mais tempo de qualidade</h3><p>Uma oportunidade de sentar lado a lado, acompanhar a criatividade e compartilhar uma experiência.</p></article>
+   <article class="soft-card"><div class="icon">✧</div><h3>Fé em uma linguagem acessível</h3><p>Histórias contadas de forma simples ajudam a abrir conversas sobre coragem, cuidado, confiança e amor.</p></article>
   </div>
+ </div>
+</section>
 
-  <footer>
-    <p class="assinatura">Sementes Enraizadas, fé em família.</p>
-    <p style="margin-top:6px">Produto digital em PDF, garantia de 7 dias.</p>
-  </footer>
+<section class="section promise" id="como-funciona">
+ <div class="container promise-grid">
+  <div class="promise-art">
+   <img src="previa-guia-2.svg" alt="Guia de cores do Volume 1 com miniaturas coloridas para inspirar a pintura">
+  </div>
+  <div class="promise-copy">
+   <span class="eyebrow">Simples de viver em família</span><h2>Não é só colorir. É ler, criar e conversar.</h2>
+   <p>O material foi pensado para que o adulto participe sem precisar preparar uma aula ou inventar uma atividade do zero.</p>
+   <div class="steps">
+    <div class="step"><span class="step-no">1</span><div><h3>Leiam a história</h3><p>Uma narrativa em linguagem simples para a criança acompanhar com você.</p></div></div>
+    <div class="step"><span class="step-no">2</span><div><h3>Deixem a criatividade acontecer</h3><p>A criança colore as ilustrações no próprio ritmo, usando os materiais que tiver em casa.</p></div></div>
+    <div class="step"><span class="step-no">3</span><div><h3>Conversem sobre o que aprenderam</h3><p>Uma pergunta ou uma conversa espontânea pode ajudar a trazer a história para o cotidiano.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
 
-</div>
+<section class="section volumes" id="volumes">
+ <div class="container">
+  <div class="section-head"><span class="eyebrow">Conheça a coleção</span><h2>Três volumes. Muitas histórias para descobrir.</h2><p>Cada volume reúne 42 páginas, incluindo 36 páginas para colorir e conteúdos de apoio.</p></div>
+  <div class="volume-grid">
+   <article class="volume-card"><div class="cover-wrap"><img src="https://tiagoesmael.github.io/enquanto-voce-dorme/previa-colorir-vol1-capa.jpg" alt="Capa do volume 1"></div><h3>Volume 1: Primeiras histórias</h3><p>Noé, Jardim do Éden, Sansão e Davi e Golias.</p><div class="meta"><span class="pill">42 páginas</span><span class="pill">36 para colorir</span></div></article>
+   <article class="volume-card"><div class="cover-wrap"><img src="https://tiagoesmael.github.io/enquanto-voce-dorme/previa-colorir-vol2-capa.svg" alt="Capa do volume 2"></div><h3>Volume 2: Fé e coragem</h3><p>Jonas, Daniel, nascimento de Jesus e Páscoa.</p><div class="meta"><span class="pill">42 páginas</span><span class="pill">36 para colorir</span></div></article>
+   <article class="volume-card"><div class="cover-wrap"><img src="https://tiagoesmael.github.io/enquanto-voce-dorme/previa-colorir-vol3-capa.svg" alt="Capa do volume 3"></div><h3>Volume 3: Histórias de propósito</h3><p>José no Egito, Moisés, Rute e Ester.</p><div class="meta"><span class="pill">42 páginas</span><span class="pill">36 para colorir</span></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="section preview">
+ <div class="container preview-grid">
+  <div class="preview-board" aria-label="Páginas reais do material e guia de cores">
+   <div class="preview-sheet"><img src="previa-vol1-04.svg" alt="Página real do Volume 1, Noé começa a construir"><small>Volume 1: Noé e a Arca</small></div>
+   <div class="preview-sheet"><img src="previa-vol2-16.svg" alt="Página real do Volume 2, Daniel orando"><small>Volume 2: Daniel e seus amigos</small></div>
+   <div class="preview-sheet"><img src="previa-vol3-13.svg" alt="Página real do Volume 3, Moisés bebê no cesto"><small>Volume 3: Moisés e o Caminho no Mar</small></div>
+   <div class="preview-sheet"><img src="previa-guia-2.svg" alt="Guia de cores do Volume 1 com miniaturas coloridas"><small>Guia de cores para se inspirar</small></div>
+  </div>
+  <div class="preview-copy"><span class="eyebrow">Um primeiro contato</span><h2>Veja uma amostra antes de escolher.</h2><p>Conheça uma parte do material, veja como funciona e experimente a proposta com seu filho. A amostra gratuita ajuda você a decidir com tranquilidade.</p><a class="btn" href="https://tiagoesmael.github.io/enquanto-voce-dorme/amostra-historias.html" target="_blank" rel="noopener">Abrir amostra gratuita <span aria-hidden="true">→</span></a><p style="font-size:.78rem;margin-top:12px">Páginas reais dos volumes e do guia de cores. Na amostra gratuita você vê uma história completa.</p></div>
+ </div>
+</section>
+
+<section class="section bonus" id="bonus">
+ <div class="container">
+  <div class="section-head"><span class="eyebrow">Mais recursos para acompanhar</span><h2>O kit vem acompanhado de materiais extras.</h2><p>Recursos em PDF para apoiar a leitura, a brincadeira e a continuidade da experiência em família.</p></div>
+  <div class="bonus-grid">
+   <article class="bonus-item"><div class="icon">▤</div><h3>Cartões de versículos</h3><p>Um jeito lúdico de revisitar e memorizar os versículos.</p></article>
+   <article class="bonus-item"><div class="icon">✎</div><h3>30 atividades sem tela</h3><p>Ideias para fazer em família durante a semana ou no fim de semana.</p></article>
+   <article class="bonus-item"><div class="icon">☷</div><h3>Guia do adulto</h3><p>Um plano de quatro semanas para conduzir os momentos.</p></article>
+   <article class="bonus-item"><div class="icon">▣</div><h3>Cartaz de progresso</h3><p>A criança acompanha as histórias que já concluiu.</p></article>
+   <article class="bonus-item"><div class="icon">◇</div><h3>Marcadores de página</h3><p>Para guardar a página e continuar depois.</p></article>
+   <article class="bonus-item"><div class="icon">✧</div><h3>Certificados</h3><p>Uma lembrança para celebrar a conclusão de cada volume.</p></article>
+   <article class="bonus-item"><div class="icon">◉</div><h3>Guias de cores</h3><p>Referências coloridas para inspirar a pintura.</p></article>
+   <article class="bonus-item"><div class="icon">＋</div><h3>Bônus de cada volume</h3><p>Materiais complementares para usar junto das histórias.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section offer" id="ofertas">
+ <div class="container">
+  <div class="section-head"><span class="eyebrow">Escolha o que faz sentido para sua família</span><h2>Comece com histórias. Leve o que deseja cultivar.</h2><p>Pagamento único. Arquivos digitais em PDF para baixar e imprimir.</p></div>
+  <div class="offer-grid">
+   <article class="offer-card">
+    <span class="ribbon">Kit de colorir</span><h3>Os 3 volumes completos</h3><p>Para ler, pintar e conversar sobre as histórias bíblicas com as crianças.</p>
+    <div class="price-label">Pagamento único</div><div class="price">R$ 47,90</div><div class="old-price">Preço informado na oferta original: de R$ 97,00</div>
+    <ul><li>Volume 1, Volume 2 e Volume 3</li><li>108 páginas para colorir no total</li><li>Bônus dos três volumes</li><li>Cartões de versículos</li><li>30 atividades bíblicas sem tela</li></ul>
+    <a class="btn" href="https://pay.kiwify.com.br/rz7kz4Y" target="_blank" rel="noopener">Quero os 3 volumes <span aria-hidden="true">→</span></a>
+   </article>
+   <article class="offer-card featured">
+    <span class="ribbon">Coleção Família Completa</span><h3>Colorir, ler e orar em família</h3><p>Para quem também deseja incluir momentos de oração na rotina da casa.</p>
+    <div class="price-label">Pagamento único</div><div class="price">R$ 77,90</div><div class="old-price">Preço informado na oferta original: de R$ 221,00</div>
+    <ul><li>Tudo do kit com os 3 volumes</li><li>Livro Enquanto Você Dorme</li><li>Livro Enquanto Você Espera</li><li>6 bônus dos livros de oração</li><li>Materiais digitais para diferentes fases da família</li></ul>
+    <a class="btn" href="https://pay.kiwify.com.br/41kbFR1" target="_blank" rel="noopener">Quero a coleção completa <span aria-hidden="true">→</span></a>
+   </article>
+  </div>
+  <p class="offer-note">Os arquivos são digitais. Nenhum produto físico será enviado.</p>
+ </div>
+</section>
+
+<section class="section guarantee">
+ <div class="container">
+  <div class="guarantee-inner"><div class="seal"><div><b>7</b><br><span>dias de garantia</span></div></div><div><span class="eyebrow">Com tranquilidade</span><h2 style="font-size:2rem;margin:10px 0">Conheça o material sem ficar na dúvida.</h2><p style="margin:0">A oferta informa garantia de 7 dias. Se o material não for adequado para sua família, você pode solicitar o reembolso pela plataforma dentro desse prazo, conforme as condições da compra.</p></div></div>
+ </div>
+</section>
+
+<section class="section faq">
+ <div class="container">
+  <div class="section-head"><span class="eyebrow">Dúvidas frequentes</span><h2>O que você precisa saber.</h2></div>
+  <div class="faq-list">
+   <details><summary>Como recebo o material?</summary><p>Após a confirmação da compra, o acesso é enviado por e-mail. Você poderá baixar os arquivos em PDF.</p></details>
+   <details><summary>Preciso de uma impressora especial?</summary><p>Não. Os arquivos são preparados para impressão em folha A4 e podem ser impressos em casa ou em uma papelaria.</p></details>
+   <details><summary>Para qual idade é indicado?</summary><p>O material foi pensado para crianças de 3 a 10 anos, com participação de um adulto na leitura e na conversa.</p></details>
+   <details><summary>Quantas páginas tem cada volume?</summary><p>Cada volume tem 42 páginas, sendo 36 páginas para colorir, além da história e das páginas de apoio.</p></details>
+   <details><summary>O material é físico?</summary><p>Não. É um produto digital em PDF para baixar e imprimir.</p></details>
+   <details><summary>Existe garantia?</summary><p>Sim. A oferta informa garantia de 7 dias. Consulte as condições e solicite eventual reembolso diretamente pela plataforma de compra.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="final-cta">
+ <div class="container"><span class="eyebrow" style="color:#e9c8a9">Sementes Enraizadas</span><h2>Que a próxima história seja vivida juntinhos.</h2><p>Escolha seu kit e transforme alguns minutos do dia em uma lembrança compartilhada.</p><a class="btn" href="#ofertas">Ver as opções de compra <span aria-hidden="true">→</span></a></div>
+</section>
+</main>
+<footer><div class="container footer-inner"><span><strong>Sementes Enraizadas</strong> · Fé em família.</span><span>Produto digital em PDF · Garantia informada de 7 dias.</span></div></footer>
+<div class="mobile-bar"><div><strong>Kit completo · R$ 47,90</strong>Pagamento único</div><a class="btn" href="#ofertas">Ver ofertas →</a></div>
 </body>
 </html>
