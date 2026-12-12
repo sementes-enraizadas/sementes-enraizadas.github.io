@@ -219,6 +219,48 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
   .preco .por { font-family: var(--serif); font-size: 2.4rem; font-weight: 600; line-height: 1.15; }
   .preco .unico { display: block; font-size: .88rem; color: var(--suave); }
   .oferta .botao { margin-top: 18px; width: min(100%, 380px); }
+  .oferta.intermediaria { border-color: #D8B98A; }
+  .comparativo {
+    list-style: none; display: grid; gap: 11px;
+    max-width: 520px; margin: 24px auto 0; text-align: left;
+  }
+  .comparativo li {
+    display: flex; gap: 11px; align-items: flex-start;
+    font-size: .96rem; line-height: 1.5; color: var(--suave);
+  }
+  .comparativo .marca-check, .comparativo .marca-fora {
+    flex: 0 0 auto; width: 23px; height: 23px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: .85rem; font-weight: 700; margin-top: 1px;
+  }
+  .comparativo .marca-check { background: #F3E6C7; color: #7B5B1E; }
+  .comparativo .marca-fora { border: 1px solid #D9C8BE; color: #A08B81; }
+  .comparativo strong { color: var(--tinta); }
+  .comparativo .fora { color: #A08B81; }
+  .comparativo .fora strong { color: #8B766C; font-weight: 600; }
+  .so-em {
+    display: inline-block; font-size: .78rem; font-weight: 700;
+    color: var(--rosa-escuro); background: #F7E8E4;
+    border-radius: 999px; padding: 1px 9px; margin-left: 5px;
+    white-space: nowrap; vertical-align: 1px;
+  }
+  .bonus-oferta {
+    max-width: 520px; margin: 20px auto 0;
+    border-top: 1px dashed #E0C99A; padding-top: 15px;
+    font-size: .98rem; font-weight: 700; color: var(--rosa-escuro);
+  }
+  .bonus-extra-oferta {
+    max-width: 520px; margin: 8px auto 0;
+    font-size: .93rem; color: var(--suave);
+  }
+  .diferenca {
+    max-width: 520px; margin: 16px auto 0;
+    background: #FFF9EF; border: 1px solid #EFE0CB;
+    border-radius: 14px; padding: 13px 17px;
+    font-size: .96rem; color: var(--suave);
+  }
+  .diferenca strong { color: var(--tinta); }
+  .oferta.destaque .diferenca { background: #FFFDF9; }
 
   .garantia {
     margin-top: 52px; text-align: center;
@@ -360,7 +402,7 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
 
   <section>
     <h2 class="titulo-secao">Bônus para acompanhar a gestação</h2>
-    <p class="intro-secao">Junto com o Enquanto Você Espera, você recebe três bônus em PDF para imprimir e usar em casa.</p>
+    <p class="intro-secao">Mesmo na opção só com o Enquanto Você Espera, você já recebe três bônus em PDF para imprimir e usar em casa. Nas opções maiores, entram ainda os bônus dos outros livros.</p>
     <div class="bonus-bloco">
       <p class="bonus-titulo">Bônus incluídos</p>
       <ul>
@@ -374,16 +416,27 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
 
   <section id="ofertas">
     <h2 class="titulo-secao">Escolha como começar</h2>
-    <p class="intro-secao">Preços de lançamento, por tempo limitado. Pagamento único, sem mensalidade, Pix ou cartão, acesso imediato.</p>
+    <p class="intro-secao">Compare o que entra em cada opção. A opção de entrada já vem com bônus, e cada opção maior acrescenta livros e bônus. Preços de lançamento, por tempo limitado. Pagamento único, sem mensalidade, Pix ou cartão, acesso imediato.</p>
 
     <div class="ofertas">
-      <div class="oferta destaque">
+      <div class="oferta">
         <div class="capas">
           <img src="capa-enquanto-voce-espera.png" alt="Capa do livro Enquanto Você Espera">
         </div>
         <span class="selo">Para a gestação</span>
         <h3>Enquanto Você Espera</h3>
-        <p class="descricao">40 semanas de oração na gestação, uma oração para cada dia da espera, mais os três bônus da gestação.</p>
+        <p class="descricao">A opção de entrada, para orar durante as 40 semanas da gestação.</p>
+        <ul class="comparativo">
+          <li><span class="marca-check">✓</span><span><strong>Enquanto Você Espera completo,</strong> com uma oração para cada dia da espera.</span></li>
+          <li><span class="marca-check">✓</span><span><strong>Cartões de Versículo para a Mala da Maternidade.</strong></span></li>
+          <li><span class="marca-check">✓</span><span><strong>Caixinha de Promessas para o Bebê no Ventre,</strong> com rótulo editável com o nome do bebê.</span></li>
+          <li><span class="marca-check">✓</span><span><strong>Carta Guiada para o Seu Bebê.</strong></span></li>
+          <li class="fora"><span class="marca-fora">○</span><span><strong>Enquanto Você Dorme,</strong> com 365 orações para depois do parto.<span class="so-em">só nos dois livros</span></span></li>
+          <li class="fora"><span class="marca-fora">○</span><span><strong>Os 3 bônus do Enquanto Você Dorme</strong> para as noites com o bebê.<span class="so-em">só nos dois livros</span></span></li>
+          <li class="fora"><span class="marca-fora">○</span><span><strong>Histórias da Bíblia para Colorir,</strong> nos 3 volumes.<span class="so-em">só na Coleção</span></span></li>
+          <li class="fora"><span class="marca-fora">○</span><span><strong>Os bônus do Histórias da Bíblia para Colorir</strong> para brincar e ensinar a Bíblia em família.<span class="so-em">só na Coleção</span></span></li>
+        </ul>
+        <p class="bonus-oferta">Você recebe ainda R$ 67,70 em bônus, sem pagar nada a mais por eles.</p>
         <p class="preco">
           <span class="de">de <s>R$ 57,00</s></span>
           <span class="por">R$ 27,90</span>
@@ -392,13 +445,24 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
         <a class="botao" href="https://pay.kiwify.com.br/HFf2dkG">Quero o Enquanto Você Espera</a>
       </div>
 
-      <div class="oferta">
+      <div class="oferta intermediaria">
         <div class="capas">
           <img src="capa-enquanto-voce-espera.png" alt="Capa do livro Enquanto Você Espera">
           <img src="capa-enquanto-voce-dorme.png" alt="Capa do livro Enquanto Você Dorme">
         </div>
+        <span class="selo">Melhor para continuar depois do parto</span>
         <h3>Os dois livros de oração</h3>
-        <p class="descricao">Enquanto Você Espera, para as 40 semanas da gestação, mais Enquanto Você Dorme, com 365 orações para as noites depois que o bebê nascer, com os bônus dos dois livros.</p>
+        <p class="descricao">Para orar na gestação e continuar orando nas noites depois que o bebê nascer, sem precisar comprar outro livro depois.</p>
+        <ul class="comparativo">
+          <li><span class="marca-check">✓</span><span><strong>Enquanto Você Espera completo,</strong> com 40 semanas de oração na gestação.</span></li>
+          <li><span class="marca-check">✓</span><span><strong>Enquanto Você Dorme completo,</strong> com 365 orações para as noites com o seu bebê.</span></li>
+          <li><span class="marca-check">✓</span><span><strong>Os 3 bônus do Enquanto Você Espera:</strong> Cartões de Versículo para a Mala da Maternidade, Caixinha de Promessas para o Bebê no Ventre e Carta Guiada para o Seu Bebê.</span></li>
+          <li><span class="marca-check">✓</span><span><strong>Os 3 bônus do Enquanto Você Dorme:</strong> Cartões de Oração para as Noites Difíceis, Bênçãos para Declarar sobre os Filhos e Caixinha de Promessas para a Criança.</span></li>
+          <li class="fora"><span class="marca-fora">○</span><span><strong>Histórias da Bíblia para Colorir,</strong> nos 3 volumes.<span class="so-em">só na Coleção</span></span></li>
+          <li class="fora"><span class="marca-fora">○</span><span><strong>Os bônus do Histórias da Bíblia para Colorir</strong> para brincar e ensinar a Bíblia em família.<span class="so-em">só na Coleção</span></span></li>
+        </ul>
+        <p class="bonus-oferta">Você recebe ainda R$ 135,40 em bônus, sem pagar nada a mais por eles.</p>
+        <p class="diferenca"><strong>Por mais R$ 30,00</strong> do que só o Enquanto Você Espera, você leva também o Enquanto Você Dorme e mais 3 bônus.</p>
         <p class="preco">
           <span class="de">de <s>R$ 97,00</s></span>
           <span class="por">R$ 57,90</span>
@@ -407,15 +471,27 @@ src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
         <a class="botao" href="https://pay.kiwify.com.br/Cal8GXD">Quero os dois livros de oração</a>
       </div>
 
-      <div class="oferta">
+      <div class="oferta destaque">
         <div class="capas tres">
           <img src="capa-enquanto-voce-espera.png" alt="Capa do livro Enquanto Você Espera">
           <img src="capa-enquanto-voce-dorme.png" alt="Capa do livro Enquanto Você Dorme">
           <img src="previa-colorir-vol1-capa.jpg" alt="Capa do Histórias da Bíblia para Colorir, volume 1">
         </div>
-        <span class="selo">O mais completo</span>
+        <span class="selo">Mais completa, melhor valor</span>
         <h3>Coleção Família Completa</h3>
-        <p class="descricao">Enquanto Você Espera e Enquanto Você Dorme, mais Histórias da Bíblia para Colorir nos 3 volumes, com os bônus de cada livro.</p>
+        <p class="descricao">Tudo junto, da gestação às noites com o bebê e aos momentos em família com as histórias da Bíblia. Nada fica de fora.</p>
+        <ul class="comparativo">
+          <li><span class="marca-check">✓</span><span><strong>Enquanto Você Espera completo,</strong> com 40 semanas de oração na gestação.</span></li>
+          <li><span class="marca-check">✓</span><span><strong>Enquanto Você Dorme completo,</strong> com 365 orações para as noites com o seu bebê.</span></li>
+          <li><span class="marca-check">✓</span><span><strong>Histórias da Bíblia para Colorir completo,</strong> nos 3 volumes, para brincar com os filhos enquanto ensina a Bíblia e os seus princípios.</span></li>
+          <li><span class="marca-check">✓</span><span><strong>Os 3 bônus do Enquanto Você Espera:</strong> Cartões de Versículo para a Mala da Maternidade, Caixinha de Promessas para o Bebê no Ventre e Carta Guiada para o Seu Bebê.</span></li>
+          <li><span class="marca-check">✓</span><span><strong>Os 3 bônus do Enquanto Você Dorme:</strong> Cartões de Oração para as Noites Difíceis, Bênçãos para Declarar sobre os Filhos e Caixinha de Promessas para a Criança.</span></li>
+          <li><span class="marca-check">✓</span><span><strong>Os 2 bônus do Histórias da Bíblia para Colorir:</strong> Cartões de Versículo para Memorizar Brincando e 30 Atividades Bíblicas sem Tela para Fazer em Família.</span></li>
+          <li><span class="marca-check">✓</span><span><strong>E ainda:</strong> guia para os pais, pôster de progresso, marcadores de página e certificado.</span></li>
+        </ul>
+        <p class="bonus-oferta">Você recebe ainda R$ 175,20 em bônus, sem pagar nada a mais por eles.</p>
+        <p class="bonus-extra-oferta">São os 8 bônus novos dos três livros, e o guia para os pais, o pôster de progresso, os marcadores de página e o certificado entram junto.</p>
+        <p class="diferenca"><strong>Por mais R$ 20,00</strong> do que os dois livros de oração, você leva também o Histórias da Bíblia para Colorir completo, nos 3 volumes, com os bônus dele.</p>
         <p class="preco">
           <span class="de">de <s>R$ 221,00</s></span>
           <span class="por">R$ 77,90</span>
