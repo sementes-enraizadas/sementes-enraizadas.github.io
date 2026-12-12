@@ -1,255 +1,221 @@
-<!-- v7-claude-limpa, 2026-12-09, Página do Claude, limpa e pronta para a Kiwify.
-BASE: arquivo enviado em 2026-12-09 (export do Claude). Removido o empacotador do Claude,
-os @font-face embutidos e a imagem de tablet gerada. Mantidos texto, preços e estrutura do Claude.
-CAPA: trocada pela capa real (capa-enquanto-voce-dorme.png). Nas caixas, capas reais dos 3 produtos.
-LINKS INSERIDOS EM 2026-12-10, checkout ativos, conferidos ao vivo:
-  Essencial: https://pay.kiwify.com.br/CsOMJhU (R$ 37,90)
-  Completo: https://pay.kiwify.com.br/Cal8GXD (R$ 57,90)
-  Família Completa: https://pay.kiwify.com.br/41kbFR1 (R$ 77,90)
-  Order bump Histórias da Bíblia para Colorir, Volume 1, R$ 9,90 ativo no Essencial e no Completo. Upsell Enquanto Você Espera R$ 27,90 configurado no gerador, pendente de página de obrigado.
-ARQUIVOS NA MESMA PASTA (não renomear): capa-enquanto-voce-dorme.png, capa-enquanto-voce-espera.png,
-previa-colorir-vol1-capa.jpg. Suba a pasta inteira para o GitHub Pages.
-PIXEL: cole o código do Pixel da Meta no <head> onde está o comentário PIXEL META, e configure o
-mesmo Pixel na Kiwify (API de Conversões). Sem isso, o anúncio não mede a venda.
-PREÇOS CONFERIDOS: Essencial R$ 37,90 (de R$ 67) · Completo R$ 57,90 (de R$ 97) ·
-Família Completa R$ 77,90 (de R$ 221). Garantia 7 dias. Pix ou cartão. Acesso imediato.
--->
-<!DOCTYPE html>
-<html lang="pt-BR"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Enquanto Você Dorme, 365 orações para mães cristãs</title>
-<meta name="description" content="365 orações curtas, uma por noite, em 1 a 2 minutos, para mães de bebês de 0 a 3 anos. Sem culpa se pular um dia. Acesso imediato, Pix ou cartão, 7 dias de garantia.">
-</head>
-<body>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '3256609114414918');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-<style>
-:root{--serif:'Playfair Display',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:'Inter',system-ui,sans-serif;font-size:17px;color:#4A2F35;background:#FBF5EE;line-height:1.7;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.14;letter-spacing:-.012em;margin:0;font-variant-numeric:lining-nums}
-p,ul{margin:0}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-.sec{padding:clamp(80px,11vw,136px) 0}
-.rose{background:#EFD5CD}
-.alt{background:#F6EADF}
-.eyebrow{font-family:'Inter',system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#8C5A3C}
-.rose .eyebrow{color:#7A3F36}
-.h1{font-size:clamp(40px,5.8vw,64px);margin-top:20px}
-.h2{font-size:clamp(30px,4.2vw,44px);margin-top:16px}
-.h3{font-size:22px}
-.lead{font-size:19px;line-height:1.6}
-.small{font-size:15px}
-.micro{font-size:13px;color:#6B4A50;margin-top:14px}
-.muted{color:#6B4A50}
-.quote{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(24px,3.2vw,32px);line-height:1.35}
-.btn{display:inline-block;max-width:100%;box-sizing:border-box;text-align:center;background:#A4524D;color:#fff;font-weight:500;font-size:16px;line-height:1.3;padding:18px 34px;border-radius:999px;text-decoration:none;transition:background .2s,transform .2s}
-.btn:hover{background:#8E433F;transform:translateY(-1px)}
-.btn:focus-visible,.qa summary:focus-visible{outline:2px solid #4A2F35;outline-offset:3px}
-.btn.gold{background:#D8AE6A;color:#4A2F35}
-.btn.gold:hover{background:#D8AE6A;filter:brightness(1.06)}
-.cta{margin-top:40px}
-.cta.c{text-align:center}
-.brand{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;padding:28px 0 0}
-.stage{background:#EFD5CD;border-radius:32px;padding:clamp(40px,6vw,72px) 0}
-.tab-wrap{perspective:1600px;display:flex;flex-direction:column;align-items:center}
-.tablet{position:relative;width:min(300px,70vw);box-sizing:border-box;background:#4A2F35;border-radius:26px;padding:14px;box-shadow:0 36px 48px -24px rgba(74,47,53,.5),inset 0 0 0 1px rgba(251,245,238,.14);transform:rotateY(-12deg) rotateX(3deg);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-.stage:hover .tablet{transform:rotateY(-5deg) rotateX(1deg)}
-.tablet::before{content:"";position:absolute;top:5px;left:50%;width:5px;height:5px;margin-left:-2px;border-radius:50%;background:rgba(251,245,238,.3)}
-.screen{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:641/910;background:#FDF9F0}
-.screen img{display:block;width:100%;height:100%;object-fit:cover}
-.screen::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.24),rgba(255,255,255,0) 40%);pointer-events:none}
-.scene{display:grid;grid-template-columns:minmax(96px,150px) 1fr;gap:12px 32px;padding:32px 0;border-top:1px solid rgba(74,47,53,.18)}
-.when{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:40px;line-height:1.05;font-variant-numeric:lining-nums}
-.scene .h3{margin-bottom:8px}
-.step{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:44px;color:#A8782E;line-height:1;font-variant-numeric:lining-nums}
-.scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:8px}
-.sc{border-top:1px solid rgba(74,47,53,.22);padding-top:28px}
-.sc .h3{margin-bottom:12px}
-.head{max-width:640px}
-.head.c{margin:0 auto;text-align:center}
-.toc{background:#fff;border-radius:24px;padding:12px 48px;margin:56px auto 0;max-width:880px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(6,auto);grid-auto-flow:column;column-gap:80px}
-.row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:22px 0;border-bottom:1px solid #EBD9CF}
-.row:nth-child(6),.row:nth-child(12){border-bottom:0}
-.row .t{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;line-height:1.2}
-.row .m{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#A8782E;white-space:nowrap}
-.verse{text-align:center;max-width:640px;margin:72px auto 0;padding-top:56px;border-top:1px solid rgba(74,47,53,.15)}
-@media(max-width:880px){.scenes{grid-template-columns:1fr;gap:36px}.toc{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row;padding:8px 28px}.row:nth-child(6){border-bottom:1px solid #EBD9CF}}
-.blocks{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;border-top:1px solid #E4D2C0}
-.blk{padding:24px 8px 24px 0;border-bottom:1px solid #E4D2C0;display:flex;flex-direction:column;gap:4px}
-.bn{font-size:12px;letter-spacing:.16em;font-weight:600;color:#A8782E}
-.bt{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:26px;line-height:1.1}
-.offers{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:64px;align-items:stretch}
-.offer{background:#fff;border-radius:20px;padding:36px 30px;display:flex;flex-direction:column}
-.offer.hot{background:#4A2F35;color:#FBF5EE;padding:44px 32px;margin:-16px 0}
-.badge{font-size:11px;font-weight:600;letter-spacing:.16em;color:#8C5A3C;margin-bottom:10px}
-.hot .badge{color:#D8AE6A}
-.was{font-size:14px;opacity:.7;text-decoration:line-through;margin-top:22px}
-.price{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:46px;line-height:1.1;font-variant-numeric:lining-nums}
-.save{font-size:13px;color:#7A3F36;margin:4px 0 22px}
-.hot .save{color:#D8AE6A}
-.list{padding:0;list-style:none;display:grid;gap:12px;margin-bottom:32px;flex:1;font-size:15px;line-height:1.55}
-.qa{border-top:1px solid #EBD9CF;padding:24px 0}
-.qa:last-child{border-bottom:1px solid #EBD9CF}
-.qa summary{cursor:pointer;font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;line-height:1.35;list-style:none;padding-right:32px;position:relative}
-.qa summary::-webkit-details-marker{display:none}
-.qa summary::after{content:"+";position:absolute;right:0;top:0;color:#A4524D}
-.qa[open] summary::after{content:"-"}
-.qa p{margin-top:12px;max-width:640px}
-@media(max-width:880px){
-.blocks{grid-template-columns:repeat(3,1fr)}
-.offers{grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto;gap:28px}
-.offer.hot{margin:0}
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f8f4ec"><meta name="description" content="365 orações para ler em 1 a 2 minutos ao lado do seu filho, direto no celular."><title>Enquanto Você Dorme | Sementes Enraizadas</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><style>
+:root{
+  --paper:#f8f5ee;--cream:#fffdf8;--ink:#28352f;--muted:#68736b;
+  --green:#526b58;--green-dark:#344b3b;--sage:#e7ede4;--sage2:#d7e1d3;
+  --peach:#e9b8a4;--peach-soft:#f7e8df;--gold:#c5a36a;--line:#e8e1d5;
+  --shadow:0 22px 60px rgba(54,65,52,.10);--radius:24px;--max:1160px;
 }
-@media(max-width:560px){
-body{font-size:16px}
-.wrap{padding:0 20px}
-.btn{display:block;width:100%;padding:18px 20px}
-.scene{grid-template-columns:1fr;gap:8px}
-.blocks{grid-template-columns:repeat(2,1fr)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.container{width:min(var(--max),calc(100% - 44px));margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--green);font-size:.75rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase}
+.eyebrow:before{content:"";width:26px;height:1px;background:var(--gold)}
+h1,h2,h3{font-family:"Playfair Display",serif;font-weight:600;line-height:1.12;letter-spacing:-.025em}
+h1{font-size:clamp(2.8rem,6.3vw,5.25rem);margin:22px 0 20px;max-width:700px}
+h2{font-size:clamp(2.1rem,4.5vw,3.5rem);margin:15px 0}
+h3{font-size:1.5rem;margin:0 0 10px}
+p{margin:0 0 16px;color:var(--muted)}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;min-height:54px;padding:0 25px;border-radius:999px;background:var(--green);color:white;text-decoration:none;font-weight:700;box-shadow:0 9px 22px rgba(52,75,59,.18);transition:.2s transform,.2s background}
+.btn:hover{transform:translateY(-2px);background:var(--green-dark)}
+.btn.secondary{background:var(--cream);color:var(--green-dark);border:1px solid var(--line);box-shadow:none}
+.btn.small{min-height:46px;padding:0 20px;font-size:.92rem}
+header{position:sticky;top:0;z-index:20;background:rgba(248,245,238,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(220,213,201,.7)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;letter-spacing:-.02em}
+.brand-mark{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--sage);color:var(--green);font-size:1.2rem}
+.navlinks{display:flex;align-items:center;gap:25px;font-size:.9rem;color:var(--muted)}
+.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--green)}
+.hero{padding:72px 0 80px;overflow:hidden;position:relative}
+.hero:before{content:"";position:absolute;width:500px;height:500px;border-radius:50%;background:var(--sage);right:-180px;top:-140px;opacity:.72}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:48px;position:relative}
+.hero-copy{padding:18px 0}
+.hero-copy .lead{font-size:1.13rem;max-width:590px;line-height:1.8}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 22px}
+.trustline{display:flex;flex-wrap:wrap;gap:9px 18px;font-size:.82rem;color:var(--muted)}
+.trustline span{display:inline-flex;align-items:center;gap:7px}
+.trustline span:before{content:"✓";color:var(--green);font-weight:700}
+.book-stage{min-height:490px;display:flex;align-items:center;justify-content:center;position:relative}
+.book-stack{position:relative;width:min(100%,470px);height:430px}
+.book{position:absolute;width:48%;height:auto;filter:drop-shadow(0 22px 20px rgba(43,54,45,.18));border-radius:5px}
+.book.one{left:5%;top:45px;transform:rotate(-8deg);z-index:1}
+.book.two{left:28%;top:8px;transform:rotate(1deg);z-index:3}
+.book.three{right:2%;top:55px;transform:rotate(8deg);z-index:2}
+.note{position:absolute;z-index:4;bottom:12px;left:50%;transform:translateX(-50%) rotate(-3deg);background:var(--cream);padding:13px 20px;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:12px;font-family:"Playfair Display",serif;font-size:1.12rem;color:var(--green-dark);white-space:nowrap}
+.section{padding:88px 0}
+.section-head{text-align:center;max-width:720px;margin:0 auto 42px}
+.section-head p{font-size:1.05rem}
+.problem{background:var(--cream)}
+.problem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.soft-card{padding:28px;border:1px solid var(--line);border-radius:var(--radius);background:white}
+.icon{width:46px;height:46px;border-radius:15px;background:var(--peach-soft);display:grid;place-items:center;font-size:1.2rem;margin-bottom:19px;color:var(--green-dark)}
+.soft-card p{font-size:.95rem;margin:0}
+.promise{background:var(--sage);position:relative;overflow:hidden}
+.promise-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}
+.promise-art{background:var(--cream);border-radius:30px;padding:28px;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.8)}
+.promise-art img{width:100%;max-height:420px;object-fit:contain;border-radius:12px}
+.steps{display:grid;gap:22px;margin-top:28px}
+.step{display:grid;grid-template-columns:46px 1fr;gap:15px;align-items:start}
+.step-no{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;font-weight:700}
+.step h3{font-family:"DM Sans";font-size:1.05rem;letter-spacing:0;margin:2px 0 5px}
+.step p{margin:0;font-size:.94rem}
+.volumes{background:var(--paper)}
+.volume-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.volume-card{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 8px 28px rgba(54,65,52,.045);transition:.2s transform}
+.volume-card:hover{transform:translateY(-5px)}
+.cover-wrap{height:300px;display:flex;align-items:center;justify-content:center;background:var(--sage);border-radius:17px;padding:18px;margin-bottom:22px}
+.cover-wrap img{height:100%;width:100%;object-fit:contain;filter:drop-shadow(0 12px 13px rgba(40,53,47,.13))}
+.volume-card p{font-size:.93rem}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.pill{background:var(--sage);color:var(--green-dark);padding:6px 10px;border-radius:30px;font-size:.76rem;font-weight:700}
+.preview{background:var(--cream)}
+.preview-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.preview-board{display:grid;grid-template-columns:1fr 1fr;gap:14px;transform:rotate(-2deg)}
+.preview-sheet{background:white;border:1px solid var(--line);border-radius:8px;padding:14px;box-shadow:var(--shadow);aspect-ratio: .76;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.preview-sheet svg{width:100%;height:75%;stroke:#6e776e;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.preview-sheet small{font-size:.68rem;color:#8a9188;margin-top:8px}
+.preview-sheet:nth-child(2){transform:translateY(24px) rotate(4deg)}
+.preview-sheet:nth-child(3){transform:translateY(-12px) rotate(3deg)}
+.preview-sheet:nth-child(4){transform:translateY(14px) rotate(-3deg)}
+.preview-copy p{max-width:520px}
+.preview-copy .btn{margin-top:12px}
+.bonus{background:var(--peach-soft)}
+.bonus-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.bonus-item{background:rgba(255,253,248,.8);border:1px solid rgba(197,163,106,.25);border-radius:18px;padding:21px}
+.bonus-item .icon{background:#fff7f0}
+.bonus-item h3{font-family:"DM Sans";font-size:1rem;letter-spacing:0}
+.bonus-item p{font-size:.85rem;margin:0}
+.offer{background:var(--cream)}
+.offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch;max-width:930px;margin:auto}
+.offer-card{border:1px solid var(--line);border-radius:28px;padding:30px;background:white;display:flex;flex-direction:column}
+.offer-card.featured{border:2px solid var(--green);box-shadow:var(--shadow);position:relative}
+.ribbon{align-self:flex-start;border-radius:30px;background:var(--sage);color:var(--green-dark);font-size:.74rem;font-weight:700;padding:7px 12px;margin-bottom:16px}
+.offer-card.featured .ribbon{background:var(--green);color:white}
+.price-label{font-size:.8rem;color:var(--muted);margin-top:20px}
+.price{font-family:"Playfair Display";font-size:3.4rem;line-height:1.1;color:var(--green-dark);margin:3px 0}
+.price small{font-family:"DM Sans";font-size:.9rem;color:var(--muted)}
+.old-price{font-size:.9rem;color:#8d918a}
+.offer-card ul{padding:0;list-style:none;margin:22px 0 26px;display:grid;gap:12px}
+.offer-card li{font-size:.9rem;color:var(--muted);display:flex;gap:9px}
+.offer-card li:before{content:"✓";color:var(--green);font-weight:700}
+.offer-card .btn{margin-top:auto}
+.offer-note{text-align:center;font-size:.85rem;margin-top:22px}
+.guarantee{background:var(--sage)}
+.guarantee-inner{max-width:820px;margin:auto;display:flex;align-items:center;gap:28px;background:var(--cream);padding:32px;border:1px solid rgba(82,107,88,.12);border-radius:26px}
+.seal{width:92px;height:92px;flex:0 0 92px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--green);font-family:"Playfair Display";text-align:center;line-height:1.1}
+.seal b{font-size:1.6rem}.seal span{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase}
+.faq{background:var(--paper)}
+.faq-list{max-width:800px;margin:auto;display:grid;gap:10px}
+details{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:19px 22px}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:15px}
+summary:after{content:"+";font-size:1.3rem;color:var(--green)}
+details[open] summary:after{content:"−"}
+details p{margin:14px 0 0;font-size:.94rem}
+.final-cta{background:var(--green-dark);color:white;text-align:center;padding:78px 0}
+.final-cta h2{max-width:750px;margin:14px auto;color:white}
+.final-cta p{color:rgba(255,255,255,.78);max-width:600px;margin:0 auto 25px}
+.final-cta .btn{background:var(--peach);color:#3f463d;box-shadow:none}
+footer{padding:30px 0;color:var(--muted);font-size:.82rem}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.mobile-bar{display:none}
+@media(max-width:900px){
+ .hero-grid,.promise-grid,.preview-grid{grid-template-columns:1fr}
+ .hero{padding:52px 0 62px}.hero-copy{text-align:center}.hero-copy h1,.hero-copy .lead{margin-left:auto;margin-right:auto}
+ .hero-actions,.trustline{justify-content:center}.book-stage{min-height:410px}
+ .promise-art{max-width:520px;margin:auto}.promise-copy{max-width:680px;margin:auto}
+ .bonus-grid{grid-template-columns:repeat(2,1fr)}
 }
+@media(max-width:650px){
+ .container{width:min(100% - 32px,var(--max))}
+ .nav{height:66px}.navlinks{display:none}.nav .btn{min-height:42px;padding:0 15px;font-size:.82rem}
+ .hero{padding:42px 0 48px}.hero-grid{gap:12px}h1{font-size:clamp(2.55rem,12vw,3.8rem)}
+ .hero-copy .lead{font-size:1rem}.book-stage{min-height:330px}.book-stack{height:320px;max-width:370px}
+ .book{width:49%}.book.one{top:45px}.book.two{top:12px}.book.three{top:52px}.note{font-size:.95rem;bottom:0}
+ .section{padding:64px 0}.section-head{margin-bottom:30px}
+ .problem-grid,.volume-grid,.offer-grid{grid-template-columns:1fr}
+ .soft-card{padding:23px}.cover-wrap{height:280px}
+ .preview-grid{gap:34px}.preview-board{max-width:420px;margin:auto}
+ .bonus-grid{grid-template-columns:1fr 1fr;gap:10px}.bonus-item{padding:16px}.bonus-item h3{font-size:.9rem}
+ .offer-card{padding:25px}.price{font-size:3rem}
+ .guarantee-inner{padding:23px;align-items:flex-start;gap:17px}.seal{width:70px;height:70px;flex-basis:70px}
+ .seal b{font-size:1.3rem}.seal span{font-size:.55rem}
+ .final-cta{padding:62px 0}
+ .mobile-bar{display:flex;position:fixed;z-index:30;bottom:0;left:0;right:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,248,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);align-items:center;justify-content:space-between;gap:12px}
+ .mobile-bar div{font-size:.75rem;color:var(--muted);line-height:1.25}.mobile-bar strong{display:block;color:var(--green-dark);font-size:1.05rem}
+ .mobile-bar .btn{min-height:44px;padding:0 17px;font-size:.82rem;white-space:nowrap}
+ footer{padding-bottom:95px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
-.covers{display:flex;gap:10px;justify-content:center;margin:18px 0 4px}
-.covers img{width:74px;height:auto;border-radius:6px;box-shadow:0 8px 20px rgba(74,47,53,.25);border:1px solid rgba(74,47,53,.12)}
-.offer.hot .covers img{border-color:rgba(251,245,238,.25)}
-
-.bonus-sec{background:#fff;border-radius:24px;padding:clamp(32px,5vw,52px);margin-top:56px}
-.bonus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:36px;text-align:left}
-.bonus-col h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:21px;margin-bottom:16px;color:#7A3F36}
-.bonus-col ul{list-style:none;padding:0;display:grid;gap:16px}
-.bonus-col li{font-size:14.5px;line-height:1.55;color:#6B4A50;display:flex;justify-content:space-between;gap:14px}
-.bonus-col li strong{color:#4A2F35}
-.bonus-col .valor{flex:0 0 auto;font-weight:600;color:#A8782E;white-space:nowrap}
-.bonus-oferta{font-size:14px;line-height:1.55;border-top:1px dashed #E0C99A;padding-top:14px;margin:-14px 0 26px}
-.bonus-oferta strong{color:#9A7B2D}
-.offer.hot .bonus-oferta{border-top-color:rgba(216,174,106,.5)}
-.offer.hot .bonus-oferta strong{color:#D8AE6A}
-@media(max-width:880px){.bonus-grid{grid-template-columns:1fr;gap:30px}}
-</style>
-
-<div data-canvas-width="1280" data-canvas-height="5800" data-document-role="page" data-label="Página de vendas">
-
-<div class="wrap"><p class="brand">Enquanto Você Dorme</p></div>
-
-<div class="wrap" style="padding-top:clamp(32px,5vw,56px);padding-bottom:clamp(48px,7vw,88px)">
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(32px,6vw,72px);align-items:center">
-<div>
-<p class="eyebrow">Orações para mães cristãs</p>
-<h1 class="h1">Dois minutos por noite para orar pelo seu bebê.</h1>
-<p class="muted lead" style="margin-top:24px;max-width:460px">365 orações, uma para cada noite, em 1 a 2 minutos, para mães de bebês de 0 a 3 anos. Um versículo, uma oração e um Amém, sem culpa se você pular um dia.</p>
-<div class="cta "><a class="btn" data-checkout="essencial" href="https://pay.kiwify.com.br/CsOMJhU">Quero orar pelo meu bebê hoje à noite, R$ 37,90</a><p class="micro">Acesso imediato · Pix ou cartão · 7 dias de garantia</p></div>
+.offer-grid.three{grid-template-columns:repeat(3,1fr);max-width:1160px}
+.volume-grid.two{grid-template-columns:repeat(2,1fr);max-width:820px;margin:auto}
+.bonus-grid.three{grid-template-columns:repeat(3,1fr)}
+.bonus-item img{width:100%;height:220px;object-fit:contain;border-radius:12px;margin-bottom:14px;background:white}
+.preview-sheet img{width:100%;height:100%;object-fit:contain;border-radius:6px}
+.author{font-size:.9rem;color:var(--muted);margin-top:14px}
+@media(max-width:900px){.offer-grid.three{grid-template-columns:1fr;max-width:560px}.bonus-grid.three{grid-template-columns:1fr}}
+@media(max-width:650px){.volume-grid.two{grid-template-columns:1fr}}
+</style><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','3256609114414918');fbq('track','PageView');</script></head><body><header><div class="container nav"><a class="brand" href="#top"><span class="brand-mark">✿</span><span>Sementes Enraizadas</span></a><nav class="navlinks"><a href="#livro">O livro</a><a href="#como-funciona">Como funciona</a><a href="#bonus">Bônus</a><a href="#ofertas">Ofertas</a></nav><a class="btn small" href="#ofertas">Ver opções <span>→</span></a></div></header>
+<main id="top">
+<section class="hero"><div class="container hero-grid">
+<div class="hero-copy"><span class="eyebrow">Fé que floresce em família</span><h1>Uma oração por noite, mesmo nos dias mais cansativos.</h1><p class="lead">Enquanto Você Dorme traz 365 orações para você ler em 1 a 2 minutos ao lado do seu filho, direto no celular, e transformar a hora de dormir em um momento de fé e presença.</p>
+<div class="hero-actions"><a class="btn" href="#ofertas">Quero conhecer o livro <span>→</span></a><a class="btn secondary" href="https://tiagoesmael.github.io/enquanto-voce-dorme/amostra-dorme.html" target="_blank" rel="noopener">Ver amostra de 7 noites</a></div>
+<div class="trustline"><span>365 orações, uma por dia</span><span>PDF no celular</span><span>Acesso imediato</span></div><p class="author">Por Mônica Esmael</p></div>
+<div class="book-stage"><div class="book-stack">
+<img class="book one" src="https://tiagoesmael.github.io/enquanto-voce-dorme/capa-enquanto-voce-espera.png" alt="Capa de Enquanto Você Espera">
+<img class="book two" src="https://tiagoesmael.github.io/enquanto-voce-dorme/capa-enquanto-voce-dorme.png" alt="Capa de Enquanto Você Dorme">
+<img class="book three" src="https://tiagoesmael.github.io/enquanto-voce-dorme/previa-colorir-vol1-capa.jpg" alt="Capa de Histórias da Bíblia para Colorir">
+<div class="note">Pequenos momentos. Grandes sementes.</div></div></div>
+</div></section>
+<section class="section problem"><div class="container"><div class="section-head"><span class="eyebrow">Mais presença no dia a dia</span><h2>Você quer orar pelo seu filho. O cansaço é que atrapalha.</h2><p>No fim do dia, faltam palavras, tempo e energia. E a culpa aparece justamente porque você se importa.</p></div>
+<div class="problem-grid">
+<article class="soft-card"><div class="icon">☾</div><h3>Noites de exaustão</h3><p>Você chega ao quarto sem saber o que dizer, e a oração fica para amanhã outra vez.</p></article>
+<article class="soft-card"><div class="icon">♡</div><h3>Medo e preocupação</h3><p>Febre, pesadelo, choro sem explicação. Nessas horas, uma palavra pronta acolhe você também.</p></article>
+<article class="soft-card"><div class="icon">✧</div><h3>Um ritual simples</h3><p>Um minuto de leitura por noite cria constância, sem depender de inspiração ou de tempo sobrando.</p></article>
+</div></div></section>
+<section class="section promise" id="como-funciona"><div class="container promise-grid">
+<div class="promise-art"><img src="https://tiagoesmael.github.io/enquanto-voce-dorme/dorme-dentro.svg" alt="Página interna de Enquanto Você Dorme no celular"></div>
+<div class="promise-copy"><span class="eyebrow">Simples de viver em família</span><h2>Abra no celular. Leia. Ore. Descanse.</h2><p>O livro é um PDF pensado para o celular, para estar na sua mão justamente na hora de dormir, sem precisar de livro impresso.</p>
+<div class="steps">
+<div class="step"><span class="step-no">1</span><div><h3>Abra a oração do dia</h3><p>Uma oração para cada dia do ano, sem precisar procurar ou decidir por onde começar.</p></div></div>
+<div class="step"><span class="step-no">2</span><div><h3>Leia em 1 a 2 minutos</h3><p>Texto curto e profundo, feito para a mãe cansada ler com o coração presente.</p></div></div>
+<div class="step"><span class="step-no">3</span><div><h3>Declare sobre seu filho</h3><p>Versículo e bênção para fechar o dia com fé, proteção e gratidão.</p></div></div>
+</div></div></div></section>
+<section class="section volumes" id="livro"><div class="container">
+<div class="section-head"><span class="eyebrow">Conheça o livro</span><h2>365 noites acompanhadas.</h2><p>Orações para o ano inteiro, para filho e para filha, em linguagem acolhedora.</p></div>
+<div class="volume-grid two">
+<article class="volume-card"><div class="cover-wrap"><img src="https://tiagoesmael.github.io/enquanto-voce-dorme/capa-enquanto-voce-dorme.png" alt="Capa de Enquanto Você Dorme"></div><h3>Enquanto Você Dorme</h3><p>365 orações para orar pelo seu bebê ou criança, uma para cada dia.</p><div class="meta"><span class="pill">365 orações</span><span class="pill">1 a 2 minutos</span><span class="pill">PDF no celular</span></div></article>
+<article class="volume-card"><div class="cover-wrap"><img src="https://tiagoesmael.github.io/enquanto-voce-dorme/dorme-dentro.svg" alt="Página interna de Enquanto Você Dorme"></div><h3>Por dentro do livro</h3><p>Cada dia traz oração e versículo para ler ao lado da cama, sem pressa.</p><div class="meta"><span class="pill">Versículo do dia</span><span class="pill">Leitura leve</span></div></article>
+</div></div></section>
+<section class="section preview"><div class="container preview-grid">
+<div class="preview-board">
+<div class="preview-sheet"><img src="https://tiagoesmael.github.io/enquanto-voce-dorme/dorme-dentro.svg" alt="Página interna de Enquanto Você Dorme"></div>
+<div class="preview-sheet"><img src="https://tiagoesmael.github.io/enquanto-voce-dorme/bonus-dorme-04.svg" alt="Cartões de Oração para as Noites Difíceis"></div>
+<div class="preview-sheet"><img src="https://tiagoesmael.github.io/enquanto-voce-dorme/bonus-dorme-05.svg" alt="Bênçãos para Declarar sobre os Filhos"></div>
+<div class="preview-sheet"><img src="https://tiagoesmael.github.io/enquanto-voce-dorme/bonus-dorme-06.svg" alt="Caixinha de Promessas para a Criança"></div>
 </div>
-<div class="stage"><div class="tab-wrap"><div class="tablet"><div class="screen"><img src="capa-enquanto-voce-dorme.png" alt="Capa real, Enquanto Você Dorme, de Mônica Esmael"></div></div></div></div>
-</div>
-<p class="muted small" style="margin-top:48px;text-align:center">365 orações · 365 versículos · 12 blocos · 565 páginas em PDF</p>
-</div>
-
-<div class="rose sec"><div class="wrap">
-<p class="eyebrow">A noite de quem é mãe</p>
-<h2 class="h2" style="margin-bottom:40px">Você quer orar. A noite chega, e você já não tem forças.</h2>
-<div class="scenes">
-<div class="sc"><h3 class="h3">O bebê finalmente dormiu</h3><p>Você senta na beira da cama, pega o celular só para ver a hora e, quando percebe, está rolando o feed. A oração fica para amanhã.</p></div>
-<div class="sc"><h3 class="h3">A culpa chega antes do sono</h3><p>Ninguém te cobrou, mas ela vem baixinho, no escuro: hoje também não orei.</p></div>
-<div class="sc"><h3 class="h3">Quando você tenta, não saem as palavras</h3><p>Fralda, pediatra, contas, louça. A oração vira lista de preocupações e você desiste no meio.</p></div>
-</div>
-<p class="quote" style="margin-top:72px;max-width:680px">Isso não é falta de fé. É cansaço, e falta de um caminho que caiba na sua noite.</p>
-</div></div>
-
-<div class="sec"><div class="wrap">
-<div style="max-width:620px"><p class="eyebrow">Como funciona</p>
-<h2 class="h2">Um versículo. Uma oração. Um Amém.</h2>
-<p class="muted lead" style="margin-top:20px">Cada oração leva de 1 a 2 minutos. Os dias são numerados, não datados: pulou um, abra onde parou.</p></div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px;margin-top:56px">
-<div><p class="step">1</p><p style="margin-top:12px"><b style="font-weight:600">Abra no dia em que está.</b> O dia já vem pronto, sem você precisar pensar no que orar.</p></div>
-<div><p class="step">2</p><p style="margin-top:12px"><b style="font-weight:600">Leia em voz baixa.</b> Um versículo e uma oração em linguagem simples.</p></div>
-<div><p class="step">3</p><p style="margin-top:12px"><b style="font-weight:600">Diga Amém.</b> Você orou pelo seu bebê, e a noite termina em paz.</p></div>
-</div>
-<p class="muted small" style="margin-top:40px">Quer sentir como é antes de decidir? <a href="amostra-dorme.html" style="color:#A4524D;font-weight:600">Leia a amostra gratuita com 7 noites de Enquanto Você Dorme</a>. É só leitura, sem compra e sem compromisso: quando quiser o livro completo, volte para esta página e escolha a sua opção abaixo.</p>
-</div></div>
-
-<div class="alt sec"><div class="wrap">
-<div class="head c"><p class="eyebrow">Dentro do livro</p>
-<h2 class="h2">12 blocos, um para cada mês.</h2>
-<p class="muted lead" style="margin-top:20px">Em cada noite, um versículo, uma oração e um Amém. PDF para ler no celular ou imprimir.</p></div>
-<div class="toc"><div class="row"><span class="t">Sementes</span><span class="m">Mês 01</span></div><div class="row"><span class="t">Raízes</span><span class="m">Mês 02</span></div><div class="row"><span class="t">Ternura</span><span class="m">Mês 03</span></div><div class="row"><span class="t">Coragem</span><span class="m">Mês 04</span></div><div class="row"><span class="t">Paz</span><span class="m">Mês 05</span></div><div class="row"><span class="t">Perdão</span><span class="m">Mês 06</span></div><div class="row"><span class="t">Ser antes de ter</span><span class="m">Mês 07</span></div><div class="row"><span class="t">Amizade</span><span class="m">Mês 08</span></div><div class="row"><span class="t">Verdade</span><span class="m">Mês 09</span></div><div class="row"><span class="t">Esperança</span><span class="m">Mês 10</span></div><div class="row"><span class="t">Gratidão</span><span class="m">Mês 11</span></div><div class="row"><span class="t">Missão</span><span class="m">Mês 12</span></div></div>
-<div class="verse"><p class="quote">“Antes de eu te formar no ventre, eu já te conhecia.”</p>
-<p class="muted small" style="margin-top:12px">Jeremias 1:5 · primeira noite, bloco Sementes</p>
-<p class="muted small" style="margin-top:32px">Oração não é fórmula: o livro não promete resultado, só um jeito simples de orar.</p></div>
-<div class="cta c"><a class="btn" data-checkout="essencial" href="https://pay.kiwify.com.br/CsOMJhU">Quero orar pelo meu bebê hoje à noite, R$ 37,90</a><p class="micro">Acesso imediato · Pix ou cartão · 7 dias de garantia</p></div>
-</div></div>
-
-<div id="oferta" class="sec"><div class="wrap">
-<div style="text-align:center"><p class="eyebrow">Escolha como começar</p>
-<h2 class="h2">Três jeitos de orar pelo seu bebê</h2></div>
-<div class="bonus-sec"><div style="text-align:center"><p class="eyebrow">Bônus incluídos</p>
-<h2 class="h2">Bônus para acompanhar cada fase</h2>
-<p class="muted small" style="margin:14px auto 0;max-width:620px">Cada bônus é um PDF para imprimir e usar em casa, incluído sem custo extra no lançamento, conforme a oferta escolhida. Com o Enquanto Você Dorme, os bônus viram ritual da noite: cartão na hora difícil, bênção declarada em voz alta e uma tirinha da caixinha depois da oração.</p></div>
-<div class="bonus-grid">
-<div class="bonus-col"><h3>Com o Enquanto Você Espera</h3><ul><li><span><strong>Cartões de Versículo para a Mala da Maternidade.</strong> Imprimir, recortar e abrir um em cada momento do parto.</span><span class="valor">R$ 19,90</span></li><li><span><strong>Caixinha de Promessas para o Bebê no Ventre.</strong> 40 tirinhas para recortar, dobrar e tirar do pote, com rótulo editável com o nome do bebê.</span><span class="valor">R$ 27,90</span></li><li><span><strong>Carta Guiada para o Seu Bebê.</strong> Perguntas guiadas para escrever na gestação e guardar para entregar no futuro.</span><span class="valor">R$ 19,90</span></li></ul></div>
-<div class="bonus-col"><h3>Com o Enquanto Você Dorme</h3><ul><li><span><strong>Cartões de Oração para as Noites Difíceis.</strong> 12 cartões para deixar ao lado da cama e ler na hora difícil.</span><span class="valor">R$ 19,90</span></li><li><span><strong>Bênçãos para Declarar sobre os Filhos.</strong> 30 bênçãos curtas para falar em voz alta antes de dormir.</span><span class="valor">R$ 19,90</span></li><li><span><strong>Caixinha de Promessas para a Criança.</strong> 52 tirinhas para tirar do pote, uma por noite depois da oração, com rótulo editável com o nome.</span><span class="valor">R$ 27,90</span></li></ul></div>
-<div class="bonus-col"><h3>Com o Histórias da Bíblia para Colorir</h3><ul><li><span><strong>Cartões de Versículo para Memorizar Brincando.</strong> 12 cartões, um por história, com jogo simples por idade.</span><span class="valor">R$ 19,90</span></li><li><span><strong>30 Atividades Bíblicas sem Tela para Fazer em Família.</strong> Uma por dia ou no fim de semana, com materiais e tempo indicados.</span><span class="valor">R$ 19,90</span></li><li><span><strong>Guia de cores de cada volume.</strong> Miniaturas coloridas numeradas pela página, para ver no celular e se inspirar enquanto a criança pinta.</span></li><li><span>E ainda os bônus do Histórias da Bíblia para Colorir: guia para os pais, pôster, marcadores de página e certificado, com 36 páginas para colorir em cada volume, 108 no kit.</span></li></ul></div>
-</div></div>
-<div class="offers">
-<div class="offer"><p class="badge">ESSENCIAL</p><h3 class="h3">Enquanto Você Dorme</h3>
-<p class="was">De R$ 67,00</p><p class="price">R$ 37,90</p><p class="save">Economize R$ 29,10</p>
-<div class="covers"><img src="capa-enquanto-voce-dorme.png" alt="Capa, Enquanto Você Dorme"></div>
-<ul class="list"><li>365 orações e 365 versículos</li><li>12 blocos · 565 páginas em PDF</li><li>Menos de R$ 0,11 por oração</li></ul>
-<p class="bonus-oferta"><strong>Bônus incluídos:</strong> os 3 bônus do Enquanto Você Dorme. R$ 67,70 em bônus, incluídos sem custo extra no lançamento.</p>
-<!-- LINK DO CHECKOUT 1 (Essencial): troque o href abaixo -->
-<a class="btn" data-checkout="essencial" href="https://pay.kiwify.com.br/CsOMJhU">Quero o Essencial, R$ 37,90</a></div>
-<div class="offer hot"><p class="badge">MAIS ESCOLHIDO · COMPLETO</p><h3 class="h3">Enquanto Você Dorme e Enquanto Você Espera</h3>
-<p class="was">De R$ 97,00</p><p class="price">R$ 57,90</p><p class="save">Economize R$ 39,10</p>
-<div class="covers"><img src="capa-enquanto-voce-dorme.png" alt="Capa, Enquanto Você Dorme"><img src="capa-enquanto-voce-espera.png" alt="Capa, Enquanto Você Espera"></div>
-<ul class="list"><li>Enquanto Você Dorme · 365 orações</li><li>Enquanto Você Espera, 280 orações, uma para cada dia das 40 semanas de gestação</li></ul>
-<p class="bonus-oferta"><strong>Bônus incluídos:</strong> os 3 bônus do Enquanto Você Dorme e os 3 do Enquanto Você Espera. R$ 135,40 em bônus, incluídos sem custo extra no lançamento.</p>
-<!-- LINK DO CHECKOUT 2 (Completo): troque o href abaixo -->
-<a class="btn gold" data-checkout="completo" href="https://pay.kiwify.com.br/Cal8GXD">Quero o Completo, R$ 57,90</a></div>
-<div class="offer"><p class="badge">MAIS VANTAJOSO · FAMÍLIA COMPLETA</p><h3 class="h3">Enquanto Você Dorme, Enquanto Você Espera e Histórias da Bíblia para Colorir</h3>
-<p class="was">De R$ 221,00</p><p class="price">R$ 77,90</p><p class="save">Economize R$ 143,10</p>
-<div class="covers"><img src="capa-enquanto-voce-dorme.png" alt="Capa, Enquanto Você Dorme"><img src="capa-enquanto-voce-espera.png" alt="Capa, Enquanto Você Espera"><img src="previa-colorir-vol1-capa.jpg" alt="Capa, Colorindo a Bíblia, Volume 1"></div>
-<p class="bonus-oferta"><strong>Bônus incluídos:</strong> os 8 bônus novos, dos dois livros de oração e do Histórias da Bíblia para Colorir, mais o guia de cores de cada volume, o guia para os pais, o pôster, os marcadores de página e o certificado. R$ 175,20 em bônus novos, incluídos sem custo extra no lançamento.</p>
-<!-- LINK DO CHECKOUT 3 (Família Completa): troque o href abaixo -->
-<a class="btn" data-checkout="familia" href="https://pay.kiwify.com.br/41kbFR1">Quero a Família Completa, R$ 77,90</a></div>
-</div>
-<p class="muted small" style="text-align:center;margin-top:56px">Acesso imediato · Pix ou cartão · 7 dias de garantia: leia com calma e, se não for para você, peça o reembolso pela plataforma.</p>
-<p class="muted" style="text-align:center;margin:12px auto 0;font-size:13px;max-width:700px">O kit de Histórias da Bíblia para Colorir, com os 3 volumes, os bônus, sai por R$ 47,90. No checkout, opcionalmente: Histórias da Bíblia para Colorir, Volume 1, por R$ 9,90, e, para quem leva o Essencial, Enquanto Você Espera por R$ 27,90.</p>
-</div></div>
-
-<div class="alt sec"><div class="wrap" style="max-width:760px">
-<h2 class="h2" style="margin-bottom:40px">Perguntas frequentes</h2>
-<details class="qa" open=""><summary>É só mais um PDF?</summary><p>Só se ficar na pasta de downloads. Cada dia é uma oração: abrir, ler, Amém. Sem lição, sem tarefa, sem campo para preencher.</p></details>
-<details class="qa"><summary>E se eu pular um dia?</summary><p>Nada acontece. Os dias são numerados, não datados: não existe atraso nem dívida. Abra onde parou.</p></details>
-<details class="qa"><summary>Serve para mim se eu não sou evangélica nem católica?</summary><p>Se você é cristã, sim. As orações nascem dos Evangelhos e dos Salmos, em linguagem simples, sem doutrina de uma igreja específica. Evangélicas e católicas são o público principal, mas o livro é para toda mãe cristã.</p></details>
-<details class="qa"><summary>E se eu não gostar?</summary><p>Você tem 7 dias para ler com calma. Se não for para você, peça o reembolso pela plataforma, sem constrangimento.</p></details>
-<details class="qa"><summary>Preciso de 20 minutos por dia?</summary><p>Não. Cada oração leva de 1 a 2 minutos.</p></details>
-</div></div>
-
-<div class="rose sec"><div class="wrap" style="text-align:center;max-width:760px">
-<h2 class="h2">Hoje à noite, quando a casa silenciar, você pode ter um caminho simples esperando.</h2>
-<div class="cta c"><a class="btn" data-checkout="essencial" href="https://pay.kiwify.com.br/CsOMJhU">Quero orar pelo meu bebê hoje à noite, R$ 37,90</a><p class="micro">Acesso imediato · Pix ou cartão · 7 dias de garantia</p></div>
-<p class="serif" style="margin-top:64px;font-size:22px">Mônica Esmael</p>
-<p class="muted small">@monicaossemer</p>
-<p class="muted" style="margin-top:20px;font-size:13px">Produto digital em PDF · Garantia de 7 dias</p>
-</div></div>
-
-</div>
+<div class="preview-copy"><span class="eyebrow">Um primeiro contato</span><h2>Experimente 7 noites antes de escolher.</h2><p>Leia a amostra gratuita com 7 orações e sinta como esse ritual cabe na sua rotina, mesmo nos dias mais puxados.</p><a class="btn" href="https://tiagoesmael.github.io/enquanto-voce-dorme/amostra-dorme.html" target="_blank" rel="noopener">Abrir amostra gratuita <span>→</span></a></div>
+</div></section>
+<section class="section bonus" id="bonus"><div class="container">
+<div class="section-head"><span class="eyebrow">Mais recursos para acompanhar</span><h2>Você recebe ainda R$ 67,70 em bônus, sem pagar nada a mais por eles.</h2><p>Bônus em PDF para imprimir e usar em casa, junto do livro.</p></div>
+<div class="bonus-grid three">
+<article class="bonus-item"><img src="https://tiagoesmael.github.io/enquanto-voce-dorme/bonus-dorme-04.svg" alt="Cartões de Oração para as Noites Difíceis"><h3>Cartões de Oração para as Noites Difíceis</h3><p>12 cartões para deixar ao lado da cama: febre, medo do escuro, pesadelo, choro e noites de hospital.</p></article>
+<article class="bonus-item"><img src="https://tiagoesmael.github.io/enquanto-voce-dorme/bonus-dorme-05.svg" alt="Bênçãos para Declarar sobre os Filhos"><h3>Bênçãos para Declarar sobre os Filhos</h3><p>30 bênçãos curtas em 7 temas para falar em voz alta antes de dormir, com a mão sobre a cabeça.</p></article>
+<article class="bonus-item"><img src="https://tiagoesmael.github.io/enquanto-voce-dorme/bonus-dorme-06.svg" alt="Caixinha de Promessas para a Criança"><h3>Caixinha de Promessas para a Criança</h3><p>52 promessas para recortar, dobrar e sortear uma por noite. Rótulo editável com o nome da criança.</p></article>
+</div></div></section>
+<section class="section offer" id="ofertas"><div class="container">
+<div class="section-head"><span class="eyebrow">Escolha o que faz sentido para sua família</span><h2>Comece esta noite. Leve o que deseja cultivar.</h2><p>Preço de lançamento por tempo limitado. Pagamento único, acesso imediato em PDF.</p></div>
+<div class="offer-grid three">
+<article class="offer-card"><span class="ribbon">Para começar</span><h3>Enquanto Você Dorme</h3><p>365 orações para as noites do ano inteiro.</p><div class="price-label">Pagamento único</div><div class="price">R$ 37,90</div><div class="old-price">De R$ 67,00</div><ul><li>Enquanto Você Dorme completo</li><li>3 bônus das noites</li><li>R$ 67,70 em bônus sem pagar nada a mais</li><li>PDF no celular, acesso imediato</li></ul><a class="btn" href="https://pay.kiwify.com.br/CsOMJhU" target="_blank" rel="noopener">Quero o livro <span>→</span></a></article><article class="offer-card"><span class="ribbon">Dois livros de oração</span><h3>Enquanto Você Dorme e Enquanto Você Espera</h3><p>Para a gestação e para as noites com seu filho.</p><div class="price-label">Pagamento único</div><div class="price">R$ 57,90</div><div class="old-price">De R$ 97,00</div><ul><li>Os dois livros de oração</li><li>6 bônus dos dois livros</li><li>R$ 135,40 em bônus sem pagar nada a mais</li><li>PDF no celular, acesso imediato</li></ul><a class="btn" href="https://pay.kiwify.com.br/Cal8GXD" target="_blank" rel="noopener">Quero os dois livros <span>→</span></a></article><article class="offer-card featured"><span class="ribbon">Coleção Família Completa</span><h3>Colorir, ler e orar em família</h3><p>O melhor valor: oração e Bíblia para colorir juntos.</p><div class="price-label">Pagamento único</div><div class="price">R$ 77,90</div><div class="old-price">De R$ 221,00</div><ul><li>Tudo dos dois livros de oração</li><li>Histórias da Bíblia para Colorir, 3 volumes</li><li>108 páginas para colorir no kit</li><li>Guia de cores de cada volume</li><li>Todos os bônus dos três produtos</li></ul><a class="btn" href="https://pay.kiwify.com.br/41kbFR1" target="_blank" rel="noopener">Quero a coleção completa <span>→</span></a></article>
+</div><p class="offer-note">Os arquivos são digitais. Nenhum produto físico será enviado.</p></div></section>
+<section class="section guarantee"><div class="container"><div class="guarantee-inner"><div class="seal"><div><b>7</b><br><span>dias de garantia</span></div></div><div><span class="eyebrow">Com tranquilidade</span><h2 style="font-size:2rem;margin:10px 0">Conheça o material sem ficar na dúvida.</h2><p style="margin:0">Garantia de 7 dias. Se o material não for adequado para sua família, você pode solicitar o reembolso pela plataforma dentro desse prazo, conforme as condições da compra.</p></div></div></div></section>
+<section class="section faq"><div class="container"><div class="section-head"><span class="eyebrow">Dúvidas frequentes</span><h2>O que você precisa saber.</h2></div><div class="faq-list">
+<details><summary>Como recebo o livro?</summary><p>Após a confirmação da compra, o acesso é enviado por e-mail. Você lê o PDF no celular, quando quiser.</p></details><details><summary>Preciso de livro impresso?</summary><p>Não. Enquanto Você Dorme foi feito para ler no celular, ao lado da cama, em 1 a 2 minutos por noite.</p></details><details><summary>Serve para filho e para filha?</summary><p>Sim. A linguagem foi cuidada para acolher filho e filha.</p></details><details><summary>E se eu pular um dia?</summary><p>Sem culpa. Você retoma na oração seguinte e segue o ritual no seu ritmo.</p></details><details><summary>Existe garantia?</summary><p>Sim, garantia de 7 dias pela plataforma de compra, conforme as condições.</p></details>
+</div></div></section>
+<section class="final-cta"><div class="container"><span class="eyebrow" style="color:#e9c8a9">Sementes Enraizadas</span><h2>Que esta noite termine em oração.</h2><p>Escolha sua opção e comece hoje o ritual que seu filho vai guardar na memória.</p><a class="btn" href="#ofertas">Ver as opções de compra <span>→</span></a></div></section>
+</main>
+<footer><div class="container footer-inner"><span><strong>Sementes Enraizadas</strong> · Fé em família.</span><span>Produto digital em PDF · Garantia de 7 dias.</span></div></footer>
+<div class="mobile-bar"><div><strong>Enquanto Você Dorme · R$ 37,90</strong>Pagamento único</div><a class="btn" href="#ofertas">Ver ofertas →</a></div>
 </body></html>
