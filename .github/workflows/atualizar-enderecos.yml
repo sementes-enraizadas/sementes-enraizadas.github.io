@@ -1,0 +1,23 @@
+name: Atualizar endereços antigos
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Trocar endereço antigo pelo novo
+        run: |
+          grep -rl 'tiagoesmael' --include='*.html' --include='*.md' --include='*.svg' . | grep -v '^./.github/' | xargs -r sed -i -e 's|https://tiagoesmael\.github\.io/enquanto-voce-dorme|https://sementes-enraizadas.github.io|g' -e 's|http://tiagoesmael\.github\.io/enquanto-voce-dorme|https://sementes-enraizadas.github.io|g' -e 's|tiagoesmael\.github\.io/enquanto-voce-dorme|sementes-enraizadas.github.io|g' -e 's|https://github\.com/tiagoesmael/enquanto-voce-dorme|https://github.com/sementes-enraizadas/sementes-enraizadas.github.io|g'
+          echo "Referências restantes a tiagoesmael:"
+          grep -rn 'tiagoesmael' --include='*.html' --include='*.md' . | grep -v '^./.github/' || true
+          rm -f .github/workflows/atualizar-enderecos.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Sem alterações"; else git commit -m "Atualizar links internos para o novo endereço oficial" && git push; fi
