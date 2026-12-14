@@ -87,7 +87,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(248,245,238,.92);backdro
 .preview-sheet{background:white;border:1px solid var(--line);border-radius:8px;padding:14px;box-shadow:var(--shadow);aspect-ratio: .76;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .preview-sheet svg{width:100%;height:75%;stroke:#6e776e;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .preview-sheet img{width:100%;height:82%;object-fit:contain;border-radius:4px}
-.preview-sheet small{font-size:.68rem;color:#8a9188;margin-top:8px}
+.preview-sheet small{font-size:.75rem;color:#8a9188;margin-top:8px}
 .preview-sheet:nth-child(2){transform:translateY(24px) rotate(4deg)}
 .preview-sheet:nth-child(3){transform:translateY(-12px) rotate(3deg)}
 .preview-sheet:nth-child(4){transform:translateY(14px) rotate(-3deg)}
@@ -117,7 +117,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(248,245,238,.92);backdro
 .guarantee{background:var(--sage)}
 .guarantee-inner{max-width:820px;margin:auto;display:flex;align-items:center;gap:28px;background:var(--cream);padding:32px;border:1px solid rgba(82,107,88,.12);border-radius:26px}
 .seal{width:92px;height:92px;flex:0 0 92px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--green);font-family:"Playfair Display";text-align:center;line-height:1.1}
-.seal b{font-size:1.6rem}.seal span{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase}
+.seal b{font-size:1.6rem}.seal span{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
 .faq{background:var(--paper)}
 .faq-list{max-width:800px;margin:auto;display:grid;gap:10px}
 details{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:19px 22px}
@@ -152,7 +152,7 @@ footer{padding:30px 0;color:var(--muted);font-size:.82rem}
  .bonus-grid{grid-template-columns:1fr 1fr;gap:10px}.bonus-item{padding:16px}.bonus-item h3{font-size:.9rem}
  .offer-card{padding:25px}.price{font-size:3rem}
  .guarantee-inner{padding:23px;align-items:flex-start;gap:17px}.seal{width:70px;height:70px;flex-basis:70px}
- .seal b{font-size:1.3rem}.seal span{font-size:.55rem}
+ .seal b{font-size:1.3rem}.seal span{font-size:.7rem}
  .final-cta{padding:62px 0}
  .mobile-bar{display:flex;position:fixed;z-index:30;bottom:0;left:0;right:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,248,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);align-items:center;justify-content:space-between;gap:12px}
  .mobile-bar div{font-size:.75rem;color:var(--muted);line-height:1.25}.mobile-bar strong{display:block;color:var(--green-dark);font-size:1.05rem}
@@ -229,9 +229,9 @@ footer{padding:30px 0;color:var(--muted);font-size:.82rem}
  <div class="container">
   <div class="section-head"><span class="eyebrow">Conheça a coleção</span><h2>Três volumes. Muitas histórias para descobrir.</h2><p>Cada volume reúne 42 páginas, incluindo 36 páginas para colorir e conteúdos de apoio.</p></div>
   <div class="volume-grid">
-   <article class="volume-card"><div class="cover-wrap"><img src="https://sementes-enraizadas.github.io/previa-colorir-vol1-capa.jpg" alt="Capa do volume 1"></div><h3>Volume 1: Primeiras histórias</h3><p>Noé, Jardim do Éden, Sansão e Davi e Golias.</p><div class="meta"><span class="pill">42 páginas</span><span class="pill">36 para colorir</span></div></article>
-   <article class="volume-card"><div class="cover-wrap"><img src="https://sementes-enraizadas.github.io/previa-colorir-vol2-capa.svg" alt="Capa do volume 2"></div><h3>Volume 2: Fé e coragem</h3><p>Jonas, Daniel, nascimento de Jesus e Páscoa.</p><div class="meta"><span class="pill">42 páginas</span><span class="pill">36 para colorir</span></div></article>
-   <article class="volume-card"><div class="cover-wrap"><img src="https://sementes-enraizadas.github.io/previa-colorir-vol3-capa.svg" alt="Capa do volume 3"></div><h3>Volume 3: Histórias de propósito</h3><p>José no Egito, Moisés, Rute e Ester.</p><div class="meta"><span class="pill">42 páginas</span><span class="pill">36 para colorir</span></div></article>
+   <article class="volume-card"><div class="cover-wrap"><img src="assets/colorir-vol1-dentro-novo.svg" alt="Página interna do Volume 1, Noé e a Arca"></div><h3>Volume 1: Primeiras histórias</h3><p>Noé, Jardim do Éden, Sansão e Davi e Golias.</p><div class="meta"><span class="pill">42 páginas</span><span class="pill">36 para colorir</span></div></article>
+   <article class="volume-card"><div class="cover-wrap"><img src="assets/colorir-vol2-dentro-novo.svg" alt="Página interna do Volume 2, Jonas e o Grande Peixe"></div><h3>Volume 2: Fé e coragem</h3><p>Jonas, Daniel, nascimento de Jesus e Páscoa.</p><div class="meta"><span class="pill">42 páginas</span><span class="pill">36 para colorir</span></div></article>
+   <article class="volume-card"><div class="cover-wrap"><img src="assets/colorir-vol3-dentro-novo.svg" alt="Página interna do Volume 3, Moisés e o Caminho no Mar"></div><h3>Volume 3: Histórias de propósito</h3><p>José no Egito, Moisés, Rute e Ester.</p><div class="meta"><span class="pill">42 páginas</span><span class="pill">36 para colorir</span></div></article>
   </div>
  </div>
 </section>
@@ -242,7 +242,6 @@ footer{padding:30px 0;color:var(--muted);font-size:.82rem}
    <div class="preview-sheet"><img src="previa-vol1-04.svg" alt="Página real do Volume 1, Noé começa a construir"><small>Volume 1: Noé e a Arca</small></div>
    <div class="preview-sheet"><img src="previa-vol2-16.svg" alt="Página real do Volume 2, Daniel orando"><small>Volume 2: Daniel e seus amigos</small></div>
    <div class="preview-sheet"><img src="previa-vol3-13.svg" alt="Página real do Volume 3, Moisés bebê no cesto"><small>Volume 3: Moisés e o Caminho no Mar</small></div>
-   <div class="preview-sheet"><img src="previa-guia-2.svg" alt="Guia de cores do Volume 1 com miniaturas coloridas"><small>Guia de cores para se inspirar</small></div>
   </div>
   <div class="preview-copy"><span class="eyebrow">Um primeiro contato</span><h2>Veja uma amostra antes de escolher.</h2><p>Conheça uma parte do material, veja como funciona e experimente a proposta com seu filho. A amostra gratuita ajuda você a decidir com tranquilidade.</p><a class="btn" href="https://sementes-enraizadas.github.io/amostra-historias.html" target="_blank" rel="noopener">Abrir amostra gratuita <span aria-hidden="true">→</span></a><p style="font-size:.78rem;margin-top:12px">Páginas reais dos volumes e do guia de cores. Na amostra gratuita você vê uma história completa.</p></div>
  </div>
@@ -250,44 +249,16 @@ footer{padding:30px 0;color:var(--muted);font-size:.82rem}
 
 <section class="section bonus" id="bonus">
  <div class="container">
-  <div class="section-head"><span class="eyebrow">Mais recursos para acompanhar</span><h2>O kit vem acompanhado de materiais extras.</h2><p>Recursos em PDF para apoiar a leitura, a brincadeira e a continuidade da experiência em família.</p></div>
-  <div class="bonus-grid">
-   <article class="bonus-item"><div class="icon">▤</div><h3>Cartões de versículos</h3><p>Um jeito lúdico de revisitar e memorizar os versículos.</p></article>
-   <article class="bonus-item"><div class="icon">✎</div><h3>30 atividades sem tela</h3><p>Ideias para fazer em família durante a semana ou no fim de semana.</p></article>
-   <article class="bonus-item"><div class="icon">☷</div><h3>Guia do adulto</h3><p>Um plano de quatro semanas para conduzir os momentos.</p></article>
-   <article class="bonus-item"><div class="icon">▣</div><h3>Cartaz de progresso</h3><p>A criança acompanha as histórias que já concluiu.</p></article>
-   <article class="bonus-item"><div class="icon">◇</div><h3>Marcadores de página</h3><p>Para guardar a página e continuar depois.</p></article>
-   <article class="bonus-item"><div class="icon">✧</div><h3>Certificados</h3><p>Uma lembrança para celebrar a conclusão de cada volume.</p></article>
-   <article class="bonus-item"><div class="icon">◉</div><h3>Guias de cores</h3><p>Referências coloridas para inspirar a pintura.</p></article>
-   <article class="bonus-item"><div class="icon">＋</div><h3>Bônus de cada volume</h3><p>Materiais complementares para usar junto das histórias.</p></article>
-  </div>
- </div>
-</section>
-
-<section class="section offer" id="ofertas">
- <div class="container">
-  <div class="section-head"><span class="eyebrow">Escolha o que faz sentido para sua família</span><h2>Comece com histórias. Leve o que deseja cultivar.</h2><p>Pagamento único. Arquivos digitais em PDF para baixar e imprimir.</p></div>
-  <div class="offer-grid">
-   <article class="offer-card">
-    <span class="ribbon">Kit de colorir</span><h3>Os 3 volumes completos</h3><p>Para ler, pintar e conversar sobre as histórias bíblicas com as crianças.</p>
-    <div class="price-label">Pagamento único</div><div class="price">R$ 47,90</div><div class="old-price">Preço informado na oferta original: de R$ 97,00</div>
-    <ul><li>Volume 1, Volume 2 e Volume 3</li><li>108 páginas para colorir no total</li><li>Bônus dos três volumes</li><li>Cartões de versículos</li><li>30 atividades bíblicas sem tela</li></ul>
-    <a class="btn" href="https://pay.kiwify.com.br/rz7kz4Y" target="_blank" rel="noopener">Quero os 3 volumes <span aria-hidden="true">→</span></a>
-   </article>
-   <article class="offer-card featured">
-    <span class="ribbon">Coleção Família Completa</span><h3>Colorir, ler e orar em família</h3><p>Para quem também deseja incluir momentos de oração na rotina da casa.</p>
-    <div class="price-label">Pagamento único</div><div class="price">R$ 77,90</div><div class="old-price">Preço informado na oferta original: de R$ 221,00</div>
-    <ul><li>Tudo do kit com os 3 volumes</li><li>Livro Enquanto Você Dorme</li><li>Livro Enquanto Você Espera</li><li>6 bônus dos livros de oração</li><li>Materiais digitais para diferentes fases da família</li></ul>
-    <a class="btn" href="https://pay.kiwify.com.br/41kbFR1" target="_blank" rel="noopener">Quero a coleção completa <span aria-hidden="true">→</span></a>
-   </article>
-  </div>
-  <p class="offer-note">Os arquivos são digitais. Nenhum produto físico será enviado.</p>
- </div>
-</section>
+  <div class="section-head"><span class="eyebrow">Mais recursos para acompanhar</span><h2>Você recebe ainda R$ 39,80 em bônus, sem pagar nada a mais por eles.</h2><p>Bônus em PDF para imprimir e usar em casa, junto dos 3 volumes. Os guias de cores você vê no celular.</p></div>
+  <div class="bonus-grid three">
+   <article class="bonus-item"><img src="assets/bonus-colorir-07-dentro.svg" alt="Página interna de Cartões de Versículo para Memorizar Brincando" style="width:100%;border-radius:12px"><h3>Cartões de Versículo para Memorizar Brincando</h3><p>Um jeito lúdico de revisitar e memorizar os versículos, um cartão por história.</p></article>
+   <article class="bonus-item"><img src="assets/bonus-colorir-08-dentro.svg" alt="Página interna de 30 Atividades Bíblicas sem Tela para Fazer em Família" style="width:100%;border-radius:12px"><h3>30 Atividades Bíblicas sem Tela para Fazer em Família</h3><p>Ideias para fazer em família durante a semana ou no fim de semana, longe da tela.</p></article>
+   <article class="bonus-item"><img src="assets/guia-cores-dentro.svg" alt="Guia de cores de Histórias da Bíblia para Colorir com miniaturas coloridas" style="width:100%;border-radius:12px"><h3>Guias de cores de Histórias da Bíblia para Colorir</h3><p>Miniaturas coloridas de cada volume, em página separada, para inspirar a pintura no celular.</p></article>
+  </div></div></section>
 
 <section class="section guarantee">
  <div class="container">
-  <div class="guarantee-inner"><div class="seal"><div><b>7</b><br><span>dias de garantia</span></div></div><div><span class="eyebrow">Com tranquilidade</span><h2 style="font-size:2rem;margin:10px 0">Conheça o material sem ficar na dúvida.</h2><p style="margin:0">A oferta informa garantia de 7 dias. Se o material não for adequado para sua família, você pode solicitar o reembolso pela plataforma dentro desse prazo, conforme as condições da compra.</p></div></div>
+  <div class="guarantee-inner"><div class="seal"><div><b>7</b><br><span>dias de garantia</span></div></div><div><span class="eyebrow">Com tranquilidade</span><h2 style="font-size:2rem;margin:10px 0">Conheça o material sem ficar na dúvida.</h2><p style="margin:0">Garantia de 7 dias. Se o material não for adequado para sua família, você pode solicitar o reembolso pela plataforma dentro desse prazo, conforme as condições da compra.</p></div></div>
  </div>
 </section>
 
@@ -300,8 +271,30 @@ footer{padding:30px 0;color:var(--muted);font-size:.82rem}
    <details><summary>Para qual idade é indicado?</summary><p>O material foi pensado para crianças de 3 a 10 anos, com participação de um adulto na leitura e na conversa.</p></details>
    <details><summary>Quantas páginas tem cada volume?</summary><p>Cada volume tem 42 páginas, sendo 36 páginas para colorir, além da história e das páginas de apoio.</p></details>
    <details><summary>O material é físico?</summary><p>Não. É um produto digital em PDF para baixar e imprimir.</p></details>
-   <details><summary>Existe garantia?</summary><p>Sim. A oferta informa garantia de 7 dias. Consulte as condições e solicite eventual reembolso diretamente pela plataforma de compra.</p></details>
+   <details><summary>Existe garantia?</summary><p>Sim, garantia de 7 dias pela plataforma de compra, conforme as condições.</p></details>
   </div>
+ </div>
+</section>
+
+
+<section class="section offer" id="ofertas">
+ <div class="container">
+  <div class="section-head"><span class="eyebrow">Escolha o que faz sentido para sua família</span><h2>Comece com histórias. Leve o que deseja cultivar.</h2><p>Pagamento único. Arquivos digitais em PDF para baixar e imprimir.</p></div>
+  <div class="offer-grid">
+   <article class="offer-card">
+    <span class="ribbon">Kit de colorir</span><h3>Os 3 volumes completos</h3><p>Para ler, pintar e conversar sobre as histórias bíblicas com as crianças.</p>
+    <div class="price-label">Pagamento único</div><div class="price">R$ 47,90</div>
+    <ul><li>Volume 1, Volume 2 e Volume 3</li><li>108 páginas para colorir no total</li><li>Guias de cores dos 3 volumes</li><li>Cartões de Versículo para Memorizar Brincando</li><li>30 Atividades Bíblicas sem Tela para Fazer em Família</li><li>Você recebe ainda R$ 39,80 em bônus, sem pagar nada a mais por eles</li></ul>
+    <a class="btn" href="https://pay.kiwify.com.br/rz7kz4Y" target="_blank" rel="noopener">Quero os 3 volumes <span aria-hidden="true">→</span></a><p class="small" style="margin-top:10px;font-size:.8rem;opacity:.75">Pagamento único, acesso imediato, garantia de 7 dias.</p>
+   </article>
+   <article class="offer-card featured">
+    <span class="ribbon">Coleção Família Completa</span><h3>Colorir, ler e orar em família</h3><p>Para quem também deseja incluir momentos de oração na rotina da casa.</p>
+    <div class="price-label">Pagamento único</div><div class="price">R$ 77,90</div><div class="old-price">De R$ 113,70</div><p style="font-size:.82rem;line-height:1.45;margin:8px 0 0">Comprando separado: Enquanto Você Dorme R$ 37,90, Enquanto Você Espera R$ 27,90 e Histórias da Bíblia para Colorir, kit com 3 volumes, R$ 47,90. Soma: R$ 113,70. Os bônus de R$ 175,20 vão sem pagar nada a mais por eles e não entram nessa soma.</p>
+    <ul><li>Tudo do kit com os 3 volumes</li><li>Livro Enquanto Você Dorme</li><li>Livro Enquanto Você Espera</li><li>6 bônus dos livros de oração</li><li>Materiais digitais para diferentes fases da família</li><li>Você recebe ainda R$ 175,20 em bônus, sem pagar nada a mais por eles</li></ul>
+    <a class="btn" href="https://pay.kiwify.com.br/41kbFR1" target="_blank" rel="noopener">Quero a coleção completa <span aria-hidden="true">→</span></a><p class="small" style="margin-top:10px;font-size:.8rem;opacity:.75">Pagamento único, acesso imediato, garantia de 7 dias.</p>
+   </article>
+  </div>
+  <p class="offer-note">Os arquivos são digitais. Nenhum produto físico será enviado.</p>
  </div>
 </section>
 
@@ -309,7 +302,7 @@ footer{padding:30px 0;color:var(--muted);font-size:.82rem}
  <div class="container"><span class="eyebrow" style="color:#e9c8a9">Sementes Enraizadas</span><h2>Que a próxima história seja vivida juntinhos.</h2><p>Escolha seu kit e transforme alguns minutos do dia em uma lembrança compartilhada.</p><a class="btn" href="#ofertas">Ver as opções de compra <span aria-hidden="true">→</span></a></div>
 </section>
 </main>
-<footer><div class="container footer-inner"><span><strong>Sementes Enraizadas</strong> · Fé em família.</span><span>Produto digital em PDF · Garantia informada de 7 dias.</span></div></footer>
+<footer><div class="container footer-inner"><span><strong>Sementes Enraizadas</strong> · Fé em família.</span><span>Produto digital em PDF · Garantia de 7 dias.</span></div></footer>
 <div class="mobile-bar"><div><strong>Kit completo · R$ 47,90</strong>Pagamento único</div><a class="btn" href="#ofertas">Ver ofertas →</a></div>
 </body>
 </html>
