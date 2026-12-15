@@ -1,24 +1,8 @@
-<!-- obrigado.html, 2026-12-10, Página de obrigado do Essencial (Enquanto Você Dorme).
-PARA USAR NA KIWIFY: publique esta página junto com index.html (mesma pasta / mesmo site)
-e cole a URL dela no campo "Cartão ou Pix aprovado" do produto Essencial, em
-Configurações > "Página de obrigado e upsell". Depois ligue a opção
-"Esse produto tem uma página de obrigado personalizada ou upsell" e salve.
-URL prevista quando publicar no GitHub Pages: https://sementes-enraizadas.github.io/obrigado.html
-(ajuste se o endereço do site for outro).
-
-UPSELL: botão de 1 clique da Kiwify no formato oficial do Gerador de upsell do
-Essencial (Espera R$ 27,90, link HFf2dkG), reconstruído e aprovado pelo Tiago
-em 2026-12-11 porque a Kiwify só entrega o código via área de transferência.
-Prova final na compra-teste.
-
-SEM AUTOR: marca Sementes Enraizadas. Nenhum nome de autora ou perfil pessoal no texto visível.
-PREÇOS: Essencial já pago R$ 37,90. Enquanto Você Espera no upsell R$ 27,90, mesmo preço avulso, sem economia inventada.
--->
 <!DOCTYPE html>
 <html lang="pt-BR"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Obrigado: Enquanto Você Dorme</title><meta property="og:title" content="Obrigado: Enquanto Você Dorme | Sementes Enraizadas"><meta property="og:description" content="Seu livro já está a caminho. Veja como começar hoje à noite."><meta property="og:type" content="website"><meta property="og:image" content="https://sementes-enraizadas.github.io/capa-enquanto-voce-dorme.svg">
+<title>Obrigado: Enquanto Você Dorme</title><meta name="robots" content="noindex,nofollow"><link rel="canonical" href="https://sementes-enraizadas.github.io/obrigado.html"><meta property="og:url" content="https://sementes-enraizadas.github.io/obrigado.html"><meta property="og:locale" content="pt_BR"><meta name="theme-color" content="#fbf5ee"><link rel="icon" type="image/svg+xml" href="sementes-enraizadas-logo.svg"><meta property="og:title" content="Obrigado: Enquanto Você Dorme | Sementes Enraizadas"><meta property="og:description" content="Seu livro já está a caminho. Veja como começar hoje à noite."><meta property="og:type" content="website"><meta property="og:image" content="https://sementes-enraizadas.github.io/capa-enquanto-voce-dorme.svg">
 <meta name="description" content="Sua compra foi confirmada. Acesse o livro Enquanto Você Dorme e veja a oferta especial do Enquanto Você Espera.">
 </head>
 <body>
@@ -37,6 +21,7 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '3256609114414918');
 fbq('track', 'PageView');
+fbq('track', 'ViewContent', {content_name:'Enquanto Você Espera', value:27.90, currency:'BRL'});
 </script>
 <noscript><img height="1" width="1" style="display:none"
 alt="" src="https://www.facebook.com/tr?id=3256609114414918&ev=PageView&noscript=1"
@@ -73,7 +58,7 @@ p,ul{margin:0}
 .covers{display:flex;gap:10px;justify-content:center;margin:18px 0 4px}
 .covers img{width:74px;height:auto;border-radius:6px;box-shadow:0 8px 20px rgba(74,47,53,.25);border:1px solid rgba(74,47,53,.12)}
 @media(max-width:560px){body{font-size:16px}.wrap{padding:0 20px}.btn{display:block;width:100%;padding:18px 20px}.card,.offer{padding:32px 22px}}
-</style>
+a:focus-visible,button:focus-visible{outline:3px solid #b98a3e;outline-offset:3px;border-radius:6px}</style>
 
 <div class="wrap"><p class="brand">Enquanto Você Dorme</p></div>
 
@@ -86,7 +71,7 @@ p,ul{margin:0}
 <h2 class="h2" style="font-size:26px">Para começar hoje à noite</h2>
 <div class="steps">
 <div class="step"><span class="num">1</span><p><b>Abra o e-mail da compra.</b> O acesso à Área de Membros da Kiwify foi enviado para o e-mail que você usou no checkout.</p></div>
-<div class="step"><span class="num">2</span><p><b>Baixe o PDF.</b> São 568 páginas. Leia no celular ou imprima, como preferir.</p></div>
+<div class="step"><span class="num">2</span><p><b>Baixe o PDF.</b> São 568 páginas. Leia direto no celular, ao lado da cama.</p></div>
 <div class="step"><span class="num">3</span><p><b>Abra no dia em que está.</b> Os dias são numerados, não datados. Pulou um, abra onde parou.</p></div>
 </div>
 <p class="small muted" style="margin-top:24px">Não achou o e-mail? Olhe a caixa de spam e de promoções. O remetente é a Kiwify.</p>
@@ -105,9 +90,8 @@ p,ul{margin:0}
 </div>
 <p class="price">R$ 27,90</p>
 <p class="small" style="margin:8px 0 24px;opacity:.85">É o mesmo preço avulso de Enquanto Você Espera, R$ 27,90. Aqui você adiciona em 1 clique, sem voltar ao checkout.</p>
-<!-- BOTÃO UPSELL KIWIFY 1 CLIQUE: código no formato oficial do Gerador de upsell do Essencial (Espera R$ 27,90, link HFf2dkG), reconstruído e aprovado pelo Tiago em 2026-12-11 porque a Kiwify só entrega o código via área de transferência. Estilo dourado da página no lugar do azul padrão. Prova final na compra-teste. -->
 <div style="text-align:center">
-<button id="kiwify-upsell-trigger-HFf2dkG" class="btn gold" style="border:none;cursor:pointer;font-family:inherit">Sim, eu aceito essa oferta especial! R$ 27,90</button>
+<button id="kiwify-upsell-trigger-HFf2dkG" onclick="if(window.fbq){fbq('track','InitiateCheckout',{content_name:'Enquanto Você Espera',value:27.90,currency:'BRL'})}" class="btn gold" style="border:none;cursor:pointer;font-family:inherit">Sim, eu aceito essa oferta especial! R$ 27,90</button>
 <br>
 <a href="#" id="kiwify-upsell-cancel-trigger" class="decline">Não, eu gostaria de recusar essa oferta</a>
 </div>
